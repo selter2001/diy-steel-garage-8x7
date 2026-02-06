@@ -10,28 +10,28 @@ See: .planning/PROJECT.md (updated 2026-02-06)
 ## Current Position
 
 Phase: 1 of 8 (Obliczenia Obciazen i Dobor Profili)
-Plan: 1 of 3 in current phase
+Plan: 2 of 3 in current phase
 Status: In progress
-Last activity: 2026-02-06 -- Completed 01-01-PLAN.md (Obliczenia obciazen)
+Last activity: 2026-02-06 -- Completed 01-02-PLAN.md (Weryfikacja profili)
 
-Progress: [█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 3% (1/31)
+Progress: [██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 6% (2/31)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 1
-- Average duration: 4 min
-- Total execution time: 4 min
+- Total plans completed: 2
+- Average duration: 5 min
+- Total execution time: 10 min
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
-| 1. Obliczenia | 1/3 | 4 min | 4 min |
+| 1. Obliczenia | 2/3 | 10 min | 5 min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01 (4 min)
-- Trend: -
+- Last 5 plans: 01-01 (4 min), 01-02 (6 min)
+- Trend: stable
 
 *Updated after each plan completion*
 
@@ -48,6 +48,11 @@ Recent decisions affecting current work:
 - [01-01]: psi_0,snieg = 0.70 (konserwatywnie, zamiast 0.50 dopuszczalnego przez NA)
 - [01-01]: SGU z pelnym obciazeniem PV (qk=0.954 kN/m) zamiast zredukowanego -- bezpieczniejsze
 - [01-01]: Kombinacja 1 (snieg miarodajny) decydujaca dla elementow dachowych
+- [01-02]: Platwie: RHS 60x40x3 NIE SPELNIA na 300cm -> rekomendacja RHS 80x40x3
+- [01-02]: Belki dachowe: schemat 3-przeslowy (233+233+233cm) OBOWIAZKOWY
+- [01-02]: Zastrzaly OBOWIAZKOWE -- bez nich slupy maja smuklosc 180
+- [01-02]: Slupy: uproszczona interakcja N+M (konserwatywna, wystarczajaca dla DIY)
+- [01-02]: Nadproza: Iy=295 cm4 konserwatywnie (rozne zrodla 295-350)
 
 ### Pending Todos
 
@@ -55,11 +60,12 @@ None.
 
 ### Blockers/Concerns
 
-- [Research Gap 1]: Structural calculations for door headers (120x80x4 RHS, 300cm span) and roof beams (140x80x5 RHS, 700cm span) need formal verification -- Phase 1 Plan 02 must resolve this
-- [Research Gap 3]: T-35/0.50mm purlin spacing needs manufacturer span table confirmation -- Phase 1 Plan 02 must resolve this
+- [Research Gap 1]: RESOLVED in 01-02 -- belki dachowe 3-przeslowe OK (MEd/Mc,Rd=0.087), nadproza OK (MEd/Mc,Rd=0.12)
+- [Research Gap 3]: RESOLVED in 01-02 -- T-35/0.50mm OK przy rozstawie 100-120cm (z zastrzezeniem karty producenta)
+- [01-02]: Platwie zmienione z RHS 60x40x3 na RHS 80x40x3 -- Plan 03 musi uwzglednic nowy profil w zestawieniu
 
 ## Session Continuity
 
-Last session: 2026-02-06 17:59 UTC
-Stopped at: Completed 01-01-PLAN.md
+Last session: 2026-02-06 18:14 UTC
+Stopped at: Completed 01-02-PLAN.md
 Resume file: None
