@@ -12,7 +12,7 @@ Dokumentacja wykonawcza garazu stalowego 800x700cm w Jaroszewicach, opracowana w
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Obliczenia Obciazen i Dobor Profili** - Uproszczone obliczenia wg PN-EN dla strefy I/I, weryfikacja przekrojow
+- [x] **Phase 1: Obliczenia Obciazen i Dobor Profili** - Uproszczone obliczenia wg PN-EN dla strefy I/I, weryfikacja przekrojow ✅
 - [ ] **Phase 2: Architektura i Rysunki Techniczne** - Rzuty, przekroje, siatka slupow, detale polaczen, kotwienie
 - [ ] **Phase 3: Zestawienie Materialowe** - Kompletna lista zakupow z ilosciami, wagami i cenami orientacyjnymi
 - [ ] **Phase 4: Dokumentacja Konstrukcji Stalowej i Antykorozji** - Opis techniczny prefabrykacji ram, spawania, malowania
@@ -33,12 +33,12 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. Tabela profili zawiera oznaczenie, wymiary, grubosc scianki i klase stali -- czytelnik wie dokladnie co kupic
   4. Obliczenia potwierdzaja zapas nosnosci platew pod przyszle panele PV (+15 kg/m2)
   5. Jezyk obliczen jest uproszczony do poziomu DIY -- wzory wyjasnia komentarze slowne, nie tylko symbole
-**Plans**: TBD
+**Plans**: 3 plans in 3 waves
 
 Plans:
-- [ ] 01-01: Obliczenia obciazen -- snieg, wiatr, ciezar wlasny wg PN-EN 1991
-- [ ] 01-02: Dobor i weryfikacja profili stalowych -- nosnosc i ugiecie wg PN-EN 1993
-- [ ] 01-03: Zestawienie profili z parametrami przekrojow
+- [x] 01-01-PLAN.md — Obliczenia obciazen: snieg, wiatr, ciezar wlasny, PV, kombinacje wg PN-EN 1991 (Wave 1)
+- [x] 01-02-PLAN.md — Weryfikacja nosnosci i ugiecia 7 typow elementow wg PN-EN 1993 (Wave 2)
+- [x] 01-03-PLAN.md — Zestawienie profili z parametrami przekrojow i wskazowkami zakupowymi (Wave 3)
 
 ### Phase 2: Architektura i Rysunki Techniczne
 **Goal**: Dokumentacja zawiera komplet rysunkow technicznych -- czytelnik widzi dokladne polozenie kazdego elementu konstrukcji
@@ -173,7 +173,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8
 
 | Phase | Plans Complete | Status | Completed |
 |-------|---------------|--------|-----------|
-| 1. Obliczenia Obciazen | 0/3 | Not started | - |
+| 1. Obliczenia Obciazen | 3/3 | Complete | 2026-02-06 |
 | 2. Rysunki Techniczne | 0/3 | Not started | - |
 | 3. Zestawienie Materialowe | 0/5 | Not started | - |
 | 4. Konstrukcja Stalowa | 0/4 | Not started | - |
@@ -184,4 +184,4 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8
 
 ---
 *Roadmap created: 2026-02-06*
-*Last updated: 2026-02-06*
+*Last updated: 2026-02-06 (Phase 1 complete)*
