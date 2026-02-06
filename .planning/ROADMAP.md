@@ -50,12 +50,12 @@ Plans:
   3. Rysunek ramy bram pokazuje nadproza RHS 120x80x4mm z detalem polaczenia, slupek centralny RHS 100x100x4mm i otwory 300x220cm
   4. Detal kotwienia slupa do fundamentu pokazuje blachy podstaw 200x200x10mm, 4x kotwy M16, grout nieskurczowy
   5. Przekroj poprzeczny i podluzny garazu pokazuje wysokosci (260cm przod, 240cm tyl), spadek dachu, rozstaw platew
-**Plans**: TBD
+**Plans**: 3 plans in 2 waves
 
 Plans:
-- [ ] 02-01: Rzut fundamentu z lawy obwodowa, zbrojeniem i rozmieszczeniem kotew
-- [ ] 02-02: Siatka slupow, rzut dachu, przekroje poprzeczny i podluzny
-- [ ] 02-03: Detale polaczen -- kotwienie, nadproza bram, zastrzaly, stezenia
+- [ ] 02-01-PLAN.md — Rzut fundamentu, siatka slupow, rzut dachu -- 3 rysunki ogolne SVG w skali 1:50 (Wave 1)
+- [ ] 02-02-PLAN.md — Przekroje poprzeczny i podluzny, rama bram -- 3 rysunki SVG w skali 1:25 (Wave 1)
+- [ ] 02-03-PLAN.md — Detale polaczen (kotwienie, zastrzaly, stezenia, nadproza), legenda zbiorcza, glowny dokument rozdzialu (Wave 2)
 
 ### Phase 3: Zestawienie Materialowe
 **Goal**: Dokumentacja zawiera kompletna liste zakupow -- czytelnik jedzie do hurtowni z wydrukowana tabela i kupuje wszystko za jednym razem
@@ -174,7 +174,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8
 | Phase | Plans Complete | Status | Completed |
 |-------|---------------|--------|-----------|
 | 1. Obliczenia Obciazen | 3/3 | Complete | 2026-02-06 |
-| 2. Rysunki Techniczne | 0/3 | Not started | - |
+| 2. Rysunki Techniczne | 0/3 | Planned | - |
 | 3. Zestawienie Materialowe | 0/5 | Not started | - |
 | 4. Konstrukcja Stalowa | 0/4 | Not started | - |
 | 5. Poszycie i Bramy | 0/4 | Not started | - |
@@ -184,4 +184,4 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8
 
 ---
 *Roadmap created: 2026-02-06*
-*Last updated: 2026-02-06 (Phase 1 complete)*
+*Last updated: 2026-02-06 (Phase 2 planned)*
