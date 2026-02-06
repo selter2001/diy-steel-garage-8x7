@@ -1,0 +1,187 @@
+# Roadmap: Garaz Stalowy Premium -- Dokumentacja Wykonawcza
+
+## Overview
+
+Dokumentacja wykonawcza garazu stalowego 800x700cm w Jaroszewicach, opracowana w 8 fazach -- od obliczen nosnosci, przez zestawienia materialowe i rysunki techniczne, po instrukcje montazu krok-po-kroku i wytyczne ergonomiczne. Kazda faza dostarcza gotowy rozdzial dokumentacji. Fazy sa ulozone tak, aby pozniejsze rozdzialy mogly odwolywac sie do wczesniejszych (np. instrukcja montazu odwoluje sie do rysunkow i zestawien materialowych). Wynikiem koncowym jest kompletny pakiet dokumentow pozwalajacy majsterkowiczowi ze spawarka wybudowac garaz samodzielnie.
+
+## Phases
+
+**Phase Numbering:**
+- Integer phases (1, 2, 3): Planned milestone work
+- Decimal phases (2.1, 2.2): Urgent insertions (marked with INSERTED)
+
+Decimal phases appear between their surrounding integers in numeric order.
+
+- [ ] **Phase 1: Obliczenia Obciazen i Dobor Profili** - Uproszczone obliczenia wg PN-EN dla strefy I/I, weryfikacja przekrojow
+- [ ] **Phase 2: Architektura i Rysunki Techniczne** - Rzuty, przekroje, siatka slupow, detale polaczen, kotwienie
+- [ ] **Phase 3: Zestawienie Materialowe** - Kompletna lista zakupow z ilosciami, wagami i cenami orientacyjnymi
+- [ ] **Phase 4: Dokumentacja Konstrukcji Stalowej i Antykorozji** - Opis techniczny prefabrykacji ram, spawania, malowania
+- [ ] **Phase 5: Poszycie, Bramy i Odwodnienie** - Dokumentacja montazu blachy, obrobek, bram, rynien, wentylacji
+- [ ] **Phase 6: Instalacje Elektryczne** - Schematy 3 obwodow, rozmieszczenie gniazd i opraw, uziemienie
+- [ ] **Phase 7: Instrukcja Step-by-Step** - 5-etapowy przewodnik montazu od fundamentu po wykonczenie
+- [ ] **Phase 8: Wytyczne Ergonomiczne i Strefa Warsztatowa** - Uklad funkcjonalny, ciagi komunikacyjne, wyposazenie warsztatu
+
+## Phase Details
+
+### Phase 1: Obliczenia Obciazen i Dobor Profili
+**Goal**: Dokumentacja zawiera zweryfikowane obliczenia nosnosci i dobor profili -- czytelnik moze zaufac, ze podane przekroje sa bezpieczne dla strefy I/I
+**Depends on**: Nothing (first phase)
+**Requirements**: DOKU-06, STAL-01, STAL-02, STAL-03, STAL-04, STAL-05, STAL-06, STAL-07, PRZYG-02
+**Success Criteria** (what must be TRUE):
+  1. Dokumentacja zawiera obliczenia obciazen sniegiem (0.7 kN/m2) i wiatrem (0.3 kN/m2) z odwolaniem do PN-EN 1991
+  2. Dla kazdego kluczowego elementu (nadproza bram, belki dachowe podluzne, platwie) podano sprawdzenie nosnosci i ugiecia z zapasem bezpieczenstwa
+  3. Tabela profili zawiera oznaczenie, wymiary, grubosc scianki i klase stali -- czytelnik wie dokladnie co kupic
+  4. Obliczenia potwierdzaja zapas nosnosci platew pod przyszle panele PV (+15 kg/m2)
+  5. Jezyk obliczen jest uproszczony do poziomu DIY -- wzory wyjasnia komentarze slowne, nie tylko symbole
+**Plans**: TBD
+
+Plans:
+- [ ] 01-01: Obliczenia obciazen -- snieg, wiatr, ciezar wlasny wg PN-EN 1991
+- [ ] 01-02: Dobor i weryfikacja profili stalowych -- nosnosc i ugiecie wg PN-EN 1993
+- [ ] 01-03: Zestawienie profili z parametrami przekrojow
+
+### Phase 2: Architektura i Rysunki Techniczne
+**Goal**: Dokumentacja zawiera komplet rysunkow technicznych -- czytelnik widzi dokladne polozenie kazdego elementu konstrukcji
+**Depends on**: Phase 1 (profile dobrane i zweryfikowane)
+**Requirements**: DOKU-02, STAL-08, STAL-09, FUND-01, FUND-02, FUND-07
+**Success Criteria** (what must be TRUE):
+  1. Rysunek rzutu fundamentu pokazuje wymiary plyty 800x700cm, lawe obwodowa, zbrojenie i rozmieszczenie kotew chemicznych M16
+  2. Rysunek siatki slupow pokazuje polozenie wszystkich 10+ slupow z wymiarami osiowymi i oznaczeniami profili
+  3. Rysunek ramy bram pokazuje nadproza RHS 120x80x4mm z detalem polaczenia, slupek centralny RHS 100x100x4mm i otwory 300x220cm
+  4. Detal kotwienia slupa do fundamentu pokazuje blachy podstaw 200x200x10mm, 4x kotwy M16, grout nieskurczowy
+  5. Przekroj poprzeczny i podluzny garazu pokazuje wysokosci (260cm przod, 240cm tyl), spadek dachu, rozstaw platew
+**Plans**: TBD
+
+Plans:
+- [ ] 02-01: Rzut fundamentu z lawy obwodowa, zbrojeniem i rozmieszczeniem kotew
+- [ ] 02-02: Siatka slupow, rzut dachu, przekroje poprzeczny i podluzny
+- [ ] 02-03: Detale polaczen -- kotwienie, nadproza bram, zastrzaly, stezenia
+
+### Phase 3: Zestawienie Materialowe
+**Goal**: Dokumentacja zawiera kompletna liste zakupow -- czytelnik jedzie do hurtowni z wydrukowana tabela i kupuje wszystko za jednym razem
+**Depends on**: Phase 1 (profile dobrane), Phase 2 (ilosci wynikaja z rysunkow)
+**Requirements**: DOKU-01, FUND-01, FUND-02, FUND-03, FUND-04, FUND-05, FUND-06, POSZ-01, POSZ-02, POSZ-03, POSZ-04, POSZ-05, POSZ-06, BRAM-01, BRAM-02, BRAM-03, WENT-01, WENT-02, ODWO-01, ODWO-02, ODWO-03, ANTY-01, ANTY-02, ANTY-03, WARSZ-01, WARSZ-02, WARSZ-03, PRZYG-03
+**Success Criteria** (what must be TRUE):
+  1. Tabela profili stalowych podaje kazdy element z dlugoscia w mb, waga w kg i iloscia sztuk -- suma daje calkowita tonaz stali
+  2. Tabela materialow betonowych podaje objetosc betonu (m3), ilosc zbrojenia (mb/kg mat), folii (m2), kruszywa (m3)
+  3. Tabela blachy trapezowej podaje ilosc arkuszy dachowych (T-35) i sciennych (T-18) z uwzglednieniem zakladow
+  4. Tabela elementow zlacznych podaje ilosc wkretow EPDM, kotew chemicznych, srubow, nakredek
+  5. Osobne zestawienia dla: obrobek blacharskich (mb), instalacji elektrycznej (kable, gniazda, rozdzielnia), instalacji odwodnienia (rynna, rury), wyposazenia warsztatu, bram
+**Plans**: TBD
+
+Plans:
+- [ ] 03-01: Zestawienie stali -- profile, blachy podstaw, stezenia, elementy warsztatu
+- [ ] 03-02: Zestawienie materialow betonowych i fundamentowych
+- [ ] 03-03: Zestawienie poszycia, obrobek, elementow zlacznych
+- [ ] 03-04: Zestawienie bram, wentylacji, odwodnienia, antykorozji
+- [ ] 03-05: Zestawienie instalacji elektrycznej i wyposazenia warsztatu
+
+### Phase 4: Dokumentacja Konstrukcji Stalowej i Antykorozji
+**Goal**: Dokumentacja opisuje proces prefabrykacji i malowania -- czytelnik wie jak pociac, spawac i pomalowac kazda rame
+**Depends on**: Phase 1 (profile), Phase 2 (rysunki), Phase 3 (materialy)
+**Requirements**: STAL-01, STAL-02, STAL-03, STAL-04, STAL-05, STAL-06, STAL-07, STAL-08, STAL-09, ANTY-01, ANTY-02, ANTY-03, ANTY-04, PRZYG-01
+**Success Criteria** (what must be TRUE):
+  1. Lista ciec podaje dokladna dlugosc ciecia kazdego profilu z naddatkiem na spoine i numeracja elementow
+  2. Opis prefabrykacji 6 ram sciennych (FA1-FA6) zawiera kolejnosc spawania, sekwencje sczepiania i kontrole prostokatnosci
+  3. Parametry spawania MIG/MAG sa podane (napiecie, predkosc drutu, srednica drutu, gaz oslonowy) dla kazdej grubosci scianki
+  4. Procedura antykorozyjna opisuje 4 kroki (czyszczenie, grunt, 2x emalia) z grubosciami warstw DFT i czasami schnniecia
+  5. Oznaczono ktore elementy malowac PRZED montazem (prefabrykaty) a ktore retuszowac PO montazu (spoiny montazowe)
+**Plans**: TBD
+
+Plans:
+- [ ] 04-01: Lista ciec i numeracja elementow stalowych
+- [ ] 04-02: Opis prefabrykacji ram sciennych FA1-FA6 z parametrami spawania
+- [ ] 04-03: Prefabrykacja belek dachowych i platew
+- [ ] 04-04: Procedura antykorozyjna -- czyszczenie, gruntowanie, malowanie
+
+### Phase 5: Poszycie, Bramy i Odwodnienie
+**Goal**: Dokumentacja opisuje montaz poszycia, bram i systemu odwodnienia -- czytelnik wie jak zamknac konstrukcje i odprowadzic wode
+**Depends on**: Phase 2 (rysunki), Phase 3 (materialy)
+**Requirements**: POSZ-01, POSZ-02, POSZ-03, POSZ-04, POSZ-05, POSZ-06, BRAM-01, BRAM-02, BRAM-03, WENT-01, WENT-02, ODWO-01, ODWO-02, ODWO-03
+**Success Criteria** (what must be TRUE):
+  1. Schemat ukladu arkuszy blachy T-35 (dach) i T-18 (sciany) pokazuje kierunek zakladow wzgledem wiatru i kolejnosc montazu
+  2. Opis montazu podaje rozstaw wkretow, moment dokrecania, zasade mocowania na grzbiecie (dach) vs w dolinie (sciany)
+  3. Dokumentacja bram zawiera wymiary otworu z tolerancjami (+/-3mm przekatnych), rozmieszczenie prowadnic i punkt mocowania sprezyny
+  4. Schemat odwodnienia pokazuje rynne fi125 ze spadkiem 3mm/m, 2x rure spustowa fi90 i odprowadzenie na teren
+  5. Rozmieszczenie kratek wentylacyjnych (2x nawiew dolny, 2x wywiew gorny) z wymiarami i lokalizacja na rysunku
+**Plans**: TBD
+
+Plans:
+- [ ] 05-01: Dokumentacja montazu blachy dachowej T-35 i obrobek
+- [ ] 05-02: Dokumentacja montazu blachy sciennej T-18, naroznikow i uszczelek
+- [ ] 05-03: Dokumentacja montazu bram segmentowych i przygotowania pod napedy
+- [ ] 05-04: Dokumentacja odwodnienia dachu i wentylacji grawitacyjnej
+
+### Phase 6: Instalacje Elektryczne
+**Goal**: Dokumentacja zawiera kompletne schematy elektryczne -- czytelnik (lub elektryk) moze wykonac instalacje zgodnie z PN-HD 60364
+**Depends on**: Phase 2 (rzuty do nalozen), Phase 3 (materialy)
+**Requirements**: ELEK-01, ELEK-02, ELEK-03, ELEK-04, ELEK-05, ELEK-06, ELEK-07, ELEK-08
+**Success Criteria** (what must be TRUE):
+  1. Schemat jednokreskowy rozdzielni pokazuje wylacznik glowny, 3x RCD 30mA i zabezpieczenia kazdego obwodu (B10, B16, C16/C32)
+  2. Rzut garazu z nalozona trasa 3 obwodow pokazuje lokalizacje kazdego gniazda (6x podwojne 230V, 1x CEE 400V) i kazdej oprawy LED
+  3. Opis obwodu warsztatowego wyroznia oprawa liniowa LED 120cm z osobnym wylacznikiem
+  4. Schemat uziemienia konstrukcji pokazuje bednarka 30x4mm, punkty polaczenia z rama stalowa i szyne PE w rozdzielni
+  5. Specyfikacja kabla zasilajacego z domu (YKY 5x6mm2, peszl, glebokosc 60cm) z dlugoscia trasy
+**Plans**: TBD
+
+Plans:
+- [ ] 06-01: Schemat jednokreskowy rozdzielni i dobor zabezpieczen
+- [ ] 06-02: Rzut rozmieszczenia gniazd, opraw i tras kablowych
+- [ ] 06-03: Schemat uziemienia i polaczen wyrownawczych konstrukcji stalowej
+- [ ] 06-04: Specyfikacja zasilania z budynku mieszkalnego
+
+### Phase 7: Instrukcja Step-by-Step
+**Goal**: Dokumentacja zawiera 5-etapowy przewodnik budowy -- czytelnik przechodzi od pustej dzialki do gotowego garazu w logicznej kolejnosci
+**Depends on**: Phase 1-6 (instrukcja odwoluje sie do wszystkich wczesniejszych rozdzialow)
+**Requirements**: DOKU-04, FUND-01, FUND-02, FUND-03, FUND-04, FUND-05, FUND-06, FUND-07
+**Success Criteria** (what must be TRUE):
+  1. Etap 1 (ziemia/posadzka) opisuje wykop, podbudowe, zbrojenie, folia PE, spadek 1-1.5%, betonowanie i pielegnacje 28 dni -- z odwolaniem do rysunku fundamentu
+  2. Etap 2 (prefabrykacja) opisuje ciecie, spawanie i malowanie ram na ziemi -- z odwolaniem do listy ciec i parametrow spawania
+  3. Etap 3 (montaz konstrukcji) opisuje kolejnosc wznoszenia (tyl -> boki -> przod -> dach) z tymczasowym stezeniem i kontrola pionu
+  4. Etap 4 (poszycie) opisuje montaz blachy dachowej, sciennej, bram, rynien -- z odwolaniem do schematow z Phase 5
+  5. Etap 5 (wykonczenie) opisuje instalacje elektryczna, wyposazenie warsztatu i retusz antykorozyjny -- z checklistami odbioru
+**Plans**: TBD
+
+Plans:
+- [ ] 07-01: Etap 1 -- Roboty ziemne, fundamenty, posadzka betonowa
+- [ ] 07-02: Etap 2 -- Prefabrykacja ram stalowych
+- [ ] 07-03: Etap 3 -- Montaz konstrukcji (wznoszenie, kotwienie, stezenia)
+- [ ] 07-04: Etap 4 -- Poszycie, bramy, odwodnienie
+- [ ] 07-05: Etap 5 -- Instalacje, wyposazenie warsztatu, odbiory
+
+### Phase 8: Wytyczne Ergonomiczne i Strefa Warsztatowa
+**Goal**: Dokumentacja definiuje uklad funkcjonalny garazu -- czytelnik wie gdzie stoja auta, motocykl i warsztat, z zachowaniem ciaglow komunikacyjnych
+**Depends on**: Phase 2 (rzuty bazowe)
+**Requirements**: DOKU-05, WARSZ-01, WARSZ-02, WARSZ-03, PRZYG-01, PRZYG-03
+**Success Criteria** (what must be TRUE):
+  1. Rzut funkcjonalny pokazuje strefy parkowania 2 aut (z wymiarami stanowisk i odstepami od scian) i miejsce motocykla
+  2. Strefa warsztatowa jest zwymiarowana: blat 200-300cm x 60-80cm na wys. 85-90cm, polki, tablica narzediowa nad blatem
+  3. Ciagi komunikacyjne (przejscia miedzy autami, dostep do warsztatu) maja min. 60cm szerokosci i sa oznaczone na rysunku
+  4. Rysunek pokazuje lokalizacje odbojnikow ochronnych na naroznych slupkach (profil fi50, wys. 40-50cm)
+  5. Wytyczne uwzgledniaja zapas dystansu na przyszle ocieplenie (10cm PIR/welna) i jego wplyw na wymiary wewnetrzne
+**Plans**: TBD
+
+Plans:
+- [ ] 08-01: Rzut funkcjonalny -- strefy parkowania, warsztat, ciagi komunikacyjne
+- [ ] 08-02: Projekt strefy warsztatowej -- blat, polki, tablica narzediowa
+- [ ] 08-03: Wytyczne przyszlosciowe -- ocieplenie, odbojniki, przepusty
+
+## Progress
+
+**Execution Order:**
+Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8
+
+| Phase | Plans Complete | Status | Completed |
+|-------|---------------|--------|-----------|
+| 1. Obliczenia Obciazen | 0/3 | Not started | - |
+| 2. Rysunki Techniczne | 0/3 | Not started | - |
+| 3. Zestawienie Materialowe | 0/5 | Not started | - |
+| 4. Konstrukcja Stalowa | 0/4 | Not started | - |
+| 5. Poszycie i Bramy | 0/4 | Not started | - |
+| 6. Instalacje Elektryczne | 0/4 | Not started | - |
+| 7. Instrukcja Step-by-Step | 0/5 | Not started | - |
+| 8. Ergonomia i Warsztat | 0/3 | Not started | - |
+
+---
+*Roadmap created: 2026-02-06*
+*Last updated: 2026-02-06*
