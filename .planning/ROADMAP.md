@@ -14,7 +14,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Obliczenia Obciazen i Dobor Profili** - Uproszczone obliczenia wg PN-EN dla strefy I/I, weryfikacja przekrojow ✅
 - [x] **Phase 2: Architektura i Rysunki Techniczne** - Rzuty, przekroje, siatka slupow, detale polaczen, kotwienie ✅
-- [ ] **Phase 3: Zestawienie Materialowe** - Kompletna lista zakupow z ilosciami, wagami i cenami orientacyjnymi
+- [x] **Phase 3: Zestawienie Materialowe** - Kompletna lista zakupow z ilosciami, wagami i cenami orientacyjnymi ✅
 - [ ] **Phase 4: Dokumentacja Konstrukcji Stalowej i Antykorozji** - Opis techniczny prefabrykacji ram, spawania, malowania
 - [ ] **Phase 5: Poszycie, Bramy i Odwodnienie** - Dokumentacja montazu blachy, obrobek, bram, rynien, wentylacji
 - [ ] **Phase 6: Instalacje Elektryczne** - Schematy 3 obwodow, rozmieszczenie gniazd i opraw, uziemienie
@@ -70,11 +70,11 @@ Plans:
 **Plans**: 5 plans in 5 waves
 
 Plans:
-- [ ] 03-01-PLAN.md — Szkielet HTML z CSS druku A4 + Sekcja F: Fundament i posadzka (Wave 1)
-- [ ] 03-02-PLAN.md — Sekcja K: Konstrukcja stalowa + plan rozkroju profili FFD (Wave 2)
-- [ ] 03-03-PLAN.md — Sekcja P: Poszycie, obrobki blacharskie, elementy zlaczne (Wave 3)
-- [ ] 03-04-PLAN.md — Sekcja I: Instalacje (bramy, wentylacja, odwodnienie, antykorozja, elektryka, warsztat) (Wave 4)
-- [ ] 03-05-PLAN.md — Podsumowanie zbiorcze, rozklad kosztow, rezerwa budzetowa, weryfikacja (Wave 5)
+- [x] 03-01-PLAN.md — Szkielet HTML z CSS druku A4 + Sekcja F: Fundament i posadzka (Wave 1)
+- [x] 03-02-PLAN.md — Sekcja K: Konstrukcja stalowa + plan rozkroju profili FFD (Wave 2)
+- [x] 03-03-PLAN.md — Sekcja P: Poszycie, obrobki blacharskie, elementy zlaczne (Wave 3)
+- [x] 03-04-PLAN.md — Sekcja I: Instalacje (bramy, wentylacja, odwodnienie, antykorozja, elektryka, warsztat) (Wave 4)
+- [x] 03-05-PLAN.md — Podsumowanie zbiorcze, rozklad kosztow, rezerwa budzetowa, weryfikacja (Wave 5)
 
 ### Phase 4: Dokumentacja Konstrukcji Stalowej i Antykorozji
 **Goal**: Dokumentacja opisuje proces prefabrykacji i malowania -- czytelnik wie jak pociac, spawac i pomalowac kazda rame
@@ -175,7 +175,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8
 |-------|---------------|--------|-----------|
 | 1. Obliczenia Obciazen | 3/3 | Complete | 2026-02-06 |
 | 2. Rysunki Techniczne | 3/3 | Complete | 2026-02-06 |
-| 3. Zestawienie Materialowe | 0/5 | Planned | - |
+| 3. Zestawienie Materialowe | 5/5 | Complete | 2026-02-07 |
 | 4. Konstrukcja Stalowa | 0/4 | Not started | - |
 | 5. Poszycie i Bramy | 0/4 | Not started | - |
 | 6. Instalacje Elektryczne | 0/4 | Not started | - |
@@ -184,4 +184,4 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8
 
 ---
 *Roadmap created: 2026-02-06*
-*Last updated: 2026-02-07 (Phase 3 planned)*
+*Last updated: 2026-02-07 (Phase 3 complete)*
