@@ -1085,9 +1085,616 @@
     Koszt uszczelek to ~150 PLN -- koszt naprawy przeciekajacego dachu to wielokrotnosc.
   </div>
 
-  <!-- SEKCJA A.5 SCIANY T-18 -->
-  <h3 id="sec-a5">A.5. Blacha scienna T-18</h3>
-  <p><i>Sekcja zostanie uzupelniona w planie 05-02.</i></p>
+  <!-- ============================================= -->
+  <!-- A.5. BLACHA SCIENNA T-18                      -->
+  <!-- ============================================= -->
+  <h3 id="sec-a5" class="section-break">A.5. Blacha scienna T-18</h3>
+
+  <p>Sciany garazu pokrywamy blacha trapezowa T-18 o grubosci 0.50 mm, mocowana <b>PIONOWO</b> (fale pionowe).
+  Arkusze o szerokosci uzytkowej ~1000 mm. Wysokosc arkuszy jest <b>zmienna</b> na scianach bocznych
+  (spadek dachu 1.6&deg;) i stala na scianie tylnej.</p>
+
+  <div class="qc-check">
+    <b>FORMULA WYSOKOSCI ARKUSZY (sciany boczne):</b><br><br>
+    <b>h(y) = 2600 - (200 / 7000) &times; y</b> &nbsp; [mm]<br><br>
+    gdzie y = odleglosc od frontu (y=0) do tylu (y=7000 mm).<br>
+    Przyklad: y=2330 mm (S5/S7) &rarr; h = 2600 - 200/7000 &times; 2330 = 2600 - 66.6 = <b>2533 mm</b><br>
+    Przyklad: y=4670 mm (S6/S8) &rarr; h = 2600 - 200/7000 &times; 4670 = 2600 - 133.4 = <b>2467 mm</b><br>
+    Przyklad: y=7000 mm (S9/S11) &rarr; h = 2600 - 200 = <b>2400 mm</b>
+  </div>
+
+  <div class="tip-box">
+    <b>Kierunek ukladania:</b> od strony TYLNEJ (wschod, S9/S11) w kierunku FRONTOWEJ (zachod, S1/S4).<br>
+    Zaklady boczne orientujemy tak, by wiatr zachodni nie wpychal wody pod zaklady -- identyczna zasada jak na dachu.
+  </div>
+
+  <!-- A.5a. Uklad arkuszy -- sciana boczna lewa -->
+  <h3>A.5a. Uklad arkuszy T-18 -- sciana boczna lewa</h3>
+
+  <p style="font-size:8pt;">Widok elewacji bocznej lewej (od zewnatrz, patrz w kierunku +x).
+  Slupki: S1 (y=0, h=2600), S5 (y=2330, h=2533), S6 (y=4670, h=2467), S9 (y=7000, h=2400).
+  Trzy pola: 2330 mm kazde. T-18 pionowo, szer. uzyt. ~1000 mm.</p>
+
+  <div class="sheet-layout">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 280" width="640" height="270">
+      <defs>
+        <marker id="arrowSW" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+          <path d="M0,0 L8,3 L0,6 Z" fill="#00a000"/>
+        </marker>
+      </defs>
+
+      <!-- Title -->
+      <text x="330" y="16" text-anchor="middle" font-size="10" font-weight="bold" fill="#333">Sciana boczna lewa -- uklad arkuszy T-18 (widok z zewnatrz)</text>
+
+      <!-- Wall outline (trapezoid: h_front=2600 at left, h_back=2400 at right) -->
+      <!-- SVG mapping: y=0 (front) -> SVG left x=60; y=7000 -> SVG right x=600 -->
+      <!-- Heights: h=2600 -> SVG height 195px; h=2400 -> 180px (scale: 0.075px/mm) -->
+      <!-- Ground line at SVG y=230 -->
+      <polygon points="60,35 600,50 600,230 60,230" fill="none" stroke="#333" stroke-width="2"/>
+
+      <!-- Roof slope line (top edge) -->
+      <line x1="60" y1="35" x2="600" y2="50" stroke="#333" stroke-width="2"/>
+      <!-- Ground -->
+      <line x1="50" y1="230" x2="610" y2="230" stroke="#333" stroke-width="2"/>
+
+      <!-- Columns -->
+      <!-- S1 (y=0, h=2600) at SVG x=60 -->
+      <line x1="60" y1="35" x2="60" y2="230" stroke="#666" stroke-width="3"/>
+      <text x="60" y="247" text-anchor="middle" font-size="7" fill="#666" font-weight="bold">S1</text>
+      <text x="60" y="256" text-anchor="middle" font-size="6" fill="#888">y=0</text>
+      <text x="46" y="130" font-size="6" fill="#888" transform="rotate(-90,46,130)">h=2600</text>
+
+      <!-- S5 (y=2330, h=2533) at SVG x=240 -->
+      <line x1="240" y1="40" x2="240" y2="230" stroke="#666" stroke-width="3"/>
+      <text x="240" y="247" text-anchor="middle" font-size="7" fill="#666" font-weight="bold">S5</text>
+      <text x="240" y="256" text-anchor="middle" font-size="6" fill="#888">y=2330</text>
+
+      <!-- S6 (y=4670, h=2467) at SVG x=420 -->
+      <line x1="420" y1="45" x2="420" y2="230" stroke="#666" stroke-width="3"/>
+      <text x="420" y="247" text-anchor="middle" font-size="7" fill="#666" font-weight="bold">S6</text>
+      <text x="420" y="256" text-anchor="middle" font-size="6" fill="#888">y=4670</text>
+
+      <!-- S9 (y=7000, h=2400) at SVG x=600 -->
+      <line x1="600" y1="50" x2="600" y2="230" stroke="#666" stroke-width="3"/>
+      <text x="600" y="247" text-anchor="middle" font-size="7" fill="#666" font-weight="bold">S9</text>
+      <text x="600" y="256" text-anchor="middle" font-size="6" fill="#888">y=7000</text>
+
+      <!-- Girt lines (horizontal) at h=800 and h=1600 -->
+      <!-- h=800 -> SVG y = 230 - 800*0.075 = 170 -->
+      <line x1="60" y1="170" x2="600" y2="170" stroke="#999" stroke-width="1" stroke-dasharray="4,3"/>
+      <text x="615" y="174" font-size="6" fill="#999">h=800</text>
+      <!-- h=1600 -> SVG y = 230 - 1600*0.075 = 110 -->
+      <line x1="60" y1="110" x2="600" y2="110" stroke="#999" stroke-width="1" stroke-dasharray="4,3"/>
+      <text x="615" y="114" font-size="6" fill="#999">h=1600</text>
+
+      <!-- Sheet numbering: from S9 (east/rear) to S1 (west/front) -->
+      <!-- Pole 1 (S9-S6): 2330mm -> ~2.3 arkusze -> 3 sheets: #1, #2, #3 -->
+      <!-- Pole 2 (S6-S5): 2340mm -> ~2.3 arkusze -> 2 sheets: #4, #5 (overlap) -->
+      <!-- Pole 3 (S5-S1): 2330mm -> ~2.3 arkusze -> 3 sheets: #6, #7 (with overlap from previous) -->
+      <!-- Total: ~7 sheets per side wall (7000/1000=7, accounting for overlaps ~8) -->
+
+      <!-- Sheets in pole 1 (S9-S6, x=600 to x=420) -->
+      <rect x="525" y="52" width="73" height="176" fill="#dce8f8" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="561" cy="140" r="10" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="561" y="144" text-anchor="middle" font-size="9" font-weight="bold" fill="#4a86c8">1</text>
+
+      <rect x="450" y="50" width="73" height="178" fill="#dce8f8" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="486" cy="140" r="10" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="486" y="144" text-anchor="middle" font-size="9" font-weight="bold" fill="#4a86c8">2</text>
+
+      <!-- Sheets in pole 2 (S6-S5, x=420 to x=240) -->
+      <rect x="375" y="47" width="73" height="181" fill="#dce8f8" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="411" cy="140" r="10" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="411" y="144" text-anchor="middle" font-size="9" font-weight="bold" fill="#4a86c8">3</text>
+
+      <rect x="300" y="45" width="73" height="183" fill="#dce8f8" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="336" cy="140" r="10" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="336" y="144" text-anchor="middle" font-size="9" font-weight="bold" fill="#4a86c8">4</text>
+
+      <!-- Sheets in pole 3 (S5-S1, x=240 to x=60) -->
+      <rect x="225" y="42" width="73" height="186" fill="#dce8f8" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="261" cy="140" r="10" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="261" y="144" text-anchor="middle" font-size="9" font-weight="bold" fill="#4a86c8">5</text>
+
+      <rect x="150" y="39" width="73" height="189" fill="#dce8f8" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="186" cy="140" r="10" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="186" y="144" text-anchor="middle" font-size="9" font-weight="bold" fill="#4a86c8">6</text>
+
+      <rect x="62" y="37" width="86" height="191" fill="#dce8f8" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="105" cy="140" r="10" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="105" y="144" text-anchor="middle" font-size="9" font-weight="bold" fill="#4a86c8">7</text>
+
+      <!-- Direction arrow E->W (right to left) -->
+      <line x1="580" y1="268" x2="100" y2="268" stroke="#00a000" stroke-width="2" marker-end="url(#arrowSW)"/>
+      <text x="340" y="278" text-anchor="middle" font-size="8" font-weight="bold" fill="#00a000">Kierunek ukladania: E (tyl) --&gt; W (front) ark. 1 --&gt; 7</text>
+
+      <!-- Panel widths -->
+      <text x="510" y="27" text-anchor="middle" font-size="7" fill="#888">pole 1 (S9-S6): 2330 mm</text>
+      <text x="330" y="27" text-anchor="middle" font-size="7" fill="#888">pole 2 (S6-S5): 2340 mm</text>
+      <text x="150" y="27" text-anchor="middle" font-size="7" fill="#888">pole 3 (S5-S1): 2330 mm</text>
+    </svg>
+  </div>
+
+  <p style="font-size:8pt; color:#555;">Uwaga: arkusze docinane na budowie wg formuly h(y). Kazdy arkusz mierz indywidualnie -- odchylka spawalnicza do &plusmn;5 mm.</p>
+
+  <!-- A.5b. Uklad arkuszy -- sciana boczna prawa -->
+  <h3>A.5b. Uklad arkuszy T-18 -- sciana boczna prawa</h3>
+
+  <p style="font-size:8pt;">Widok elewacji bocznej prawej (od zewnatrz, patrz w kierunku -x). Lustrzane odbicie sciany lewej.
+  Slupki: S4 (y=0, h=2600), S7 (y=2330, h=2533), S8 (y=4670, h=2467), S11 (y=7000, h=2400).
+  Identyczny uklad 7 arkuszy, kierunek ukladania E (S11) &rarr; W (S4).</p>
+
+  <div class="sheet-layout">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 280" width="640" height="270">
+      <!-- Title -->
+      <text x="330" y="16" text-anchor="middle" font-size="10" font-weight="bold" fill="#333">Sciana boczna prawa -- uklad arkuszy T-18 (widok z zewnatrz)</text>
+
+      <!-- Wall outline (mirror: h_front=2600 at RIGHT, h_back=2400 at LEFT) -->
+      <polygon points="60,50 600,35 600,230 60,230" fill="none" stroke="#333" stroke-width="2"/>
+      <line x1="60" y1="50" x2="600" y2="35" stroke="#333" stroke-width="2"/>
+      <line x1="50" y1="230" x2="610" y2="230" stroke="#333" stroke-width="2"/>
+
+      <!-- Columns (mirrored) -->
+      <!-- S11 (y=7000, h=2400) at SVG x=60 -->
+      <line x1="60" y1="50" x2="60" y2="230" stroke="#666" stroke-width="3"/>
+      <text x="60" y="247" text-anchor="middle" font-size="7" fill="#666" font-weight="bold">S11</text>
+      <text x="60" y="256" text-anchor="middle" font-size="6" fill="#888">y=7000</text>
+
+      <!-- S8 (y=4670, h=2467) at SVG x=240 -->
+      <line x1="240" y1="45" x2="240" y2="230" stroke="#666" stroke-width="3"/>
+      <text x="240" y="247" text-anchor="middle" font-size="7" fill="#666" font-weight="bold">S8</text>
+      <text x="240" y="256" text-anchor="middle" font-size="6" fill="#888">y=4670</text>
+
+      <!-- S7 (y=2330, h=2533) at SVG x=420 -->
+      <line x1="420" y1="40" x2="420" y2="230" stroke="#666" stroke-width="3"/>
+      <text x="420" y="247" text-anchor="middle" font-size="7" fill="#666" font-weight="bold">S7</text>
+      <text x="420" y="256" text-anchor="middle" font-size="6" fill="#888">y=2330</text>
+
+      <!-- S4 (y=0, h=2600) at SVG x=600 -->
+      <line x1="600" y1="35" x2="600" y2="230" stroke="#666" stroke-width="3"/>
+      <text x="600" y="247" text-anchor="middle" font-size="7" fill="#666" font-weight="bold">S4</text>
+      <text x="600" y="256" text-anchor="middle" font-size="6" fill="#888">y=0</text>
+
+      <!-- Girt lines -->
+      <line x1="60" y1="170" x2="600" y2="170" stroke="#999" stroke-width="1" stroke-dasharray="4,3"/>
+      <text x="615" y="174" font-size="6" fill="#999">h=800</text>
+      <line x1="60" y1="110" x2="600" y2="110" stroke="#999" stroke-width="1" stroke-dasharray="4,3"/>
+      <text x="615" y="114" font-size="6" fill="#999">h=1600</text>
+
+      <!-- Sheets 1-7 (from S11 east to S4 west, mirrored view) -->
+      <rect x="62" y="52" width="73" height="176" fill="#dce8f8" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="98" cy="140" r="10" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="98" y="144" text-anchor="middle" font-size="9" font-weight="bold" fill="#4a86c8">1</text>
+
+      <rect x="137" y="50" width="73" height="178" fill="#dce8f8" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="173" cy="140" r="10" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="173" y="144" text-anchor="middle" font-size="9" font-weight="bold" fill="#4a86c8">2</text>
+
+      <rect x="212" y="47" width="73" height="181" fill="#dce8f8" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="248" cy="140" r="10" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="248" y="144" text-anchor="middle" font-size="9" font-weight="bold" fill="#4a86c8">3</text>
+
+      <rect x="287" y="45" width="73" height="183" fill="#dce8f8" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="323" cy="140" r="10" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="323" y="144" text-anchor="middle" font-size="9" font-weight="bold" fill="#4a86c8">4</text>
+
+      <rect x="362" y="42" width="73" height="186" fill="#dce8f8" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="398" cy="140" r="10" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="398" y="144" text-anchor="middle" font-size="9" font-weight="bold" fill="#4a86c8">5</text>
+
+      <rect x="437" y="39" width="73" height="189" fill="#dce8f8" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="473" cy="140" r="10" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="473" y="144" text-anchor="middle" font-size="9" font-weight="bold" fill="#4a86c8">6</text>
+
+      <rect x="512" y="37" width="86" height="191" fill="#dce8f8" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="555" cy="140" r="10" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="555" y="144" text-anchor="middle" font-size="9" font-weight="bold" fill="#4a86c8">7</text>
+
+      <!-- Direction arrow E->W (left to right on this mirror view) -->
+      <line x1="80" y1="268" x2="560" y2="268" stroke="#00a000" stroke-width="2" marker-end="url(#arrowSW)"/>
+      <text x="340" y="278" text-anchor="middle" font-size="8" font-weight="bold" fill="#00a000">Kierunek ukladania: E (tyl, S11) --&gt; W (front, S4) ark. 1 --&gt; 7</text>
+
+      <!-- Panel widths -->
+      <text x="150" y="27" text-anchor="middle" font-size="7" fill="#888">pole 1 (S11-S8): 2330 mm</text>
+      <text x="330" y="27" text-anchor="middle" font-size="7" fill="#888">pole 2 (S8-S7): 2340 mm</text>
+      <text x="510" y="27" text-anchor="middle" font-size="7" fill="#888">pole 3 (S7-S4): 2330 mm</text>
+    </svg>
+  </div>
+
+  <!-- A.5c. Uklad arkuszy -- sciana tylna -->
+  <h3>A.5c. Uklad arkuszy T-18 -- sciana tylna</h3>
+
+  <p style="font-size:8pt;">Widok elewacji tylnej (od zewnatrz, patrz w kierunku -y).
+  Stala wysokosc 2400 mm. Dlugosc efektywna: od S9 (x=40) do S11 (x=7960) = 7920 mm.
+  Slupki: S9 (x=40), S10 (x=4000), S11 (x=7960). T-18 pionowo, szer. uzyt. ~1000 mm = 8 arkuszy.</p>
+
+  <div class="sheet-layout">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 230" width="640" height="225">
+      <!-- Title -->
+      <text x="330" y="16" text-anchor="middle" font-size="10" font-weight="bold" fill="#333">Sciana tylna -- uklad arkuszy T-18 (widok z zewnatrz)</text>
+
+      <!-- Wall outline (rectangle: h=2400 constant) -->
+      <!-- SVG: x=60..600 (7920mm), y=30..180 (2400mm, scale 0.0625) -->
+      <rect x="60" y="30" width="540" height="150" fill="none" stroke="#333" stroke-width="2"/>
+      <!-- Ground -->
+      <line x1="50" y1="180" x2="610" y2="180" stroke="#333" stroke-width="2"/>
+
+      <!-- Columns -->
+      <!-- S9 (x=40) at SVG x=60 -->
+      <line x1="60" y1="28" x2="60" y2="182" stroke="#666" stroke-width="3"/>
+      <text x="60" y="197" text-anchor="middle" font-size="7" fill="#666" font-weight="bold">S9</text>
+
+      <!-- S10 (x=4000) at SVG x=330 -->
+      <line x1="330" y1="28" x2="330" y2="182" stroke="#666" stroke-width="3"/>
+      <text x="330" y="197" text-anchor="middle" font-size="7" fill="#666" font-weight="bold">S10</text>
+
+      <!-- S11 (x=7960) at SVG x=600 -->
+      <line x1="600" y1="28" x2="600" y2="182" stroke="#666" stroke-width="3"/>
+      <text x="600" y="197" text-anchor="middle" font-size="7" fill="#666" font-weight="bold">S11</text>
+
+      <!-- Girt lines -->
+      <line x1="60" y1="130" x2="600" y2="130" stroke="#999" stroke-width="1" stroke-dasharray="4,3"/>
+      <text x="615" y="134" font-size="6" fill="#999">h=800</text>
+      <line x1="60" y1="80" x2="600" y2="80" stroke="#999" stroke-width="1" stroke-dasharray="4,3"/>
+      <text x="615" y="84" font-size="6" fill="#999">h=1600</text>
+
+      <!-- 8 sheets across 7920mm -->
+      <rect x="62" y="32" width="63" height="146" fill="#dce8f8" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="93" cy="105" r="9" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="93" y="109" text-anchor="middle" font-size="8" font-weight="bold" fill="#4a86c8">1</text>
+
+      <rect x="127" y="32" width="63" height="146" fill="#dce8f8" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="158" cy="105" r="9" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="158" y="109" text-anchor="middle" font-size="8" font-weight="bold" fill="#4a86c8">2</text>
+
+      <rect x="192" y="32" width="63" height="146" fill="#dce8f8" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="223" cy="105" r="9" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="223" y="109" text-anchor="middle" font-size="8" font-weight="bold" fill="#4a86c8">3</text>
+
+      <rect x="257" y="32" width="63" height="146" fill="#dce8f8" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="288" cy="105" r="9" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="288" y="109" text-anchor="middle" font-size="8" font-weight="bold" fill="#4a86c8">4</text>
+
+      <rect x="332" y="32" width="63" height="146" fill="#dce8f8" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="363" cy="105" r="9" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="363" y="109" text-anchor="middle" font-size="8" font-weight="bold" fill="#4a86c8">5</text>
+
+      <rect x="397" y="32" width="63" height="146" fill="#dce8f8" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="428" cy="105" r="9" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="428" y="109" text-anchor="middle" font-size="8" font-weight="bold" fill="#4a86c8">6</text>
+
+      <rect x="462" y="32" width="63" height="146" fill="#dce8f8" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="493" cy="105" r="9" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="493" y="109" text-anchor="middle" font-size="8" font-weight="bold" fill="#4a86c8">7</text>
+
+      <rect x="527" y="32" width="71" height="146" fill="#dce8f8" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="562" cy="105" r="9" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="562" y="109" text-anchor="middle" font-size="8" font-weight="bold" fill="#4a86c8">8</text>
+
+      <!-- Height label -->
+      <text x="45" y="110" text-anchor="end" font-size="7" fill="#888" transform="rotate(-90,45,110)">h=2400 mm</text>
+
+      <!-- Width dimension -->
+      <line x1="60" y1="210" x2="600" y2="210" stroke="#333" stroke-width="0.5"/>
+      <line x1="60" y1="207" x2="60" y2="213" stroke="#333" stroke-width="0.5"/>
+      <line x1="600" y1="207" x2="600" y2="213" stroke="#333" stroke-width="0.5"/>
+      <text x="330" y="221" text-anchor="middle" font-size="8" fill="#333">7920 mm (S9-S11)</text>
+    </svg>
+  </div>
+
+  <!-- A.5d. Uklad arkuszy -- sciana frontowa -->
+  <h3>A.5d. Uklad arkuszy T-18 -- sciana frontowa</h3>
+
+  <p style="font-size:8pt;">Widok elewacji frontowej (od zewnatrz, patrz w kierunku +y).
+  Dwa otwory bramowe 3000&times;2200 mm (S2-SC i SC-S3). Nadproza na h=2200 mm, platew P1 na h=2600 mm.
+  Fragmenty T-18: F1 (lewy bok), F2 (nad brama lewa), F3 (nad brama prawa), F4 (prawy bok).</p>
+
+  <div class="sheet-layout">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 280" width="640" height="270">
+      <!-- Title -->
+      <text x="330" y="16" text-anchor="middle" font-size="10" font-weight="bold" fill="#333">Sciana frontowa -- uklad arkuszy T-18 (widok z zewnatrz)</text>
+
+      <!-- Wall outline h=2600 -->
+      <rect x="60" y="30" width="540" height="195" fill="none" stroke="#333" stroke-width="2"/>
+      <!-- Ground -->
+      <line x1="50" y1="225" x2="610" y2="225" stroke="#333" stroke-width="2"/>
+
+      <!-- Columns -->
+      <!-- S1 (x=40) at SVG x=60 -->
+      <line x1="60" y1="28" x2="60" y2="227" stroke="#666" stroke-width="3"/>
+      <text x="60" y="242" text-anchor="middle" font-size="7" fill="#666" font-weight="bold">S1</text>
+
+      <!-- S2 (x=910) at SVG x=119 -->
+      <line x1="119" y1="28" x2="119" y2="227" stroke="#666" stroke-width="3"/>
+      <text x="119" y="242" text-anchor="middle" font-size="7" fill="#666" font-weight="bold">S2</text>
+
+      <!-- SC (x=4000) at SVG x=330 -->
+      <line x1="330" y1="28" x2="330" y2="227" stroke="#666" stroke-width="3"/>
+      <text x="330" y="242" text-anchor="middle" font-size="7" fill="#666" font-weight="bold">SC</text>
+
+      <!-- S3 (x=7090) at SVG x=541 -->
+      <line x1="541" y1="28" x2="541" y2="227" stroke="#666" stroke-width="3"/>
+      <text x="541" y="242" text-anchor="middle" font-size="7" fill="#666" font-weight="bold">S3</text>
+
+      <!-- S4 (x=7960) at SVG x=600 -->
+      <line x1="600" y1="28" x2="600" y2="227" stroke="#666" stroke-width="3"/>
+      <text x="600" y="242" text-anchor="middle" font-size="7" fill="#666" font-weight="bold">S4</text>
+
+      <!-- Gate openings (3000x2200 each) -->
+      <!-- Gate left: S2(x=119) to SC(x=330), h=0..2200 -> SVG y=225 to y=60 -->
+      <!-- Nadproze at h=2200 -> SVG y = 225 - 2200*0.075 = 60 -->
+      <rect x="121" y="60" width="207" height="163" fill="#fff" stroke="#cc0000" stroke-width="2"/>
+      <text x="224" y="148" text-anchor="middle" font-size="9" fill="#cc0000" font-weight="bold">BRAMA L</text>
+      <text x="224" y="160" text-anchor="middle" font-size="7" fill="#cc0000">3000 x 2200 mm</text>
+
+      <!-- Gate right: SC(x=330) to S3(x=541), h=0..2200 -->
+      <rect x="332" y="60" width="207" height="163" fill="#fff" stroke="#cc0000" stroke-width="2"/>
+      <text x="435" y="148" text-anchor="middle" font-size="9" fill="#cc0000" font-weight="bold">BRAMA P</text>
+      <text x="435" y="160" text-anchor="middle" font-size="7" fill="#cc0000">3000 x 2200 mm</text>
+
+      <!-- Nadproze line at h=2200 -->
+      <line x1="119" y1="60" x2="541" y2="60" stroke="#999" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <text x="615" y="64" font-size="6" fill="#999">h=2200</text>
+
+      <!-- Fragment F1: left side (S1-S2, 870mm wide, h=2600) -->
+      <rect x="62" y="32" width="55" height="191" fill="#dce8f8" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1.5"/>
+      <circle cx="89" cy="130" r="10" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="89" y="134" text-anchor="middle" font-size="9" font-weight="bold" fill="#4a86c8">F1</text>
+
+      <!-- Fragment F2: above gate left (S2-SC, 3000mm wide, h=2200-2600 = 400mm high) -->
+      <rect x="121" y="32" width="207" height="26" fill="#e8daf8" fill-opacity="0.7" stroke="#8855aa" stroke-width="1.5"/>
+      <text x="224" y="50" text-anchor="middle" font-size="9" font-weight="bold" fill="#8855aa">F2</text>
+      <text x="224" y="25" text-anchor="middle" font-size="6" fill="#8855aa">3000 x ~400 mm</text>
+
+      <!-- Fragment F3: above gate right (SC-S3, 3000mm wide, h=2200-2600 = 400mm high) -->
+      <rect x="332" y="32" width="207" height="26" fill="#e8daf8" fill-opacity="0.7" stroke="#8855aa" stroke-width="1.5"/>
+      <text x="435" y="50" text-anchor="middle" font-size="9" font-weight="bold" fill="#8855aa">F3</text>
+      <text x="435" y="25" text-anchor="middle" font-size="6" fill="#8855aa">3000 x ~400 mm</text>
+
+      <!-- Fragment F4: right side (S3-S4, 870mm wide, h=2600) -->
+      <rect x="543" y="32" width="55" height="191" fill="#dce8f8" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1.5"/>
+      <circle cx="570" cy="130" r="10" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="570" y="134" text-anchor="middle" font-size="9" font-weight="bold" fill="#4a86c8">F4</text>
+
+      <!-- Dimension labels -->
+      <line x1="60" y1="260" x2="119" y2="260" stroke="#888" stroke-width="0.5"/>
+      <text x="89" y="271" text-anchor="middle" font-size="6" fill="#888">870 mm</text>
+      <line x1="119" y1="260" x2="330" y2="260" stroke="#888" stroke-width="0.5"/>
+      <text x="224" y="271" text-anchor="middle" font-size="6" fill="#888">3090 mm (brama L)</text>
+      <line x1="330" y1="260" x2="541" y2="260" stroke="#888" stroke-width="0.5"/>
+      <text x="435" y="271" text-anchor="middle" font-size="6" fill="#888">3090 mm (brama P)</text>
+      <line x1="541" y1="260" x2="600" y2="260" stroke="#888" stroke-width="0.5"/>
+      <text x="570" y="271" text-anchor="middle" font-size="6" fill="#888">870 mm</text>
+    </svg>
+  </div>
+
+  <div class="tip-box">
+    <b>Fragmenty frontowe:</b><br>
+    <b>F1, F4:</b> 1 arkusz T-18 kazdy, docinany na szer. ~870 mm, wys. 2600 mm. Montaz PRZED obrobkami przy bramach.<br>
+    <b>F2, F3:</b> Pas T-18 nad bramami, wys. ~400 mm (od nadproza h=2200 do P1 h=2600). Mocowanie wkretami 4.8x35 EPDM
+    do nadproza (dolna krawedz) i P1 (gorna krawedz). 3 arkusze na kazdy fragment (3000/1000=3).
+  </div>
+
+  <!-- A.5e. Schemat wzorca wkretow T-18 -->
+  <h3>A.5e. Schemat wzorca wkretow T-18 (sciany)</h3>
+
+  <div class="danger-box">
+    <div class="danger-icon">SCIANY = DOLINA FALI (nie grzbiet!)</div>
+    <div class="danger-content">
+      Na scianach wkrety ida w <b>DOLINE</b> fali T-18 -- odwrotnie niz na dachu!<br>
+      W dolinie blacha przylega do rygla/slupa -- wkret DOCISKA blachy do konstrukcji.<br>
+      Na grzbiecie blacha nie ma kontaktu z ryglem -- wkret przyciskalby powietrze.
+    </div>
+  </div>
+
+  <div class="screw-pattern">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 320" width="500" height="310">
+      <!-- Title -->
+      <text x="260" y="15" text-anchor="middle" font-size="10" font-weight="bold" fill="#333">Wzorzec wkretow -- 1 arkusz scienny T-18</text>
+
+      <!-- Profile T-18 at top (cross-section) -->
+      <text x="10" y="35" font-size="7" fill="#666">Profil T-18 (przekroj):</text>
+      <!-- T-18: narrower profile, ~18mm high, 11 ridges in 1000mm -->
+      <path d="M30,55 L30,46 L50,46 L50,55 L70,55 L70,46 L90,46 L90,55 L110,55 L110,46 L130,46 L130,55 L150,55 L150,46 L170,46 L170,55 L190,55 L190,46 L210,46 L210,55 L230,55 L230,46 L250,46 L250,55 L270,55 L270,46 L290,46 L290,55"
+        fill="none" stroke="#77aadd" stroke-width="2"/>
+
+      <!-- Valley/Crest labels with arrows -->
+      <text x="40" y="42" text-anchor="middle" font-size="6" fill="#cc0000">grzbiet</text>
+      <text x="60" y="66" text-anchor="middle" font-size="6" fill="#00a000" font-weight="bold">DOLINA</text>
+      <!-- Down arrow to valley -->
+      <line x1="60" y1="56" x2="60" y2="62" stroke="#00a000" stroke-width="1.5"/>
+
+      <!-- Mark: screw goes in VALLEY -->
+      <circle cx="60" cy="55" r="3" fill="#00a000"/>
+      <circle cx="100" cy="55" r="3" fill="#00a000"/>
+      <circle cx="140" cy="55" r="3" fill="#00a000"/>
+      <circle cx="180" cy="55" r="3" fill="#00a000"/>
+      <circle cx="220" cy="55" r="3" fill="#00a000"/>
+      <circle cx="260" cy="55" r="3" fill="#00a000"/>
+
+      <!-- Girt grid: 3 girts at h=800, h=1600, top (h=2400+) -->
+      <text x="8" y="98" font-size="7" fill="#666" font-weight="bold">gora</text>
+      <text x="8" y="148" font-size="7" fill="#666">rygiel h=1600</text>
+      <text x="8" y="198" font-size="7" fill="#666">rygiel h=800</text>
+      <text x="8" y="248" font-size="7" fill="#666" font-weight="bold">dol</text>
+
+      <!-- Girt horizontal lines -->
+      <line x1="50" y1="95" x2="310" y2="95" stroke="#ccc" stroke-width="0.5"/>
+      <line x1="50" y1="145" x2="310" y2="145" stroke="#ccc" stroke-width="0.5"/>
+      <line x1="50" y1="195" x2="310" y2="195" stroke="#ccc" stroke-width="0.5"/>
+      <line x1="50" y1="245" x2="310" y2="245" stroke="#ccc" stroke-width="0.5"/>
+
+      <!-- Valleys at x: 60, 100, 140, 180, 220, 260 (6 fastening valleys in T-18 width 1000mm) -->
+      <!-- We show 11 valleys for T-18 profile -->
+
+      <!-- TOP EDGE (gora): KAZDA dolina -->
+      <circle cx="60" cy="95" r="3" fill="#00a000"/>
+      <circle cx="80" cy="95" r="3" fill="#00a000"/>
+      <circle cx="100" cy="95" r="3" fill="#00a000"/>
+      <circle cx="120" cy="95" r="3" fill="#00a000"/>
+      <circle cx="140" cy="95" r="3" fill="#00a000"/>
+      <circle cx="160" cy="95" r="3" fill="#00a000"/>
+      <circle cx="180" cy="95" r="3" fill="#00a000"/>
+      <circle cx="200" cy="95" r="3" fill="#00a000"/>
+      <circle cx="220" cy="95" r="3" fill="#00a000"/>
+      <circle cx="240" cy="95" r="3" fill="#00a000"/>
+      <circle cx="260" cy="95" r="3" fill="#00a000"/>
+
+      <!-- RYGIEL h=1600 (srodkowy): CO 2. dolina -->
+      <circle cx="60" cy="145" r="3" fill="#00a000"/>
+      <circle cx="100" cy="145" r="3" fill="#00a000"/>
+      <circle cx="140" cy="145" r="3" fill="#00a000"/>
+      <circle cx="180" cy="145" r="3" fill="#00a000"/>
+      <circle cx="220" cy="145" r="3" fill="#00a000"/>
+      <circle cx="260" cy="145" r="3" fill="#00a000"/>
+
+      <!-- RYGIEL h=800 (srodkowy): CO 2. dolina -->
+      <circle cx="60" cy="195" r="3" fill="#00a000"/>
+      <circle cx="100" cy="195" r="3" fill="#00a000"/>
+      <circle cx="140" cy="195" r="3" fill="#00a000"/>
+      <circle cx="180" cy="195" r="3" fill="#00a000"/>
+      <circle cx="220" cy="195" r="3" fill="#00a000"/>
+      <circle cx="260" cy="195" r="3" fill="#00a000"/>
+
+      <!-- DOL (dolna krawedz): KAZDA dolina -->
+      <circle cx="60" cy="245" r="3" fill="#00a000"/>
+      <circle cx="80" cy="245" r="3" fill="#00a000"/>
+      <circle cx="100" cy="245" r="3" fill="#00a000"/>
+      <circle cx="120" cy="245" r="3" fill="#00a000"/>
+      <circle cx="140" cy="245" r="3" fill="#00a000"/>
+      <circle cx="160" cy="245" r="3" fill="#00a000"/>
+      <circle cx="180" cy="245" r="3" fill="#00a000"/>
+      <circle cx="200" cy="245" r="3" fill="#00a000"/>
+      <circle cx="220" cy="245" r="3" fill="#00a000"/>
+      <circle cx="240" cy="245" r="3" fill="#00a000"/>
+      <circle cx="260" cy="245" r="3" fill="#00a000"/>
+
+      <!-- Zone labels (right side) -->
+      <text x="325" y="98" font-size="8" fill="#cc0000" font-weight="bold">GORNA KRAWEDZ</text>
+      <text x="325" y="108" font-size="7" fill="#cc0000">kazda dolina = 11 wkr.</text>
+
+      <text x="325" y="148" font-size="8" fill="#0000a0" font-weight="bold">RYGIEL SRODKOWY</text>
+      <text x="325" y="158" font-size="7" fill="#0000a0">co 2. dolina = 6 wkr.</text>
+
+      <text x="325" y="198" font-size="8" fill="#0000a0" font-weight="bold">RYGIEL DOLNY</text>
+      <text x="325" y="208" font-size="7" fill="#0000a0">co 2. dolina = 6 wkr.</text>
+
+      <text x="325" y="248" font-size="8" fill="#cc0000" font-weight="bold">DOLNA KRAWEDZ</text>
+      <text x="325" y="258" font-size="7" fill="#cc0000">kazda dolina = 11 wkr.</text>
+
+      <!-- Legend -->
+      <circle cx="60" cy="285" r="3" fill="#00a000"/>
+      <text x="70" y="288" font-size="7" fill="#333">= wkret 4.8x35 EPDM w DOLINIE fali T-18</text>
+
+      <!-- Key difference callout -->
+      <rect x="50" y="296" width="420" height="18" fill="#fff0f0" stroke="#cc0000" stroke-width="1" rx="3"/>
+      <text x="260" y="308" text-anchor="middle" font-size="8" font-weight="bold" fill="#cc0000">SCIANY = DOLINA FALI  vs  DACH = GRZBIET FALI</text>
+    </svg>
+  </div>
+
+  <!-- A.5f. Tabela ilosci wkretow sciennych -->
+  <h3>A.5f. Tabela ilosci wkretow sciennych</h3>
+
+  <table class="screw-table">
+    <thead>
+      <tr>
+        <th>Sciana</th>
+        <th>Ilosc arkuszy</th>
+        <th>Wkr./arkusz</th>
+        <th>Razem netto</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Boczna lewa</td>
+        <td class="num">7</td>
+        <td class="num">~34</td>
+        <td class="num">238</td>
+      </tr>
+      <tr>
+        <td>Boczna prawa</td>
+        <td class="num">7</td>
+        <td class="num">~34</td>
+        <td class="num">238</td>
+      </tr>
+      <tr>
+        <td>Tylna</td>
+        <td class="num">8</td>
+        <td class="num">~34</td>
+        <td class="num">272</td>
+      </tr>
+      <tr>
+        <td>Front (F1+F2+F3+F4)</td>
+        <td class="num">~8 (fragmenty)</td>
+        <td class="num">zmienne</td>
+        <td class="num">~52</td>
+      </tr>
+      <tr class="subtotal">
+        <td><b>RAZEM netto</b></td>
+        <td class="num"><b>~30</b></td>
+        <td></td>
+        <td class="num"><b>~700</b></td>
+      </tr>
+      <tr style="background:#f8f8e0;">
+        <td><b>RAZEM brutto (BOM +15%)</b></td>
+        <td></td>
+        <td></td>
+        <td class="num"><b>805 szt.</b></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p style="font-size:8pt; color:#555;">Rozklad wkretow na arkusz: gorna krawedz 11 + rygiel srodkowy 6 + rygiel dolny 6 + dolna krawedz 11 = 34 wkretow/arkusz.
+  Phase 3 BOM: 805 szt. brutto (700 netto + 15% naddatek). Typ: 4.8x35 mm z podkladka EPDM.</p>
+
+  <!-- A.5g. Instrukcja montazu T-18 -->
+  <h3>A.5g. Instrukcja montazu T-18 -- krok po kroku</h3>
+
+  <div class="install-step">
+    <b>Krok 1.</b> Oblicz wysokosc arkusza wg formuly: <b>h(y) = 2600 - (200/7000) &times; y</b>.
+    Dla sciany tylnej: h = 2400 mm (stale). Odmierz i przetnij arkusz T-18 nozycami do blachy (ciecie proste: szlifierka katowa z tarcza 1 mm).
+  </div>
+  <div class="install-step">
+    <b>Krok 2.</b> Rozpocznij od sciany bocznej lewej, arkusz nr 1 przy slupku S9 (tyl, y=7000).
+    Ustaw arkusz pionowo, dolna krawedz na linii gruntu (+0 mm od fundamentu lub startowej listwy okapowej).
+  </div>
+  <div class="install-step">
+    <b>Krok 3.</b> Sprawdz pionowosc arkusza poziomica 60 cm. Gorna krawedz powinna siegnac do linii rygli gorna krawedz sciany (u S9: h=2400 mm).
+  </div>
+  <div class="install-step">
+    <b>Krok 4.</b> Wkrec 2 wkrety tymczasowe na ryglu h=800 mm -- trzymaja arkusz na miejscu.
+  </div>
+  <div class="install-step">
+    <b>Krok 5.</b> Zamocuj dolna krawedz: wkrety 4.8x35 EPDM w <b>KAZDEJ DOLINIE</b> fali T-18 (11 wkretow na krawedz).
+    Docisk: podkladka EPDM wystaje ~1 mm (identyczna zasada jak na dachu).
+  </div>
+  <div class="install-step">
+    <b>Krok 6.</b> Zamocuj gorna krawedz: wkrety 4.8x35 EPDM w kazdej dolinie (11 wkretow).
+  </div>
+  <div class="install-step">
+    <b>Krok 7.</b> Zamocuj na ryglach srodkowych (h=800 i h=1600): wkrety co 2. doline (6 wkretow na rygiel).
+  </div>
+  <div class="install-step">
+    <b>Krok 8.</b> Poloz nastepny arkusz (nr 2) z zakladem min. 1 fala na arkusz nr 1.
+    Zaklad od strony chronionej przed wiatrem (identycznie jak na dachu).
+  </div>
+  <div class="install-step">
+    <b>Krok 9.</b> Powtorz kroki 3-8 dla arkuszy 3-7 (sciana boczna lewa).
+    Kazdy nastepny arkusz: oblicz h(y) indywidualnie -- wysokosc maleje o ~29 mm na kazdy 1000 mm w kierunku tylu.
+  </div>
+  <div class="install-step">
+    <b>Krok 10.</b> Powtorz cala procedure dla sciany bocznej prawej (lustrzanie), sciany tylnej (h=2400 stale, 8 arkuszy) i fragmentow frontowych (F1-F4).
+  </div>
+
+  <div class="qc-check">
+    <b>QC -- kontrola po montazu blachy sciennej:</b><br>
+    <ul style="margin:2pt 0; padding-left:14pt;">
+      <li>Sprawdz, czy WSZYSTKIE wkrety sa w <b>DOLINACH</b> fali (nie grzbietach!).</li>
+      <li>Sprawdz docisk EPDM: podkladka wystaje ~1 mm, blacha nie jest odksztalcona.</li>
+      <li>Sprawdz pionowosc kazdego arkusza -- odchylka max &plusmn;3 mm na wysokosci.</li>
+      <li>Sprawdz zaklady: min. 1 pelna fala, zaklad od strony chronionej przed wiatrem.</li>
+    </ul>
+  </div>
 
   <!-- SEKCJA A.6 OBROBKI SCIENNE -->
   <h3 id="sec-a6">A.6. Obrobki scienne</h3>
