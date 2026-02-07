@@ -15,8 +15,8 @@ Decimal phases appear between their surrounding integers in numeric order.
 - [x] **Phase 1: Obliczenia Obciazen i Dobor Profili** - Uproszczone obliczenia wg PN-EN dla strefy I/I, weryfikacja przekrojow ✅
 - [x] **Phase 2: Architektura i Rysunki Techniczne** - Rzuty, przekroje, siatka slupow, detale polaczen, kotwienie ✅
 - [x] **Phase 3: Zestawienie Materialowe** - Kompletna lista zakupow z ilosciami, wagami i cenami orientacyjnymi ✅
-- [ ] **Phase 4: Dokumentacja Konstrukcji Stalowej i Antykorozji** - Opis techniczny prefabrykacji ram, spawania, malowania
-- [ ] **Phase 5: Poszycie, Bramy i Odwodnienie** - Dokumentacja montazu blachy, obrobek, bram, rynien, wentylacji
+- [x] **Phase 4: Dokumentacja Konstrukcji Stalowej i Antykorozji** - Opis techniczny prefabrykacji ram, spawania, malowania ✅
+- [x] **Phase 5: Poszycie, Bramy i Odwodnienie** - Dokumentacja montazu blachy, obrobek, bram, rynien, wentylacji ✅
 - [ ] **Phase 6: Instalacje Elektryczne** - Schematy 3 obwodow, rozmieszczenie gniazd i opraw, uziemienie
 - [ ] **Phase 7: Instrukcja Step-by-Step** - 5-etapowy przewodnik montazu od fundamentu po wykonczenie
 - [ ] **Phase 8: Wytyczne Ergonomiczne i Strefa Warsztatowa** - Uklad funkcjonalny, ciagi komunikacyjne, wyposazenie warsztatu
@@ -89,10 +89,10 @@ Plans:
 **Plans**: 4 plans in 4 waves
 
 Plans:
-- [ ] 04-01-PLAN.md — Szkielet HTML + tabela parametrow spawania + ramy FA1 i FA2 (Wave 1)
-- [ ] 04-02-PLAN.md — Ramy FA6, FA4, FA5 -- sciana tylna i sciany boczne ze stezeniami X (Wave 2)
-- [ ] 04-03-PLAN.md — Rama bram FA3 + belki dachowe BD1-BD3 + platwie P1-P7 (Wave 3)
-- [ ] 04-04-PLAN.md — Tabela zbiorcza ciec + procedura antykorozyjna + plan malowania (Wave 4)
+- [x] 04-01-PLAN.md — Szkielet HTML + tabela parametrow spawania + ramy FA1 i FA2 (Wave 1)
+- [x] 04-02-PLAN.md — Ramy FA6, FA4, FA5 -- sciana tylna i sciany boczne ze stezeniami X (Wave 2)
+- [x] 04-03-PLAN.md — Rama bram FA3 + belki dachowe BD1-BD3 + platwie P1-P7 (Wave 3)
+- [x] 04-04-PLAN.md — Tabela zbiorcza ciec + procedura antykorozyjna + plan malowania (Wave 4)
 
 ### Phase 5: Poszycie, Bramy i Odwodnienie
 **Goal**: Dokumentacja opisuje montaz poszycia, bram i systemu odwodnienia -- czytelnik wie jak zamknac konstrukcje i odprowadzic wode
@@ -107,10 +107,10 @@ Plans:
 **Plans**: 4 plans in 4 waves
 
 Plans:
-- [ ] 05-01-PLAN.md — Szkielet HTML + CSS + rozdzial A dach: SVG ukladu 8 ark. T-35, wzorzec wkretow, obrobki, uszczelnienia niskonachyleniowe (Wave 1)
-- [ ] 05-02-PLAN.md — Rozdzial A sciany: SVG ukladu T-18 na 4 scianach, wzorzec wkretow w dolinie, obrobki narozne/bramowe, przepusty kablowe (Wave 2)
-- [ ] 05-03-PLAN.md — Rozdzial B bramy: SVG otworu bramowego, instrukcja krok-po-kroku, DANGER sprezyna skretna, przygotowanie pod naped (Wave 3)
-- [ ] 05-04-PLAN.md — Rozdzial C odwodnienie (rynna fi125, rury fi90) + rozdzial D wentylacja grawitacyjna (4 kratki) + finalizacja TOC (Wave 4)
+- [x] 05-01-PLAN.md — Szkielet HTML + CSS + rozdzial A dach: SVG ukladu 8 ark. T-35, wzorzec wkretow, obrobki, uszczelnienia niskonachyleniowe (Wave 1)
+- [x] 05-02-PLAN.md — Rozdzial A sciany: SVG ukladu T-18 na 4 scianach, wzorzec wkretow w dolinie, obrobki narozne/bramowe, przepusty kablowe (Wave 2)
+- [x] 05-03-PLAN.md — Rozdzial B bramy: SVG otworu bramowego, instrukcja krok-po-kroku, DANGER sprezyna skretna, przygotowanie pod naped (Wave 3)
+- [x] 05-04-PLAN.md — Rozdzial C odwodnienie (rynna fi125, rury fi90) + rozdzial D wentylacja grawitacyjna (4 kratki) + finalizacja TOC (Wave 4)
 
 ### Phase 6: Instalacje Elektryczne
 **Goal**: Dokumentacja zawiera kompletne schematy elektryczne -- czytelnik (lub elektryk) moze wykonac instalacje zgodnie z PN-HD 60364
@@ -176,12 +176,12 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8
 | 1. Obliczenia Obciazen | 3/3 | Complete | 2026-02-06 |
 | 2. Rysunki Techniczne | 3/3 | Complete | 2026-02-06 |
 | 3. Zestawienie Materialowe | 5/5 | Complete | 2026-02-07 |
-| 4. Konstrukcja Stalowa | 0/4 | Planned | - |
-| 5. Poszycie i Bramy | 0/4 | Planned | - |
+| 4. Konstrukcja Stalowa | 4/4 | Complete | 2026-02-07 |
+| 5. Poszycie i Bramy | 4/4 | Complete | 2026-02-07 |
 | 6. Instalacje Elektryczne | 0/4 | Not started | - |
 | 7. Instrukcja Step-by-Step | 0/5 | Not started | - |
 | 8. Ergonomia i Warsztat | 0/3 | Not started | - |
 
 ---
 *Roadmap created: 2026-02-06*
-*Last updated: 2026-02-07 (Phase 5 planned)*
+*Last updated: 2026-02-07 (Phase 5 complete)*
