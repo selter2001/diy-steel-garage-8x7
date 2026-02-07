@@ -10,18 +10,18 @@ See: .planning/PROJECT.md (updated 2026-02-06)
 ## Current Position
 
 Phase: 4 of 8 (Konstrukcja Stalowa i Antykorozja)
-Plan: 1 of 4 in current phase
+Plan: 2 of 4 in current phase
 Status: In progress
-Last activity: 2026-02-07 -- Completed 04-01-PLAN.md (Szkielet HTML + parametry spawania + FA1 + FA2)
+Last activity: 2026-02-07 -- Completed 04-02-PLAN.md (FA6 + FA4 + FA5 sciany tylna i boczne)
 
-Progress: [██████████████░░░░░░░░░░░░░░░░░] 45% (14/31)
+Progress: [███████████████░░░░░░░░░░░░░░░░] 48% (15/31)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 14
-- Average duration: 5.2 min
-- Total execution time: 73 min
+- Total plans completed: 15
+- Average duration: 5.4 min
+- Total execution time: 81 min
 
 **By Phase:**
 
@@ -30,11 +30,11 @@ Progress: [██████████████░░░░░░░░░
 | 1. Obliczenia | 3/3 | 13 min | 4.3 min |
 | 2. Rysunki Techniczne | 3/3 | 41 min | 13.7 min |
 | 3. Zestawienie Materialowe | 5/5 | 13 min | 2.6 min |
-| 4. Konstrukcja Stalowa | 1/4 | 6 min | 6.0 min |
+| 4. Konstrukcja Stalowa | 2/4 | 14 min | 7.0 min |
 
 **Recent Trend:**
-- Last 5 plans: 03-02 (3 min), 03-03 (2 min), 03-04 (3 min), 03-05 (2 min), 04-01 (6 min)
-- Trend: Phase 4 started, plan 04-01 took 6 min (HTML+SVG generation, longer than Phase 3 avg)
+- Last 5 plans: 03-03 (2 min), 03-04 (3 min), 03-05 (2 min), 04-01 (6 min), 04-02 (8 min)
+- Trend: Phase 4 plans longer due to complex SVG+HTML generation (3 ram chapters with X-bracing)
 
 *Updated after each plan completion*
 
@@ -87,6 +87,10 @@ Recent decisions affecting current work:
 - [04-01]: Rygiel swiatlo 790mm (870-80=790, spoiny pachwinowe dostawne, naddatek 0mm)
 - [04-01]: Tabela spawania 10 wierszy: scianki 3/4/5mm x gazy CO2/Ar-CO2 + polaczenia mieszane
 - [04-01]: Wzorzec rozdzialu ramy: numeracja -> lista ciec -> SVG -> narzedzia -> 12 krokow -> 3 QC
+- [04-02]: FA6 gorny rygiel na h=2200mm (nie 2400mm) -- dostosowanie do slupow 2400mm
+- [04-02]: X-stezenia TYLKO w panelach skrajnych (1 i 3), srodkowy bez stezen
+- [04-02]: X-stezenia ciete wg pomiaru po sczepkach (nie z gory) -- odksztalcenia termiczne 3-8mm
+- [04-02]: Slupy wspolne oznaczone "NIE TNIJ podwojnie" w kazdej liscie ciec
 
 ### Pending Todos
 
@@ -100,6 +104,6 @@ None.
 
 ## Session Continuity
 
-Last session: 2026-02-07 12:49 UTC
-Stopped at: Completed 04-01-PLAN.md (Szkielet HTML + parametry spawania + FA1 + FA2)
+Last session: 2026-02-07 13:02 UTC
+Stopped at: Completed 04-02-PLAN.md (FA6 + FA4 + FA5 sciany tylna i boczne)
 Resume file: None
