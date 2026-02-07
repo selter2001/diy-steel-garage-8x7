@@ -2523,14 +2523,290 @@
   <!-- SEKCJA C ODWODNIENIE -->
   <h2 id="sec-c">C. Odwodnienie dachu</h2>
 
+  <p>
+    System odwodnienia: rynna PVC &empty;125 na calej dlugosci tylnej sciany (8&nbsp;m, strona spadku dachu),
+    2 rury spustowe &empty;90 w naroznikach tylnych, ksztaltki wyrzutowe na grunt.
+    Spadek dwukierunkowy od srodka (x&nbsp;=&nbsp;4000&nbsp;mm) do obu koncow.
+  </p>
+
+  <!-- ============================================= -->
+  <!-- C.1. SCHEMAT ODWODNIENIA                      -->
+  <!-- ============================================= -->
   <h3 id="sec-c1">C.1. Schemat odwodnienia</h3>
-  <p><i>Sekcja zostanie uzupelniona w planie 05-04.</i></p>
 
-  <h3 id="sec-c2">C.2. Montaz rynny fi125</h3>
-  <p><i>Sekcja zostanie uzupelniona w planie 05-04.</i></p>
+  <p><b>Rzut dachu z naniesionym systemem odwodnienia:</b></p>
 
-  <h3 id="sec-c3">C.3. Rury spustowe fi90</h3>
-  <p><i>Sekcja zostanie uzupelniona w planie 05-04.</i></p>
+  <div class="sheet-layout">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 380" font-family="Arial, sans-serif" font-size="9">
+      <title>C.1 -- Schemat odwodnienia: rynna fi125, spadek dwukierunkowy, 2 rury spustowe fi90</title>
+
+      <!-- tlo -->
+      <rect x="0" y="0" width="700" height="380" fill="#fff" stroke="none"/>
+
+      <!-- Rzut dachu 8000x7070mm: skalujemy 1px = ~11.4mm -->
+      <!-- Dach: x=50..750, y=30..300 (odpowiednik 8000x7070mm z gory) -->
+
+      <!-- dach - obrys -->
+      <rect x="50" y="30" width="600" height="238" fill="#e8e8e8" stroke="#666" stroke-width="1"/>
+      <text x="350" y="20" text-anchor="middle" font-size="10" font-weight="bold">RZUT DACHU (widok z gory) -- 8000 x 7070 mm</text>
+
+      <!-- wymiary -->
+      <text x="350" y="44" text-anchor="middle" font-size="8" fill="#666">8000 mm</text>
+      <line x1="50" y1="48" x2="650" y2="48" stroke="#999" stroke-width="0.5" stroke-dasharray="3,2"/>
+
+      <!-- strzalka spadku dachu -->
+      <text x="20" y="100" text-anchor="middle" font-size="7" fill="#666" transform="rotate(-90,20,140)">7070 mm</text>
+      <text x="680" y="140" text-anchor="middle" font-size="8" fill="#884400" transform="rotate(-90,680,140)">Spadek dachu 1.6st</text>
+      <!-- strzalka spadku -->
+      <line x1="670" y1="60" x2="670" y2="250" stroke="#884400" stroke-width="1.5" marker-end="url(#arrowBrown)"/>
+      <defs>
+        <marker id="arrowBrown" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+          <path d="M0,0 L8,3 L0,6 Z" fill="#884400"/>
+        </marker>
+        <marker id="arrowBlueL" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+          <path d="M0,0 L8,3 L0,6 Z" fill="#4488cc"/>
+        </marker>
+        <marker id="arrowBlueR" markerWidth="8" markerHeight="6" refX="0" refY="3" orient="auto">
+          <path d="M8,0 L0,3 L8,6 Z" fill="#4488cc"/>
+        </marker>
+      </defs>
+
+      <!-- Front (gora rysunku) -->
+      <text x="350" y="62" text-anchor="middle" font-size="8" fill="#444">FRONT (h = 2600 mm)</text>
+      <!-- Tyl (dol rysunku) -->
+      <text x="350" y="260" text-anchor="middle" font-size="8" fill="#444">TYL (h = 2400 mm)</text>
+
+      <!-- Slup S9 -->
+      <rect x="52" y="255" width="6" height="6" fill="#333"/>
+      <text x="55" y="278" text-anchor="middle" font-size="7" fill="#333">S9</text>
+      <text x="55" y="286" text-anchor="middle" font-size="6" fill="#666">x=40</text>
+
+      <!-- Slup S10 -->
+      <rect x="347" y="255" width="6" height="6" fill="#333"/>
+      <text x="350" y="278" text-anchor="middle" font-size="7" fill="#333">S10</text>
+      <text x="350" y="286" text-anchor="middle" font-size="6" fill="#666">x=4000</text>
+
+      <!-- Slup S11 -->
+      <rect x="642" y="255" width="6" height="6" fill="#333"/>
+      <text x="645" y="278" text-anchor="middle" font-size="7" fill="#333">S11</text>
+      <text x="645" y="286" text-anchor="middle" font-size="6" fill="#666">x=7960</text>
+
+      <!-- ========= RYNNA fi125 ========= -->
+      <!-- Gruba niebieska linia wzdluz tylnej krawedzi -->
+      <line x1="53" y1="252" x2="647" y2="252" stroke="#4488cc" stroke-width="5" stroke-linecap="round"/>
+      <text x="350" y="248" text-anchor="middle" font-size="8" font-weight="bold" fill="#4488cc">Rynna PVC &empty;125</text>
+
+      <!-- Najwyzszy punkt: trojkat na srodku -->
+      <polygon points="350,236 344,244 356,244" fill="#4488cc" stroke="#336699" stroke-width="0.5"/>
+      <text x="365" y="240" font-size="7" fill="#336699">NAJWYZSZY</text>
+
+      <!-- Spadek rynny: strzalki od srodka w lewo i prawo -->
+      <!-- Lewa polowa: srodek -> S9 -->
+      <line x1="340" y1="300" x2="70" y2="300" stroke="#4488cc" stroke-width="1.2" marker-end="url(#arrowBlueR)"/>
+      <text x="200" y="296" text-anchor="middle" font-size="8" fill="#4488cc">spadek 3 mm/m</text>
+      <text x="200" y="314" text-anchor="middle" font-size="7" fill="#336699">calkowity: 12 mm na 4 m</text>
+
+      <!-- Prawa polowa: srodek -> S11 -->
+      <line x1="360" y1="300" x2="630" y2="300" stroke="#4488cc" stroke-width="1.2" marker-end="url(#arrowBlueL)"/>
+      <text x="500" y="296" text-anchor="middle" font-size="8" fill="#4488cc">spadek 3 mm/m</text>
+      <text x="500" y="314" text-anchor="middle" font-size="7" fill="#336699">calkowity: 12 mm na 4 m</text>
+
+      <!-- ========= RURY SPUSTOWE fi90 ========= -->
+      <!-- Rura lewa (przy S9) -->
+      <circle cx="55" cy="252" r="10" fill="none" stroke="#336699" stroke-width="2"/>
+      <circle cx="55" cy="252" r="4" fill="#336699"/>
+      <text x="55" y="340" text-anchor="middle" font-size="7" fill="#336699">Rura &empty;90</text>
+      <line x1="55" y1="262" x2="55" y2="330" stroke="#336699" stroke-width="1" stroke-dasharray="4,2"/>
+      <!-- ksztaltka wyrzutowa -->
+      <rect x="42" y="350" width="26" height="10" rx="2" fill="#336699" opacity="0.3" stroke="#336699" stroke-width="0.5"/>
+      <text x="55" y="372" text-anchor="middle" font-size="6" fill="#336699">wyrzut 30 cm</text>
+
+      <!-- Rura prawa (przy S11) -->
+      <circle cx="645" cy="252" r="10" fill="none" stroke="#336699" stroke-width="2"/>
+      <circle cx="645" cy="252" r="4" fill="#336699"/>
+      <text x="645" y="340" text-anchor="middle" font-size="7" fill="#336699">Rura &empty;90</text>
+      <line x1="645" y1="262" x2="645" y2="330" stroke="#336699" stroke-width="1" stroke-dasharray="4,2"/>
+      <!-- ksztaltka wyrzutowa -->
+      <rect x="632" y="350" width="26" height="10" rx="2" fill="#336699" opacity="0.3" stroke="#336699" stroke-width="0.5"/>
+      <text x="645" y="372" text-anchor="middle" font-size="6" fill="#336699">wyrzut 30 cm</text>
+
+      <!-- Legenda -->
+      <rect x="240" y="345" width="220" height="30" fill="#f8f8ff" stroke="#ccc" stroke-width="0.5" rx="3"/>
+      <line x1="250" y1="355" x2="275" y2="355" stroke="#4488cc" stroke-width="4"/>
+      <text x="280" y="358" font-size="7" fill="#333">Rynna &empty;125</text>
+      <circle cx="345" cy="355" r="5" fill="none" stroke="#336699" stroke-width="1.5"/>
+      <circle cx="345" cy="355" r="2" fill="#336699"/>
+      <text x="355" y="358" font-size="7" fill="#333">Rura spustowa &empty;90</text>
+      <rect x="430" y="351" width="14" height="8" rx="1" fill="#336699" opacity="0.3" stroke="#336699" stroke-width="0.5"/>
+      <text x="448" y="358" font-size="7" fill="#333">Wyrzut</text>
+    </svg>
+  </div>
+
+  <p><b>Tabela elementow odwodnienia</b> (zgodnie z Phase 3 BOM, sekcja I):</p>
+
+  <table class="bom-table">
+    <thead>
+      <tr>
+        <th>Lp.</th>
+        <th class="nazwa">Element</th>
+        <th class="wymiar">Wymiar</th>
+        <th class="num">Ilosc</th>
+        <th class="uwagi">Uwagi</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="num">1</td>
+        <td>Rynna PVC &empty;125</td>
+        <td class="wymiar">odcinki 4&nbsp;m</td>
+        <td class="num">2 szt.</td>
+        <td class="uwagi">Laczyc lacznikiem na srodku (x&nbsp;=&nbsp;4000)</td>
+      </tr>
+      <tr>
+        <td class="num">2</td>
+        <td>Lacznik rynny &empty;125</td>
+        <td class="wymiar">--</td>
+        <td class="num">1 szt.</td>
+        <td class="uwagi">Z uszczelka EPDM</td>
+      </tr>
+      <tr>
+        <td class="num">3</td>
+        <td>Uchwyt doczolowy &empty;125</td>
+        <td class="wymiar">--</td>
+        <td class="num">14 szt.</td>
+        <td class="uwagi">Co 600&nbsp;mm (8000/600&nbsp;+&nbsp;1&nbsp;=&nbsp;14,3 &rarr; 14)</td>
+      </tr>
+      <tr>
+        <td class="num">4</td>
+        <td>Zagluszka rynny &empty;125</td>
+        <td class="wymiar">--</td>
+        <td class="num">0 szt.</td>
+        <td class="uwagi">Obie strony maja rure spustowa</td>
+      </tr>
+      <tr>
+        <td class="num">5</td>
+        <td>Lejek spustowy &empty;125/&empty;90</td>
+        <td class="wymiar">--</td>
+        <td class="num">2 szt.</td>
+        <td class="uwagi">Na obu koncach rynny</td>
+      </tr>
+      <tr>
+        <td class="num">6</td>
+        <td>Rura spustowa &empty;90</td>
+        <td class="wymiar">odcinki 2&nbsp;m</td>
+        <td class="num">3 szt.</td>
+        <td class="uwagi">2 rury &times; ~2.4&nbsp;m dlugosci</td>
+      </tr>
+      <tr>
+        <td class="num">7</td>
+        <td>Kolano &empty;90 (67&deg;)</td>
+        <td class="wymiar">--</td>
+        <td class="num">4 szt.</td>
+        <td class="uwagi">2 na gore + 2 na dol</td>
+      </tr>
+      <tr>
+        <td class="num">8</td>
+        <td>Obejma rury spustowej &empty;90</td>
+        <td class="wymiar">--</td>
+        <td class="num">4 szt.</td>
+        <td class="uwagi">Co 1.2&nbsp;m na rure</td>
+      </tr>
+      <tr>
+        <td class="num">9</td>
+        <td>Ksztaltka wyrzutowa &empty;90</td>
+        <td class="wymiar">--</td>
+        <td class="num">2 szt.</td>
+        <td class="uwagi">Na grunt, 30&nbsp;cm od sciany</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- ============================================= -->
+  <!-- C.2. MONTAZ RYNNY fi125                       -->
+  <!-- ============================================= -->
+  <h3 id="sec-c2">C.2. Montaz rynny &empty;125</h3>
+
+  <p><b>Instrukcja montazu rynny ze spadkiem dwukierunkowym (krok po kroku):</b></p>
+
+  <div class="install-step">
+    <b>Krok 1.</b> <b>Wyznacz najwyzszy punkt rynny:</b>
+    Zamontuj uchwyt nr&nbsp;1 dokladnie na srodku tylnej sciany (x&nbsp;=&nbsp;4000&nbsp;mm, slup S10).
+    To jest punkt <b>NAJWYZSZY</b> calej rynny.
+  </div>
+  <div class="install-step">
+    <b>Krok 2.</b> <b>Wyznacz najnizsze punkty:</b>
+    Zamontuj uchwyt nr&nbsp;2 przy slupie S9 (x&nbsp;=&nbsp;40&nbsp;mm) oraz uchwyt nr&nbsp;3 przy slupie S11 (x&nbsp;=&nbsp;7960&nbsp;mm).
+    Oba uchwyty montuj <b>12&nbsp;mm nizej</b> niz uchwyt nr&nbsp;1 (srodkowy).
+  </div>
+  <div class="install-step">
+    <b>Krok 3.</b> <b>Naciagnij sznurek kontrolny</b> od uchwytu srodkowego (nr&nbsp;1) do uchwytu przy S9 (nr&nbsp;2).
+    Sznurek wyznacza linie spadku lewej polowy rynny.
+  </div>
+  <div class="install-step">
+    <b>Krok 4.</b> <b>Zamontuj uchwyty posrednie lewej polowy</b> co 600&nbsp;mm:
+    kazdy uchwyt dotyka sznurka od dolu (NIE odciaga go).
+    Powtorz sznurek i uchwyty dla prawej polowy (nr&nbsp;1 &rarr; nr&nbsp;3).
+  </div>
+  <div class="install-step">
+    <b>Krok 5.</b> <b>Razem: 14 uchwytow</b> zamontowanych na tylnej scianie.
+    Rozstaw: 600&nbsp;mm. Spadek: 3&nbsp;mm/m od srodka w obe strony.
+  </div>
+  <div class="install-step">
+    <b>Krok 6.</b> <b>Zaloz rynne:</b>
+    Lewy odcinek 4&nbsp;m (x&nbsp;=&nbsp;40 do x&nbsp;=&nbsp;4000).
+    Prawy odcinek 4&nbsp;m (x&nbsp;=&nbsp;4000 do x&nbsp;=&nbsp;7960).
+    Polacz oba odcinki lacznikiem z uszczelka EPDM na srodku.
+  </div>
+  <div class="install-step">
+    <b>Krok 7.</b> <b>Zamontuj lejki spustowe</b> &empty;125/&empty;90 na obu koncach rynny
+    (przy S9 i przy S11).
+  </div>
+  <div class="install-step">
+    <b>Krok 8.</b> <b>Test szczelnosci:</b>
+    Polej wode na srodek rynny (x&nbsp;=&nbsp;4000). Woda musi splynac do <b>OBU</b> lejkow.
+    Sprawdz brak zastoisk -- jesli woda stoi, popraw spadek uchwytow posrednich.
+  </div>
+
+  <div class="tip-box">
+    <b>Sznurek kontrolny:</b> Zawsze uzywaj sznurka traserskigo przy montazu rynny.
+    Bez sznurka nawet 2&nbsp;mm bledu na uchwyt kumuluje sie do 1-2&nbsp;cm na 4&nbsp;m dlugosci,
+    powodujac zastoiska wody i przelewanie.
+  </div>
+
+  <!-- ============================================= -->
+  <!-- C.3. RURY SPUSTOWE fi90                       -->
+  <!-- ============================================= -->
+  <h3 id="sec-c3">C.3. Rury spustowe &empty;90</h3>
+
+  <p><b>Montaz rur spustowych (per rura, powtorz 2x):</b></p>
+
+  <div class="install-step">
+    <b>Krok 1.</b> Zamontuj <b>kolano gorne</b> (67&deg;) na lejku spustowym -- kieruje wode ku scianie.
+  </div>
+  <div class="install-step">
+    <b>Krok 2.</b> Doloz <b>odcinek prosty</b> laczacy kolano gorne ze sciana (dlugosc zalezy od odstepu rynny od sciany, zwykle 15-25&nbsp;cm).
+  </div>
+  <div class="install-step">
+    <b>Krok 3.</b> Zamontuj <b>kolano dolne</b> (67&deg;) przy scianie -- kieruje rure pionowo w dol.
+  </div>
+  <div class="install-step">
+    <b>Krok 4.</b> Zamontuj <b>rury proste</b> &empty;90, laczna dlugosc ~2.4&nbsp;m (od kolana dolnego do poziomu gruntu).
+    Obejmy mocujace co 1.2&nbsp;m (2 obejmy na rure).
+  </div>
+  <div class="install-step">
+    <b>Krok 5.</b> Na dole zamontuj <b>ksztaltke wyrzutowa</b> -- kieruje wode 30&nbsp;cm od sciany fundamentowej.
+  </div>
+  <div class="install-step">
+    <b>Krok 6.</b> Upewnij sie, ze <b>teren wokol wyrzutu</b> ma spadek od fundamentu
+    (min. 2% na 1&nbsp;m) -- woda nie moze cofac sie pod fundament.
+  </div>
+
+  <div class="qc-check">
+    <b>Kontrola jakosci -- test calego systemu:</b><br>
+    Polej wode na srodek rynny (wezem ogrodowym, ~5&nbsp;l/min przez 2&nbsp;min).
+    Sprawdz: (1)&nbsp;woda splyna do obu lejkow, (2)&nbsp;brak przeciekow na lacznikach,
+    (3)&nbsp;rury spustowe odprowadzaja wode 30&nbsp;cm od sciany, (4)&nbsp;brak zastoisk w rynnie.
+  </div>
 
   <!-- ============================================= -->
   <!-- D. WENTYLACJA GRAWITACYJNA                    -->
