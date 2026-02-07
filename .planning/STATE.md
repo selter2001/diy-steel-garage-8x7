@@ -10,18 +10,18 @@ See: .planning/PROJECT.md (updated 2026-02-06)
 ## Current Position
 
 Phase: 4 of 8 (Konstrukcja Stalowa i Antykorozja)
-Plan: 2 of 4 in current phase
+Plan: 3 of 4 in current phase
 Status: In progress
-Last activity: 2026-02-07 -- Completed 04-02-PLAN.md (FA6 + FA4 + FA5 sciany tylna i boczne)
+Last activity: 2026-02-07 -- Completed 04-03-PLAN.md (FA3 rama bram + belki BD1-BD3 + platwie P1-P7)
 
-Progress: [███████████████░░░░░░░░░░░░░░░░] 48% (15/31)
+Progress: [████████████████░░░░░░░░░░░░░░░] 52% (16/31)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 15
-- Average duration: 5.4 min
-- Total execution time: 81 min
+- Total plans completed: 16
+- Average duration: 5.6 min
+- Total execution time: 89 min
 
 **By Phase:**
 
@@ -30,11 +30,11 @@ Progress: [███████████████░░░░░░░░
 | 1. Obliczenia | 3/3 | 13 min | 4.3 min |
 | 2. Rysunki Techniczne | 3/3 | 41 min | 13.7 min |
 | 3. Zestawienie Materialowe | 5/5 | 13 min | 2.6 min |
-| 4. Konstrukcja Stalowa | 2/4 | 14 min | 7.0 min |
+| 4. Konstrukcja Stalowa | 3/4 | 22 min | 7.3 min |
 
 **Recent Trend:**
-- Last 5 plans: 03-03 (2 min), 03-04 (3 min), 03-05 (2 min), 04-01 (6 min), 04-02 (8 min)
-- Trend: Phase 4 plans longer due to complex SVG+HTML generation (3 ram chapters with X-bracing)
+- Last 5 plans: 03-04 (3 min), 03-05 (2 min), 04-01 (6 min), 04-02 (8 min), 04-03 (8 min)
+- Trend: Phase 4 plans ~7-8 min each due to complex SVG+HTML generation with detailed instructions
 
 *Updated after each plan completion*
 
@@ -91,6 +91,11 @@ Recent decisions affecting current work:
 - [04-02]: X-stezenia TYLKO w panelach skrajnych (1 i 3), srodkowy bez stezen
 - [04-02]: X-stezenia ciete wg pomiaru po sczepkach (nie z gory) -- odksztalcenia termiczne 3-8mm
 - [04-02]: Slupy wspolne oznaczone "NIE TNIJ podwojnie" w kazdej liscie ciec
+- [04-03]: Nadproza N1/N2 to JEDYNE elementy z naddatkiem != 0 (2x50mm = 100mm wg Detal G)
+- [04-03]: Nakladki belek 200x80x6mm a=4mm (zapas 91%), nakladki platew 150x40x5mm a=3mm
+- [04-03]: Laczenie belek w przesle (y~6000mm), platew NA podporze BD2 (moment=0)
+- [04-03]: Spawanie przerywane 20/30mm dla platew 3mm (zapobieganie przepaleniu)
+- [04-03]: Alternatywa nitonakretki M6 dla platew (latwiejsze dla poczatkujacych)
 
 ### Pending Todos
 
@@ -104,6 +109,6 @@ None.
 
 ## Session Continuity
 
-Last session: 2026-02-07 13:02 UTC
-Stopped at: Completed 04-02-PLAN.md (FA6 + FA4 + FA5 sciany tylna i boczne)
+Last session: 2026-02-07 13:17 UTC
+Stopped at: Completed 04-03-PLAN.md (FA3 rama bram + belki BD1-BD3 + platwie P1-P7)
 Resume file: None
