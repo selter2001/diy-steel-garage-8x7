@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Garaz Stalowy 800x700cm -- Zestawienie Materialowe</title>
+  <style>
+    /* === USTAWIENIA STRONY (DRUK) === */
+    @page {
+      size: A4 portrait;
+      margin: 12mm 10mm 12mm 10mm;
+    }
+
+    /* === PODSTAWY === */
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 9pt;
+      line-height: 1.3;
+      color: #000;
+      margin: 0 auto;
+      padding: 10mm;
+      max-width: 210mm;
+    }
+
+    /* === NAGLOWKI === */
+    h1 {
+      font-size: 14pt;
+      margin-bottom: 2pt;
+      text-align: center;
+    }
+    h2 {
+      font-size: 11pt;
+      margin-top: 12pt;
+      margin-bottom: 4pt;
+      border-bottom: 1pt solid #666;
+    }
+    h3 {
+      font-size: 9pt;
+      margin-top: 8pt;
+      margin-bottom: 2pt;
+    }
+
+    /* === META NAGLOWKA === */
+    .header-meta {
+      text-align: center;
+      font-size: 8pt;
+      color: #444;
+      margin-bottom: 8pt;
+    }
+    .header-note {
+      text-align: center;
+      font-size: 7pt;
+      color: #555;
+      margin-bottom: 10pt;
+    }
+
+    /* === SPIS TRESCI === */
+    .toc {
+      font-size: 8pt;
+      margin-bottom: 10pt;
+    }
+    .toc a {
+      text-decoration: none;
+      color: #000;
+    }
+    .toc a:hover {
+      text-decoration: underline;
+    }
+    .toc ul {
+      list-style: none;
+      padding-left: 0;
+      margin: 2pt 0;
+    }
+    .toc li {
+      margin: 1pt 0;
+    }
+
+    /* === TABELA BOM === */
+    .bom-table {
+      width: 100%;
+      font-size: 8pt;
+      border-collapse: collapse;
+    }
+    .bom-table th {
+      font-size: 7pt;
+      background: #f0f0f0;
+      font-weight: bold;
+      text-align: center;
+      padding: 1pt 2pt;
+      white-space: nowrap;
+      border: 0.5pt solid #333;
+    }
+    .bom-table td {
+      padding: 1pt 3pt;
+      vertical-align: top;
+      border: 0.5pt solid #333;
+    }
+    .bom-table .num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+    .bom-table .uwagi {
+      font-size: 7pt;
+      max-width: 45mm;
+    }
+    .bom-table .nazwa {
+      min-width: 30mm;
+    }
+    .bom-table .wymiar {
+      font-size: 7pt;
+      min-width: 28mm;
+    }
+
+    /* === CHECKBOX === */
+    .chk {
+      font-size: 12pt;
+      text-align: center;
+      width: 14pt;
+      padding: 0;
+    }
+
+    /* === PODSUMOWANIE SEKCJI === */
+    .subtotal {
+      font-weight: bold;
+      background: #e8e8e8;
+    }
+    .subtotal td {
+      border-top: 1.5pt solid #000;
+    }
+
+    /* === SEKCJA BREAK === */
+    .section-break {
+      page-break-before: always;
+      break-before: page;
+    }
+
+    /* === DRUK === */
+    @media print {
+      body {
+        padding: 0;
+        max-width: none;
+      }
+      thead {
+        display: table-header-group;
+      }
+      tr {
+        page-break-inside: avoid;
+        break-inside: avoid;
+      }
+      .no-print {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Garaz Stalowy 800x700cm &mdash; Zestawienie Materialowe</h1>
+
+  <div class="header-meta">
+    Wersja 1.0 | Data: luty 2026 | Dokument wygenerowany na podstawie obliczen (rozdzial 1) i rysunkow technicznych (rozdzial 2)
+  </div>
+
+  <div class="header-note">
+    Ceny orientacyjne brutto z VAT 23% (rynek 2025/2026). Kolumna &bdquo;Cena rzecz.&rdquo; do wypelnienia aktualnymi cenami z hurtowni.
+  </div>
+
+  <!-- SPIS TRESCI -->
+  <div class="toc">
+    <strong>Spis tresci</strong>
+    <ul>
+      <li><a href="#sekcja-f">F. Fundament i posadzka</a></li>
+      <li><a href="#sekcja-k">K. Konstrukcja stalowa (+ plan rozkroju)</a></li>
+      <li><a href="#sekcja-p">P. Poszycie, obrobki blacharskie, elementy zlaczne</a></li>
+      <li><a href="#sekcja-i">I. Instalacje (bramy, wentylacja, odwodnienie, antykorozja, elektryka, warsztat)</a></li>
+      <li><a href="#podsumowanie">Podsumowanie zbiorcze</a></li>
+    </ul>
+  </div>
+
+  <!-- SEKCJA F bedzie dodana w Task 2 -->
+
+  <!-- SEKCJA K: Konstrukcja stalowa -->
+
+  <!-- SEKCJA P: Poszycie -->
+
+  <!-- SEKCJA I: Instalacje -->
+
+  <!-- PODSUMOWANIE ZBIORCZE -->
+
+</body>
+</html>
