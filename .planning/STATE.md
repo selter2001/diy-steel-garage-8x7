@@ -5,23 +5,23 @@
 See: .planning/PROJECT.md (updated 2026-02-06)
 
 **Core value:** Dokumentacja na tyle precyzyjna, aby majsterkowicz ze spawarka mogl samodzielnie wybudowac garaz od fundamentu po wykonczenie.
-**Current focus:** Phase 5 -- Poszycie, Bramy i Odwodnienie (Phases 1-4 COMPLETE)
+**Current focus:** Phase 6 -- Poradnik Budowy (Phases 1-5 COMPLETE)
 
 ## Current Position
 
 Phase: 5 of 8 (Poszycie, Bramy i Odwodnienie)
-Plan: 3 of 4 in current phase
-Status: In progress
-Last activity: 2026-02-07 -- Completed 05-03-PLAN.md (bramy segmentowe sprezynowe B.1-B.5)
+Plan: 4 of 4 in current phase
+Status: Phase complete
+Last activity: 2026-02-07 -- Completed 05-04-PLAN.md (odwodnienie dachu C + wentylacja grawitacyjna D)
 
-Progress: [███████████████████░░░░░░░░░░░░] 61% (19/31)
+Progress: [████████████████████░░░░░░░░░░░] 65% (20/31)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 19
-- Average duration: 5.6 min
-- Total execution time: 106 min
+- Total plans completed: 20
+- Average duration: 5.5 min
+- Total execution time: 110 min
 
 **By Phase:**
 
@@ -31,11 +31,11 @@ Progress: [███████████████████░░░░
 | 2. Rysunki Techniczne | 3/3 | 41 min | 13.7 min |
 | 3. Zestawienie Materialowe | 5/5 | 13 min | 2.6 min |
 | 4. Konstrukcja Stalowa | 4/4 | 22 min | 5.5 min |
-| 5. Poszycie/Bramy/Odwodnienie | 3/4 | 17 min | 5.7 min |
+| 5. Poszycie/Bramy/Odwodnienie | 4/4 | 21 min | 5.3 min |
 
 **Recent Trend:**
-- Last 5 plans: 04-02 (8 min), 04-03 (8 min), 05-01 (6 min), 05-02 (6 min), 05-03 (5 min)
-- Trend: Phase 5 accelerating (6, 6, 5 min) -- pattern established, fewer SVGs per plan
+- Last 5 plans: 04-03 (8 min), 05-01 (6 min), 05-02 (6 min), 05-03 (5 min), 05-04 (4 min)
+- Trend: Phase 5 accelerating (6, 6, 5, 4 min) -- PHASE 5 COMPLETE
 
 *Updated after each plan completion*
 
@@ -107,6 +107,10 @@ Recent decisions affecting current work:
 - [05-03]: Sprezyna skretna krok 5 oznaczony [SERWISANT] -- zacheta do zlecenia profesjonaliscie (200-400 PLN)
 - [05-03]: 6 punktow kotwienia prowadnic na strone (co ~400mm) -- standard producentow bram
 - [05-03]: Kabel napedu YDYp 3x1.5mm2 (nie 5x2.5 jak zasilanie glowne) -- wystarczajacy dla silnika napedu
+- [05-04]: Spadek rynny dwukierunkowy od srodka (x=4000mm) -- rownomierne obciazenie 2 rur spustowych fi90
+- [05-04]: 14 uchwytow doczolowych co 600mm -- zgodne z BOM Phase 3 sekcja I
+- [05-04]: Kratki wentylacyjne 200x200mm (0.04m2 kazda), razem 0.08m2 nawiew + 0.08m2 wywiew
+- [05-04]: Nawiewy NISKO boczne (h=150mm), wywieway WYSOKO szczytowe (h=2150-2350mm) -- roznica 2200mm efekt kominowy
 
 ### Pending Todos
 
@@ -120,6 +124,6 @@ None.
 
 ## Session Continuity
 
-Last session: 2026-02-07 16:42 UTC
-Stopped at: Completed 05-03-PLAN.md (bramy segmentowe sprezynowe B.1-B.5)
+Last session: 2026-02-07 16:50 UTC
+Stopped at: Completed 05-04-PLAN.md (odwodnienie C + wentylacja D) -- PHASE 5 COMPLETE
 Resume file: None
