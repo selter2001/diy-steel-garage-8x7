@@ -1332,11 +1332,1083 @@
     </ul>
   </div>
 
-  <!-- FA4: Sciana boczna lewa -->
-  <!-- FA4 -->
+  <!-- ============================================= -->
+  <!-- 5. FA4: SCIANA BOCZNA LEWA (S1-S5-S6-S9)     -->
+  <!-- ============================================= -->
+  <h2 id="fa4" class="section-break">5. FA4: Sciana boczna lewa (S1-S5-S6-S9)</h2>
 
-  <!-- FA5: Sciana boczna prawa -->
-  <!-- FA5 -->
+  <p>FA4 to rama sciany bocznej lewej (x=40 mm). Sklada sie z czterech slupow o malejacych
+  wysokosciach (spadek dachu 200 mm na 7000 mm): S1 (h=2600), S5 (h=2533), S6 (h=2467),
+  S9 (h=2400). Trzy panele po 3 rygle kazdý. Stezenia X z plaskownika 40&times;5
+  w panelach skrajnych (S1-S5 i S6-S9) &mdash; panel srodkowy S5-S6 bez stezen.
+  Blachy wezlowe (gusset plates) 80&times;100&times;5 mm w narozach stezen X.</p>
+
+  <p><b>Interpolacja wysokosci slupow:</b> h(y) = 2600 &minus; (200/7000) &times; y</p>
+  <table class="naming-table" style="width:auto; margin-bottom:8pt;">
+    <thead>
+      <tr><th>Slup</th><th>y [mm]</th><th>Obliczenie</th><th>h [mm]</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>S1</td><td>0</td><td>2600 &minus; 0</td><td><b>2600</b></td></tr>
+      <tr><td>S5</td><td>2330</td><td>2600 &minus; 200&times;2330/7000 = 2600 &minus; 66.6</td><td><b>2533</b></td></tr>
+      <tr><td>S6</td><td>4670</td><td>2600 &minus; 200&times;4670/7000 = 2600 &minus; 133.4</td><td><b>2467</b></td></tr>
+      <tr><td>S9</td><td>7000</td><td>2600 &minus; 200</td><td><b>2400</b></td></tr>
+    </tbody>
+  </table>
+
+  <!-- FA4: Tabela numeracji -->
+  <h3>5.1. Numeracja elementow FA4</h3>
+  <table class="naming-table">
+    <thead>
+      <tr><th>ID w ramie</th><th>ID globalne</th><th>Opis</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>FA4-S1</td><td>S1</td><td>Slup narozny frontowy lewy (wspolny z FA1)</td></tr>
+      <tr><td>FA4-S5</td><td>S5</td><td>Slup posredni boczny lewy, y=2330</td></tr>
+      <tr><td>FA4-S6</td><td>S6</td><td>Slup posredni boczny lewy, y=4670</td></tr>
+      <tr><td>FA4-S9</td><td>S9</td><td>Slup narozny tylny lewy (wspolny z FA6)</td></tr>
+      <tr><td>FA4-R1..R3</td><td>&mdash;</td><td>Rygle panelu S1-S5 (h=800, 1600, 2200 mm)</td></tr>
+      <tr><td>FA4-R4..R6</td><td>&mdash;</td><td>Rygle panelu S5-S6 (h=800, 1600, 2200 mm)</td></tr>
+      <tr><td>FA4-R7..R9</td><td>&mdash;</td><td>Rygle panelu S6-S9 (h=800, 1600, 2200 mm)</td></tr>
+      <tr><td>FA4-X1..X2</td><td>&mdash;</td><td>Stezenia X, panel S1-S5 (plaskownik 40&times;5)</td></tr>
+      <tr><td>FA4-X3..X4</td><td>&mdash;</td><td>Stezenia X, panel S6-S9 (plaskownik 40&times;5)</td></tr>
+      <tr><td>FA4-G1..G4</td><td>&mdash;</td><td>Blachy wezlowe 80&times;100&times;5 (naroża stezen)</td></tr>
+      <tr><td>FA4-Z1..Z4</td><td>&mdash;</td><td>Zastrzaly narozne, po 1 na slup</td></tr>
+    </tbody>
+  </table>
+
+  <!-- FA4: Lista ciec -->
+  <h3>5.2. Lista ciec FA4</h3>
+  <table class="cutting-table">
+    <thead>
+      <tr>
+        <th>Lp.</th>
+        <th>ID</th>
+        <th>Profil</th>
+        <th>Dl. netto [mm]</th>
+        <th>Naddatek [mm]</th>
+        <th>Dl. ciecia [mm]</th>
+        <th>Uwagi</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="num">1</td>
+        <td>FA4-S1</td>
+        <td>SHS 80&times;80&times;3</td>
+        <td class="num">2600</td>
+        <td class="num">0</td>
+        <td class="num">2600</td>
+        <td class="uwagi">Wspolny z FA1 &mdash; NIE TNIJ podwojnie!</td>
+      </tr>
+      <tr>
+        <td class="num">2</td>
+        <td>FA4-S5</td>
+        <td>SHS 80&times;80&times;3</td>
+        <td class="num">2533</td>
+        <td class="num">0</td>
+        <td class="num">2533</td>
+        <td class="uwagi">h(2330)=2533 mm</td>
+      </tr>
+      <tr>
+        <td class="num">3</td>
+        <td>FA4-S6</td>
+        <td>SHS 80&times;80&times;3</td>
+        <td class="num">2467</td>
+        <td class="num">0</td>
+        <td class="num">2467</td>
+        <td class="uwagi">h(4670)=2467 mm</td>
+      </tr>
+      <tr>
+        <td class="num">4</td>
+        <td>FA4-S9</td>
+        <td>SHS 80&times;80&times;3</td>
+        <td class="num">2400</td>
+        <td class="num">0</td>
+        <td class="num">2400</td>
+        <td class="uwagi">Wspolny z FA6 &mdash; NIE TNIJ podwojnie!</td>
+      </tr>
+      <tr>
+        <td class="num">5</td>
+        <td>FA4-R1</td>
+        <td>RHS 100&times;50&times;3</td>
+        <td class="num">2250</td>
+        <td class="num">0</td>
+        <td class="num">2250</td>
+        <td class="uwagi">Panel S1-S5: os 2330&minus;80=2250 mm</td>
+      </tr>
+      <tr>
+        <td class="num">6</td>
+        <td>FA4-R2</td>
+        <td>RHS 100&times;50&times;3</td>
+        <td class="num">2250</td>
+        <td class="num">0</td>
+        <td class="num">2250</td>
+        <td class="uwagi">Panel S1-S5</td>
+      </tr>
+      <tr>
+        <td class="num">7</td>
+        <td>FA4-R3</td>
+        <td>RHS 100&times;50&times;3</td>
+        <td class="num">2250</td>
+        <td class="num">0</td>
+        <td class="num">2250</td>
+        <td class="uwagi">Panel S1-S5</td>
+      </tr>
+      <tr>
+        <td class="num">8</td>
+        <td>FA4-R4</td>
+        <td>RHS 100&times;50&times;3</td>
+        <td class="num">2260</td>
+        <td class="num">0</td>
+        <td class="num">2260</td>
+        <td class="uwagi">Panel S5-S6: os 2340&minus;80=2260 mm</td>
+      </tr>
+      <tr>
+        <td class="num">9</td>
+        <td>FA4-R5</td>
+        <td>RHS 100&times;50&times;3</td>
+        <td class="num">2260</td>
+        <td class="num">0</td>
+        <td class="num">2260</td>
+        <td class="uwagi">Panel S5-S6</td>
+      </tr>
+      <tr>
+        <td class="num">10</td>
+        <td>FA4-R6</td>
+        <td>RHS 100&times;50&times;3</td>
+        <td class="num">2260</td>
+        <td class="num">0</td>
+        <td class="num">2260</td>
+        <td class="uwagi">Panel S5-S6</td>
+      </tr>
+      <tr>
+        <td class="num">11</td>
+        <td>FA4-R7</td>
+        <td>RHS 100&times;50&times;3</td>
+        <td class="num">2250</td>
+        <td class="num">0</td>
+        <td class="num">2250</td>
+        <td class="uwagi">Panel S6-S9: os 2330&minus;80=2250 mm</td>
+      </tr>
+      <tr>
+        <td class="num">12</td>
+        <td>FA4-R8</td>
+        <td>RHS 100&times;50&times;3</td>
+        <td class="num">2250</td>
+        <td class="num">0</td>
+        <td class="num">2250</td>
+        <td class="uwagi">Panel S6-S9</td>
+      </tr>
+      <tr>
+        <td class="num">13</td>
+        <td>FA4-R9</td>
+        <td>RHS 100&times;50&times;3</td>
+        <td class="num">2250</td>
+        <td class="num">0</td>
+        <td class="num">2250</td>
+        <td class="uwagi">Panel S6-S9</td>
+      </tr>
+      <tr>
+        <td class="num">14</td>
+        <td>FA4-X1</td>
+        <td>Plaskownik 40&times;5</td>
+        <td class="num">~3414</td>
+        <td class="num">0</td>
+        <td class="num">wg pomiaru</td>
+        <td class="uwagi">Panel S1-S5, diag. 1; tnij wg pomiaru po sczepkach!</td>
+      </tr>
+      <tr>
+        <td class="num">15</td>
+        <td>FA4-X2</td>
+        <td>Plaskownik 40&times;5</td>
+        <td class="num">~3414</td>
+        <td class="num">0</td>
+        <td class="num">wg pomiaru</td>
+        <td class="uwagi">Panel S1-S5, diag. 2 (przeciwna)</td>
+      </tr>
+      <tr>
+        <td class="num">16</td>
+        <td>FA4-X3</td>
+        <td>Plaskownik 40&times;5</td>
+        <td class="num">~3315</td>
+        <td class="num">0</td>
+        <td class="num">wg pomiaru</td>
+        <td class="uwagi">Panel S6-S9, diag. 1; tnij wg pomiaru po sczepkach!</td>
+      </tr>
+      <tr>
+        <td class="num">17</td>
+        <td>FA4-X4</td>
+        <td>Plaskownik 40&times;5</td>
+        <td class="num">~3315</td>
+        <td class="num">0</td>
+        <td class="num">wg pomiaru</td>
+        <td class="uwagi">Panel S6-S9, diag. 2 (przeciwna)</td>
+      </tr>
+      <tr>
+        <td class="num">18</td>
+        <td>FA4-G1</td>
+        <td>Blacha 80&times;100&times;5</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">80&times;100</td>
+        <td class="uwagi">Blacha wezlowa, narog S1-dol panelu 1</td>
+      </tr>
+      <tr>
+        <td class="num">19</td>
+        <td>FA4-G2</td>
+        <td>Blacha 80&times;100&times;5</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">80&times;100</td>
+        <td class="uwagi">Blacha wezlowa, narog S5-dol panelu 1</td>
+      </tr>
+      <tr>
+        <td class="num">20</td>
+        <td>FA4-G3</td>
+        <td>Blacha 80&times;100&times;5</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">80&times;100</td>
+        <td class="uwagi">Blacha wezlowa, narog S6-dol panelu 3</td>
+      </tr>
+      <tr>
+        <td class="num">21</td>
+        <td>FA4-G4</td>
+        <td>Blacha 80&times;100&times;5</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">80&times;100</td>
+        <td class="uwagi">Blacha wezlowa, narog S9-dol panelu 3</td>
+      </tr>
+      <tr>
+        <td class="num">22</td>
+        <td>FA4-Z1</td>
+        <td>SHS 60&times;60&times;3</td>
+        <td class="num">600</td>
+        <td class="num">0</td>
+        <td class="num">600</td>
+        <td class="uwagi">Zastrzal slupa S1</td>
+      </tr>
+      <tr>
+        <td class="num">23</td>
+        <td>FA4-Z2</td>
+        <td>SHS 60&times;60&times;3</td>
+        <td class="num">600</td>
+        <td class="num">0</td>
+        <td class="num">600</td>
+        <td class="uwagi">Zastrzal slupa S5</td>
+      </tr>
+      <tr>
+        <td class="num">24</td>
+        <td>FA4-Z3</td>
+        <td>SHS 60&times;60&times;3</td>
+        <td class="num">600</td>
+        <td class="num">0</td>
+        <td class="num">600</td>
+        <td class="uwagi">Zastrzal slupa S6</td>
+      </tr>
+      <tr>
+        <td class="num">25</td>
+        <td>FA4-Z4</td>
+        <td>SHS 60&times;60&times;3</td>
+        <td class="num">600</td>
+        <td class="num">0</td>
+        <td class="num">600</td>
+        <td class="uwagi">Zastrzal slupa S9</td>
+      </tr>
+    </tbody>
+  </table>
+  <p style="font-size:7pt; color:#555;">
+    Obliczenie dlugosci rygli: S1-S5: os 2330&minus;80=2250 mm; S5-S6: os 2340&minus;80=2260 mm; S6-S9: os 2330&minus;80=2250 mm.
+    Stezenia X: dl. orientacyjna &mdash; tnij wg pomiaru przekatnej po sczepkach blach wezlowych!
+    Blachy wezlowe: wytnij ze stali 5 mm, 4 szt. 80&times;100 mm.
+  </p>
+
+  <!-- FA4: Szkic SVG -->
+  <h3>5.3. Szkic montazowy FA4</h3>
+  <div class="frame-svg">
+    <svg viewBox="0 0 720 380" xmlns="http://www.w3.org/2000/svg" style="font-family:Arial,sans-serif; font-size:10px;">
+      <!-- Tlo -->
+      <rect x="0" y="0" width="720" height="380" fill="#fff" stroke="none"/>
+
+      <!-- Wysokosci: S1=2600->y=20, S5=2533->y=27, S6=2467->y=33, S9=2400->y=40 -->
+      <!-- Dol slupow na y=280. Skalowanie: 2600mm -> 260px, wiec 10px = 100mm -->
+      <!-- S1: gora y=20, S5: gora y=20+(2600-2533)/10=26.7, S6: gora y=20+(2600-2467)/10=33.3, S9: gora y=20+20=40 -->
+
+      <!-- Linia dachu (nachylona) -->
+      <line x1="60" y1="20" x2="615" y2="40" stroke="#999" stroke-width="0.5" stroke-dasharray="4,3"/>
+      <text x="340" y="14" text-anchor="middle" font-size="7" fill="#999">linia nachylenia dachu (1.6&deg;)</text>
+
+      <!-- Slup S1 (h=2600) -->
+      <rect x="55" y="20" width="10" height="260" fill="#333" stroke="#000" stroke-width="1"/>
+      <text x="40" y="155" text-anchor="middle" font-size="8" font-weight="bold" transform="rotate(-90,40,155)">S1 (2600)</text>
+
+      <!-- Slup S5 (h=2533) -->
+      <rect x="240" y="27" width="10" height="253" fill="#333" stroke="#000" stroke-width="1"/>
+      <text x="245" y="18" text-anchor="middle" font-size="8" font-weight="bold">S5 (2533)</text>
+
+      <!-- Slup S6 (h=2467) -->
+      <rect x="425" y="33" width="10" height="247" fill="#333" stroke="#000" stroke-width="1"/>
+      <text x="430" y="18" text-anchor="middle" font-size="8" font-weight="bold">S6 (2467)</text>
+
+      <!-- Slup S9 (h=2400) -->
+      <rect x="610" y="40" width="10" height="240" fill="#333" stroke="#000" stroke-width="1"/>
+      <text x="640" y="165" text-anchor="middle" font-size="8" font-weight="bold" transform="rotate(90,640,165)">S9 (2400)</text>
+
+      <!-- Panel 1: rygle S1-S5 -->
+      <!-- R1 h=800: y_dol=280, y=280-80=200 -->
+      <rect x="65" y="200" width="175" height="3" fill="#666" stroke="#000" stroke-width="0.5"/>
+      <text x="152" y="212" text-anchor="middle" font-size="6">R1</text>
+      <!-- R2 h=1600: y=280-160=120 -->
+      <rect x="65" y="120" width="175" height="3" fill="#666" stroke="#000" stroke-width="0.5"/>
+      <text x="152" y="132" text-anchor="middle" font-size="6">R2</text>
+      <!-- R3 h=2200: y=280-220=60 -->
+      <rect x="65" y="60" width="175" height="3" fill="#666" stroke="#000" stroke-width="0.5"/>
+      <text x="152" y="72" text-anchor="middle" font-size="6">R3</text>
+
+      <!-- Panel 2: rygle S5-S6 -->
+      <rect x="250" y="200" width="175" height="3" fill="#666" stroke="#000" stroke-width="0.5"/>
+      <text x="337" y="212" text-anchor="middle" font-size="6">R4</text>
+      <rect x="250" y="120" width="175" height="3" fill="#666" stroke="#000" stroke-width="0.5"/>
+      <text x="337" y="132" text-anchor="middle" font-size="6">R5</text>
+      <rect x="250" y="60" width="175" height="3" fill="#666" stroke="#000" stroke-width="0.5"/>
+      <text x="337" y="72" text-anchor="middle" font-size="6">R6</text>
+
+      <!-- Panel 3: rygle S6-S9 -->
+      <rect x="435" y="200" width="175" height="3" fill="#666" stroke="#000" stroke-width="0.5"/>
+      <text x="522" y="212" text-anchor="middle" font-size="6">R7</text>
+      <rect x="435" y="120" width="175" height="3" fill="#666" stroke="#000" stroke-width="0.5"/>
+      <text x="522" y="132" text-anchor="middle" font-size="6">R8</text>
+      <rect x="435" y="60" width="175" height="3" fill="#666" stroke="#000" stroke-width="0.5"/>
+      <text x="522" y="72" text-anchor="middle" font-size="6">R9</text>
+
+      <!-- X-bracing panel 1 (S1-S5) -->
+      <line x1="65" y1="280" x2="240" y2="27" stroke="#c00" stroke-width="1.5"/>
+      <line x1="65" y1="20" x2="240" y2="280" stroke="#c00" stroke-width="1.5"/>
+      <text x="130" y="260" font-size="7" fill="#c00" font-weight="bold">X1</text>
+      <text x="170" y="260" font-size="7" fill="#c00" font-weight="bold">X2</text>
+
+      <!-- Gusset plates panel 1 -->
+      <rect x="58" y="272" width="12" height="12" fill="#fc0" stroke="#000" stroke-width="0.5"/>
+      <text x="50" y="290" font-size="6" fill="#960">G1</text>
+      <rect x="236" y="272" width="12" height="12" fill="#fc0" stroke="#000" stroke-width="0.5"/>
+      <text x="255" y="290" font-size="6" fill="#960">G2</text>
+
+      <!-- X-bracing panel 3 (S6-S9) -->
+      <line x1="435" y1="280" x2="610" y2="40" stroke="#c00" stroke-width="1.5"/>
+      <line x1="435" y1="33" x2="610" y2="280" stroke="#c00" stroke-width="1.5"/>
+      <text x="500" y="260" font-size="7" fill="#c00" font-weight="bold">X3</text>
+      <text x="540" y="260" font-size="7" fill="#c00" font-weight="bold">X4</text>
+
+      <!-- Gusset plates panel 3 -->
+      <rect x="428" y="272" width="12" height="12" fill="#fc0" stroke="#000" stroke-width="0.5"/>
+      <text x="420" y="290" font-size="6" fill="#960">G3</text>
+      <rect x="606" y="272" width="12" height="12" fill="#fc0" stroke="#000" stroke-width="0.5"/>
+      <text x="625" y="290" font-size="6" fill="#960">G4</text>
+
+      <!-- Panel 2 oznaczenie: brak stezen -->
+      <text x="337" y="260" text-anchor="middle" font-size="7" fill="#999" font-style="italic">bez stezen X</text>
+
+      <!-- Zastrzaly (knee braces) -->
+      <line x1="65" y1="55" x2="105" y2="20" stroke="#090" stroke-width="1.5"/>
+      <text x="75" y="16" font-size="6" fill="#090">Z1</text>
+      <line x1="250" y1="55" x2="285" y2="27" stroke="#090" stroke-width="1.5"/>
+      <text x="260" y="18" font-size="6" fill="#090">Z2</text>
+      <line x1="435" y1="55" x2="465" y2="33" stroke="#090" stroke-width="1.5"/>
+      <text x="445" y="18" font-size="6" fill="#090">Z3</text>
+      <line x1="610" y1="60" x2="580" y2="40" stroke="#090" stroke-width="1.5"/>
+      <text x="575" y="36" font-size="6" fill="#090">Z4</text>
+
+      <!-- Wymiarowanie: panele -->
+      <line x1="60" y1="305" x2="245" y2="305" stroke="#000" stroke-width="0.5"/>
+      <line x1="60" y1="301" x2="60" y2="309" stroke="#000" stroke-width="0.5"/>
+      <line x1="245" y1="301" x2="245" y2="309" stroke="#000" stroke-width="0.5"/>
+      <text x="152" y="318" text-anchor="middle" font-size="7" font-weight="bold">2250 mm</text>
+
+      <line x1="245" y1="305" x2="430" y2="305" stroke="#000" stroke-width="0.5"/>
+      <line x1="430" y1="301" x2="430" y2="309" stroke="#000" stroke-width="0.5"/>
+      <text x="337" y="318" text-anchor="middle" font-size="7" font-weight="bold">2260 mm</text>
+
+      <line x1="430" y1="305" x2="615" y2="305" stroke="#000" stroke-width="0.5"/>
+      <line x1="615" y1="301" x2="615" y2="309" stroke="#000" stroke-width="0.5"/>
+      <text x="522" y="318" text-anchor="middle" font-size="7" font-weight="bold">2250 mm</text>
+
+      <!-- Wymiarowanie: calkowita -->
+      <line x1="60" y1="335" x2="615" y2="335" stroke="#000" stroke-width="0.5"/>
+      <line x1="60" y1="331" x2="60" y2="339" stroke="#000" stroke-width="0.5"/>
+      <line x1="615" y1="331" x2="615" y2="339" stroke="#000" stroke-width="0.5"/>
+      <text x="337" y="348" text-anchor="middle" font-size="8" font-weight="bold">6920 mm (os S1-S9)</text>
+
+      <!-- Wymiarowanie: wysokosci -->
+      <line x1="680" y1="20" x2="680" y2="280" stroke="#000" stroke-width="0.5"/>
+      <line x1="676" y1="20" x2="684" y2="20" stroke="#000" stroke-width="0.5"/>
+      <line x1="676" y1="280" x2="684" y2="280" stroke="#000" stroke-width="0.5"/>
+      <text x="695" y="155" text-anchor="middle" font-size="8" font-weight="bold" transform="rotate(90,695,155)">2600 mm (S1)</text>
+
+      <!-- Stopy slupow -->
+      <line x1="45" y1="280" x2="75" y2="280" stroke="#000" stroke-width="2"/>
+      <line x1="230" y1="280" x2="260" y2="280" stroke="#000" stroke-width="2"/>
+      <line x1="415" y1="280" x2="445" y2="280" stroke="#000" stroke-width="2"/>
+      <line x1="600" y1="280" x2="630" y2="280" stroke="#000" stroke-width="2"/>
+
+      <!-- Legenda -->
+      <line x1="50" y1="365" x2="70" y2="365" stroke="#c00" stroke-width="1.5"/>
+      <text x="75" y="368" font-size="7">Stezenia X (plaskownik 40&times;5)</text>
+      <rect x="200" y="360" width="10" height="10" fill="#fc0" stroke="#000" stroke-width="0.5"/>
+      <text x="215" y="368" font-size="7">Blacha wezlowa 80&times;100&times;5</text>
+      <line x1="380" y1="365" x2="400" y2="365" stroke="#090" stroke-width="1.5"/>
+      <text x="405" y="368" font-size="7">Zastrzal SHS 60&times;60&times;3</text>
+    </svg>
+  </div>
+
+  <!-- FA4: Lista narzedzi -->
+  <div class="tool-list">
+    <b>Potrzebujesz:</b> katownik magnetyczny 90&deg; (2 szt.), svorki srubowe (6 szt.),
+    poziomica 60 cm, tasma miernicza 8 m, szlifierka katowa z tarcza lamelkowa P60
+    i tarcza tnaaca, spawarka MIG z drutem SG2 &empty; 0.8 mm, kozly spawalnicze (min. 4 szt.),
+    <b>sznurek murarski</b> (do kontroli przekatnych i prostoliniowosci)
+  </div>
+
+  <!-- FA4: Instrukcja montazu -->
+  <h3>5.4. Instrukcja montazu FA4</h3>
+
+  <div class="tip-box">
+    <b>Uwaga &mdash; roznice wzgledem FA1/FA2/FA6:</b>
+    <ul style="margin:2pt 0 0 14pt; padding:0;">
+      <li>Slupy maja <b>rozne wysokosci</b> &mdash; dokladnie sprawdz kazdy wymiar przed spawaniem.</li>
+      <li>Panel srodkowy ma inne swiatlo (2260 mm) niz skrajne (2250 mm).</li>
+      <li><b>Stezenia X</b> &mdash; nowy typ elementu: plaskownik spawany do blach wezlowych (gussets).</li>
+      <li>Stezenia montuje sie <b>po</b> spawaniu rygli i <b>przed</b> spawaniem zastrzalow.</li>
+    </ul>
+  </div>
+
+  <div class="step"><b>Krok 1.</b> Przytnij elementy profilew zamknietych: 4 slupy (2600, 2533, 2467, 2400 mm),
+  9 rygli (3&times;2250, 3&times;2260, 3&times;2250 mm), 4 zastrzaly (4&times;600 mm).
+  Wytnij 4 blachy wezlowe 80&times;100 mm z blachy 5 mm. Plaskownikow X <b>nie tnij jeszcze</b>
+  &mdash; dlugosc zmierzysz po sczepkach blach wezlowych.</div>
+
+  <div class="step"><b>Krok 2.</b> Oszlifuj konce profili tarcza lamelkowa P60 &mdash; usun zadziory i zendre walcownicza
+  na 20 mm od kazdego konca (strefa spoiny).</div>
+
+  <div class="qc-check">
+    <b>Kontrola QC-1:</b> Sprawdz dlugosci po cieciu: S1=2600, S5=2533, S6=2467, S9=2400 mm (&plusmn;1 mm).
+    Rygle: 6&times;2250 i 3&times;2260 mm (&plusmn;1 mm). Zastrzaly: 4&times;600 mm. Blachy wezlowe: 4&times;80&times;100 mm.
+    Wszystkie konce oczyszczone z zendry.
+  </div>
+
+  <div class="step"><b>Krok 3.</b> Rozloż 4 kozly spawalnicze w linii. Poloz 4 slupy rownolegle: S1 (najwyzszy)
+  po lewej, S9 (najnizszy) po prawej. Stopy w jednej linii. Odmierz rozstawy osiowe:
+  S1-S5=2330, S5-S6=2340, S6-S9=2330 mm.</div>
+
+  <div class="step"><b>Krok 4.</b> Odmierz na kazdym slupie pozycje rygli: 800 mm, 1600 mm, 2200 mm od dolnej krawedzi.
+  Zaznacz linie markerem na obu bokach slupa.</div>
+
+  <div class="step"><b>Krok 5.</b> Zacznij od panelu srodkowego (S5-S6): przyloż rygiel FA4-R5 (2260 mm, h=1600)
+  miedzy slupami S5 i S6. Ustaw katownikami 90&deg; na obu koncach. Sczep po 2 punkty na koniec.</div>
+
+  <div class="step"><b>Krok 6.</b> Sczep rygle FA4-R4 (h=800) i FA4-R6 (h=2200) w panelu S5-S6.
+  Sprawdz rozstawy miedzy osiami rygli: R4-R5=800, R5-R6=600 mm.</div>
+
+  <div class="step"><b>Krok 7.</b> Sczep rygle panelu S1-S5: FA4-R2 (h=1600), FA4-R1 (h=800), FA4-R3 (h=2200).
+  Swiatlo rygli = 2250 mm.</div>
+
+  <div class="step"><b>Krok 8.</b> Sczep rygle panelu S6-S9: FA4-R8 (h=1600), FA4-R7 (h=800), FA4-R9 (h=2200).
+  Swiatlo rygli = 2250 mm.</div>
+
+  <div class="qc-check">
+    <b>Kontrola QC-2:</b> Wszystkie 9 rygli sczepione. Sprawdz: (a) katy 90&deg;, (b) rozstawy rygli,
+    (c) rozstawy slupow (2330/2340/2330 mm os-os), (d) gorne konce slupow tworza linie spadku dachu
+    &mdash; sznurek od S1 do S9 powinien przechodzic przy gorach S5 i S6 (&plusmn;3 mm).
+  </div>
+
+  <div class="step"><b>Krok 9.</b> Spawaj spoiny wlasciwe rygli &mdash; pachwinowe a=3-4 mm (Tabela 1.1, 3 mm / CO<sub>2</sub>).
+  Kolejnosc: panel srodkowy (R5, R4, R6), panel lewy (R2, R1, R3), panel prawy (R8, R7, R9).
+  Spawaj naprzemiennie strony polaczenia.</div>
+
+  <div class="tip-box">
+    <b>Wskazowka &mdash; kontrola odksztalcen:</b> Przy 9 ryglach i 4 slupach nagrzewanie jest duze.
+    Po spawaniu kazdego panelu zrob przerwe (~10 min) i sprawdz wymiary. Jesli slup "ciagnie" do srodka
+    &mdash; ustawienia sczepek sa zbyt slabe; wzmocnij sczepki pozostalych paneli przed kontynuacja.
+  </div>
+
+  <div class="step"><b>Krok 10. Montaz blach wezlowych.</b> Sczep 4 blachy wezlowe FA4-G1..G4 w dolnych
+  narozach paneli ze stezeniami X:
+  <ul style="margin:2pt 0 0 14pt;">
+    <li>G1: naroznik S1-dol, panel 1 (styk slupa S1 z podloga)</li>
+    <li>G2: naroznik S5-dol, panel 1 (styk slupa S5 z podloga)</li>
+    <li>G3: naroznik S6-dol, panel 3 (styk slupa S6 z podloga)</li>
+    <li>G4: naroznik S9-dol, panel 3 (styk slupa S9 z podloga)</li>
+  </ul>
+  Blacha wezlowa lezy w plaszczyznie ramy, dostawiona do boku slupa i dolnej krawedzi rygla R1/R7.
+  Sczep po 2 punkty na kazda blasze.</div>
+
+  <div class="step"><b>Krok 11. Spawaj blachy wezlowe</b> &mdash; spoiny pachwinowe a=3 mm, pelny obwod blachy
+  (Tabela 1.3: polaczenie 3 mm do 5 mm). Luk celuj w strone grubszej blachy (5 mm).
+  Spawaj przerywanie &mdash; odcinki 30 mm z przerwa na stygniecie.</div>
+
+  <div class="step"><b>Krok 12. Pomiar i ciecie stezen X.</b>
+  <ul style="margin:2pt 0 0 14pt;">
+    <li>Panel S1-S5: zmierz przekatna od srodka blachy G1 do srodka G2 &mdash; to dlugosc FA4-X1.
+    Zmierz druga przekatna (G2 gora-lewo do G1 gora-prawo) &mdash; to FA4-X2.</li>
+    <li>Panel S6-S9: analogicznie zmierz FA4-X3 i FA4-X4.</li>
+  </ul>
+  Przytnij plaskowniki 40&times;5 na zmierzone dlugosci (&plusmn;2 mm). Oszlifuj konce.</div>
+
+  <div class="tip-box">
+    <b>Dlaczego nie cinamy stezen z gory?</b> Stezenia X musza pasowac <b>do faktycznych wymiarow ramy</b>
+    po spawaniu rygli. Odksztalcenia termiczne moga zmieniac przekatne o 3-8 mm &mdash; dlatego mierzymy
+    po spawaniu i tniemy na wymiar.
+  </div>
+
+  <div class="step"><b>Krok 13. Montaz stezen X.</b> Przyloż plaskownik FA4-X1 do blachy G1, prowadzac
+  diagonalnie do blachy G2 (lub odwrotnie). Sczep oba konce &mdash; po 1 punkcie sczepnym na koncu
+  (plaskownik zaklada sie na blasze wezlowa na ~40 mm). Powtorz dla X2 (przeciwna diagonalna),
+  X3 i X4.</div>
+
+  <div class="step"><b>Krok 14. Spawaj stezenia X do blach wezlowych</b> &mdash; spoiny pachwinowe a=3 mm,
+  L=40 mm po kazdej stronie plaskownika (patrz Faza 2, Detal E). Luk celuj w blasze wezlowa (5 mm).
+  Razem 4 stezenia &times; 2 konce &times; 2 strony = 16 krotkich spoin.</div>
+
+  <div class="step"><b>Krok 15.</b> Sczep zastrzaly FA4-Z1..Z4 &mdash; po jednym na kazdy slup, diagonalnie
+  w gornym narozu (~45&deg;), od gory slupa do rygla R3/R6/R9 ok. 400 mm od slupa.
+  Spawaj &mdash; pachwinowe a=4 mm, pelny obwod.</div>
+
+  <div class="step"><b>Krok 16.</b> Sprawdz naprezenie stezen X: postukaj mlotkiem &mdash; napiete stezenie
+  daje wysoki, czysty dzwiek (jak struna). Luzne stezenie daje gluchy odglos. Jesli luzne &mdash;
+  skroc o 1-2 mm (przeszlifuj koniec) i spawaj ponownie.</div>
+
+  <div class="step"><b>Krok 17.</b> Po ostygnięciu (~20 min): oczyszcz wszystkie spoiny &mdash; usun odpryski
+  i przeszlifuj szlifierka z tarcza lamelkowa P60.</div>
+
+  <div class="step"><b>Krok 18.</b> Kontrola koncowa: zmierz przekatne kazdego panelu i calej ramy.
+  Sprawdz linie spadku dachu (sznurek S1 &mdash; S9).</div>
+
+  <div class="qc-check">
+    <b>Kontrola QC-3 (koncowa FA4):</b>
+    <ul style="margin:2pt 0 0 14pt;">
+      <li>Dlugosci slupow: S1=2600, S5=2533, S6=2467, S9=2400 mm (&plusmn;1 mm)</li>
+      <li>Rygle: 6&times;2250 mm i 3&times;2260 mm (&plusmn;1 mm)</li>
+      <li>Katy slup-rygiel: 90&deg; (&plusmn;1&deg;)</li>
+      <li>Rozstaw slupow: 2330/2340/2330 mm os-os (&plusmn;2 mm)</li>
+      <li>Przekatne panelu: roznica &le; 3 mm</li>
+      <li>Stezenia X: napiete (test mlotkiem), spawy a=3 mm, L=40 mm po kazdej stronie</li>
+      <li>Blachy wezlowe: spawy a=3 mm pelny obwod, brak porow</li>
+      <li>Linia spadku dachu: S1-S5-S6-S9 gory slupow na jednej linii (&plusmn;3 mm)</li>
+      <li>Spoiny: brak porow, brak podciec, rownomierna linia wtopienia</li>
+      <li><b>Slupy narozne S1, S9:</b> boki do FA1/FA6 wolne od odpryskow</li>
+    </ul>
+  </div>
+
+  <!-- ============================================= -->
+  <!-- 6. FA5: SCIANA BOCZNA PRAWA (S4-S7-S8-S11)   -->
+  <!-- ============================================= -->
+  <h2 id="fa5" class="section-break">6. FA5: Sciana boczna prawa (S4-S7-S8-S11)</h2>
+
+  <p>FA5 to lustrzane odbicie FA4 &mdash; rama sciany bocznej prawej (x=7960 mm). Sklada sie
+  z czterech slupow: S4 (h=2600), S7 (h=2533), S8 (h=2467), S11 (h=2400). Trzy panele
+  po 3 rygle. Stezenia X w panelach skrajnych (S4-S7 i S8-S11). Wymiary identyczne jak FA4,
+  wlasne ID elementow (FA5-*).</p>
+
+  <p><b>Interpolacja wysokosci:</b> ta sama co FA4 (h(y) = 2600 &minus; 200y/7000):</p>
+  <table class="naming-table" style="width:auto; margin-bottom:8pt;">
+    <thead>
+      <tr><th>Slup</th><th>y [mm]</th><th>h [mm]</th><th>Odpowiednik FA4</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>S4</td><td>0</td><td><b>2600</b></td><td>S1</td></tr>
+      <tr><td>S7</td><td>2330</td><td><b>2533</b></td><td>S5</td></tr>
+      <tr><td>S8</td><td>4670</td><td><b>2467</b></td><td>S6</td></tr>
+      <tr><td>S11</td><td>7000</td><td><b>2400</b></td><td>S9</td></tr>
+    </tbody>
+  </table>
+
+  <!-- FA5: Tabela numeracji -->
+  <h3>6.1. Numeracja elementow FA5</h3>
+  <table class="naming-table">
+    <thead>
+      <tr><th>ID w ramie</th><th>ID globalne</th><th>Opis</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>FA5-S4</td><td>S4</td><td>Slup narozny frontowy prawy (wspolny z FA2)</td></tr>
+      <tr><td>FA5-S7</td><td>S7</td><td>Slup posredni boczny prawy, y=2330</td></tr>
+      <tr><td>FA5-S8</td><td>S8</td><td>Slup posredni boczny prawy, y=4670</td></tr>
+      <tr><td>FA5-S11</td><td>S11</td><td>Slup narozny tylny prawy (wspolny z FA6)</td></tr>
+      <tr><td>FA5-R1..R3</td><td>&mdash;</td><td>Rygle panelu S4-S7 (h=800, 1600, 2200 mm)</td></tr>
+      <tr><td>FA5-R4..R6</td><td>&mdash;</td><td>Rygle panelu S7-S8 (h=800, 1600, 2200 mm)</td></tr>
+      <tr><td>FA5-R7..R9</td><td>&mdash;</td><td>Rygle panelu S8-S11 (h=800, 1600, 2200 mm)</td></tr>
+      <tr><td>FA5-X1..X2</td><td>&mdash;</td><td>Stezenia X, panel S4-S7 (plaskownik 40&times;5)</td></tr>
+      <tr><td>FA5-X3..X4</td><td>&mdash;</td><td>Stezenia X, panel S8-S11 (plaskownik 40&times;5)</td></tr>
+      <tr><td>FA5-G1..G4</td><td>&mdash;</td><td>Blachy wezlowe 80&times;100&times;5 (naroża stezen)</td></tr>
+      <tr><td>FA5-Z1..Z4</td><td>&mdash;</td><td>Zastrzaly narozne, po 1 na slup</td></tr>
+    </tbody>
+  </table>
+
+  <!-- FA5: Lista ciec -->
+  <h3>6.2. Lista ciec FA5</h3>
+  <table class="cutting-table">
+    <thead>
+      <tr>
+        <th>Lp.</th>
+        <th>ID</th>
+        <th>Profil</th>
+        <th>Dl. netto [mm]</th>
+        <th>Naddatek [mm]</th>
+        <th>Dl. ciecia [mm]</th>
+        <th>Uwagi</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="num">1</td>
+        <td>FA5-S4</td>
+        <td>SHS 80&times;80&times;3</td>
+        <td class="num">2600</td>
+        <td class="num">0</td>
+        <td class="num">2600</td>
+        <td class="uwagi">Wspolny z FA2 &mdash; NIE TNIJ podwojnie!</td>
+      </tr>
+      <tr>
+        <td class="num">2</td>
+        <td>FA5-S7</td>
+        <td>SHS 80&times;80&times;3</td>
+        <td class="num">2533</td>
+        <td class="num">0</td>
+        <td class="num">2533</td>
+        <td class="uwagi">h(2330)=2533 mm</td>
+      </tr>
+      <tr>
+        <td class="num">3</td>
+        <td>FA5-S8</td>
+        <td>SHS 80&times;80&times;3</td>
+        <td class="num">2467</td>
+        <td class="num">0</td>
+        <td class="num">2467</td>
+        <td class="uwagi">h(4670)=2467 mm</td>
+      </tr>
+      <tr>
+        <td class="num">4</td>
+        <td>FA5-S11</td>
+        <td>SHS 80&times;80&times;3</td>
+        <td class="num">2400</td>
+        <td class="num">0</td>
+        <td class="num">2400</td>
+        <td class="uwagi">Wspolny z FA6 &mdash; NIE TNIJ podwojnie!</td>
+      </tr>
+      <tr>
+        <td class="num">5</td>
+        <td>FA5-R1</td>
+        <td>RHS 100&times;50&times;3</td>
+        <td class="num">2250</td>
+        <td class="num">0</td>
+        <td class="num">2250</td>
+        <td class="uwagi">Panel S4-S7: os 2330&minus;80=2250 mm</td>
+      </tr>
+      <tr>
+        <td class="num">6</td>
+        <td>FA5-R2</td>
+        <td>RHS 100&times;50&times;3</td>
+        <td class="num">2250</td>
+        <td class="num">0</td>
+        <td class="num">2250</td>
+        <td class="uwagi">Panel S4-S7</td>
+      </tr>
+      <tr>
+        <td class="num">7</td>
+        <td>FA5-R3</td>
+        <td>RHS 100&times;50&times;3</td>
+        <td class="num">2250</td>
+        <td class="num">0</td>
+        <td class="num">2250</td>
+        <td class="uwagi">Panel S4-S7</td>
+      </tr>
+      <tr>
+        <td class="num">8</td>
+        <td>FA5-R4</td>
+        <td>RHS 100&times;50&times;3</td>
+        <td class="num">2260</td>
+        <td class="num">0</td>
+        <td class="num">2260</td>
+        <td class="uwagi">Panel S7-S8: os 2340&minus;80=2260 mm</td>
+      </tr>
+      <tr>
+        <td class="num">9</td>
+        <td>FA5-R5</td>
+        <td>RHS 100&times;50&times;3</td>
+        <td class="num">2260</td>
+        <td class="num">0</td>
+        <td class="num">2260</td>
+        <td class="uwagi">Panel S7-S8</td>
+      </tr>
+      <tr>
+        <td class="num">10</td>
+        <td>FA5-R6</td>
+        <td>RHS 100&times;50&times;3</td>
+        <td class="num">2260</td>
+        <td class="num">0</td>
+        <td class="num">2260</td>
+        <td class="uwagi">Panel S7-S8</td>
+      </tr>
+      <tr>
+        <td class="num">11</td>
+        <td>FA5-R7</td>
+        <td>RHS 100&times;50&times;3</td>
+        <td class="num">2250</td>
+        <td class="num">0</td>
+        <td class="num">2250</td>
+        <td class="uwagi">Panel S8-S11: os 2330&minus;80=2250 mm</td>
+      </tr>
+      <tr>
+        <td class="num">12</td>
+        <td>FA5-R8</td>
+        <td>RHS 100&times;50&times;3</td>
+        <td class="num">2250</td>
+        <td class="num">0</td>
+        <td class="num">2250</td>
+        <td class="uwagi">Panel S8-S11</td>
+      </tr>
+      <tr>
+        <td class="num">13</td>
+        <td>FA5-R9</td>
+        <td>RHS 100&times;50&times;3</td>
+        <td class="num">2250</td>
+        <td class="num">0</td>
+        <td class="num">2250</td>
+        <td class="uwagi">Panel S8-S11</td>
+      </tr>
+      <tr>
+        <td class="num">14</td>
+        <td>FA5-X1</td>
+        <td>Plaskownik 40&times;5</td>
+        <td class="num">~3414</td>
+        <td class="num">0</td>
+        <td class="num">wg pomiaru</td>
+        <td class="uwagi">Panel S4-S7, diag. 1; tnij wg pomiaru po sczepkach!</td>
+      </tr>
+      <tr>
+        <td class="num">15</td>
+        <td>FA5-X2</td>
+        <td>Plaskownik 40&times;5</td>
+        <td class="num">~3414</td>
+        <td class="num">0</td>
+        <td class="num">wg pomiaru</td>
+        <td class="uwagi">Panel S4-S7, diag. 2</td>
+      </tr>
+      <tr>
+        <td class="num">16</td>
+        <td>FA5-X3</td>
+        <td>Plaskownik 40&times;5</td>
+        <td class="num">~3315</td>
+        <td class="num">0</td>
+        <td class="num">wg pomiaru</td>
+        <td class="uwagi">Panel S8-S11, diag. 1; tnij wg pomiaru po sczepkach!</td>
+      </tr>
+      <tr>
+        <td class="num">17</td>
+        <td>FA5-X4</td>
+        <td>Plaskownik 40&times;5</td>
+        <td class="num">~3315</td>
+        <td class="num">0</td>
+        <td class="num">wg pomiaru</td>
+        <td class="uwagi">Panel S8-S11, diag. 2</td>
+      </tr>
+      <tr>
+        <td class="num">18</td>
+        <td>FA5-G1</td>
+        <td>Blacha 80&times;100&times;5</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">80&times;100</td>
+        <td class="uwagi">Blacha wezlowa, narog S4-dol panelu 1</td>
+      </tr>
+      <tr>
+        <td class="num">19</td>
+        <td>FA5-G2</td>
+        <td>Blacha 80&times;100&times;5</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">80&times;100</td>
+        <td class="uwagi">Blacha wezlowa, narog S7-dol panelu 1</td>
+      </tr>
+      <tr>
+        <td class="num">20</td>
+        <td>FA5-G3</td>
+        <td>Blacha 80&times;100&times;5</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">80&times;100</td>
+        <td class="uwagi">Blacha wezlowa, narog S8-dol panelu 3</td>
+      </tr>
+      <tr>
+        <td class="num">21</td>
+        <td>FA5-G4</td>
+        <td>Blacha 80&times;100&times;5</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">80&times;100</td>
+        <td class="uwagi">Blacha wezlowa, narog S11-dol panelu 3</td>
+      </tr>
+      <tr>
+        <td class="num">22</td>
+        <td>FA5-Z1</td>
+        <td>SHS 60&times;60&times;3</td>
+        <td class="num">600</td>
+        <td class="num">0</td>
+        <td class="num">600</td>
+        <td class="uwagi">Zastrzal slupa S4</td>
+      </tr>
+      <tr>
+        <td class="num">23</td>
+        <td>FA5-Z2</td>
+        <td>SHS 60&times;60&times;3</td>
+        <td class="num">600</td>
+        <td class="num">0</td>
+        <td class="num">600</td>
+        <td class="uwagi">Zastrzal slupa S7</td>
+      </tr>
+      <tr>
+        <td class="num">24</td>
+        <td>FA5-Z3</td>
+        <td>SHS 60&times;60&times;3</td>
+        <td class="num">600</td>
+        <td class="num">0</td>
+        <td class="num">600</td>
+        <td class="uwagi">Zastrzal slupa S8</td>
+      </tr>
+      <tr>
+        <td class="num">25</td>
+        <td>FA5-Z4</td>
+        <td>SHS 60&times;60&times;3</td>
+        <td class="num">600</td>
+        <td class="num">0</td>
+        <td class="num">600</td>
+        <td class="uwagi">Zastrzal slupa S11</td>
+      </tr>
+    </tbody>
+  </table>
+  <p style="font-size:7pt; color:#555;">
+    Wymiary identyczne jak FA4: rygle 2250/2260/2250 mm, stezenia X wg pomiaru, blachy wezlowe 80&times;100&times;5.
+    Slupy wspolne: S4 z FA2, S11 z FA6 &mdash; nie cinac podwojnie!
+  </p>
+
+  <!-- FA5: Szkic SVG (lustrzane odbicie FA4 relative to building, ale identyczny widok z boku) -->
+  <h3>6.3. Szkic montazowy FA5</h3>
+  <div class="frame-svg">
+    <svg viewBox="0 0 720 380" xmlns="http://www.w3.org/2000/svg" style="font-family:Arial,sans-serif; font-size:10px;">
+      <!-- Tlo -->
+      <rect x="0" y="0" width="720" height="380" fill="#fff" stroke="none"/>
+
+      <!-- Linia dachu (nachylona) -->
+      <line x1="60" y1="20" x2="615" y2="40" stroke="#999" stroke-width="0.5" stroke-dasharray="4,3"/>
+      <text x="340" y="14" text-anchor="middle" font-size="7" fill="#999">linia nachylenia dachu (1.6&deg;)</text>
+
+      <!-- Slup S4 (h=2600) -->
+      <rect x="55" y="20" width="10" height="260" fill="#333" stroke="#000" stroke-width="1"/>
+      <text x="40" y="155" text-anchor="middle" font-size="8" font-weight="bold" transform="rotate(-90,40,155)">S4 (2600)</text>
+
+      <!-- Slup S7 (h=2533) -->
+      <rect x="240" y="27" width="10" height="253" fill="#333" stroke="#000" stroke-width="1"/>
+      <text x="245" y="18" text-anchor="middle" font-size="8" font-weight="bold">S7 (2533)</text>
+
+      <!-- Slup S8 (h=2467) -->
+      <rect x="425" y="33" width="10" height="247" fill="#333" stroke="#000" stroke-width="1"/>
+      <text x="430" y="18" text-anchor="middle" font-size="8" font-weight="bold">S8 (2467)</text>
+
+      <!-- Slup S11 (h=2400) -->
+      <rect x="610" y="40" width="10" height="240" fill="#333" stroke="#000" stroke-width="1"/>
+      <text x="640" y="165" text-anchor="middle" font-size="8" font-weight="bold" transform="rotate(90,640,165)">S11 (2400)</text>
+
+      <!-- Panel 1: rygle S4-S7 -->
+      <rect x="65" y="200" width="175" height="3" fill="#666" stroke="#000" stroke-width="0.5"/>
+      <text x="152" y="212" text-anchor="middle" font-size="6">R1</text>
+      <rect x="65" y="120" width="175" height="3" fill="#666" stroke="#000" stroke-width="0.5"/>
+      <text x="152" y="132" text-anchor="middle" font-size="6">R2</text>
+      <rect x="65" y="60" width="175" height="3" fill="#666" stroke="#000" stroke-width="0.5"/>
+      <text x="152" y="72" text-anchor="middle" font-size="6">R3</text>
+
+      <!-- Panel 2: rygle S7-S8 -->
+      <rect x="250" y="200" width="175" height="3" fill="#666" stroke="#000" stroke-width="0.5"/>
+      <text x="337" y="212" text-anchor="middle" font-size="6">R4</text>
+      <rect x="250" y="120" width="175" height="3" fill="#666" stroke="#000" stroke-width="0.5"/>
+      <text x="337" y="132" text-anchor="middle" font-size="6">R5</text>
+      <rect x="250" y="60" width="175" height="3" fill="#666" stroke="#000" stroke-width="0.5"/>
+      <text x="337" y="72" text-anchor="middle" font-size="6">R6</text>
+
+      <!-- Panel 3: rygle S8-S11 -->
+      <rect x="435" y="200" width="175" height="3" fill="#666" stroke="#000" stroke-width="0.5"/>
+      <text x="522" y="212" text-anchor="middle" font-size="6">R7</text>
+      <rect x="435" y="120" width="175" height="3" fill="#666" stroke="#000" stroke-width="0.5"/>
+      <text x="522" y="132" text-anchor="middle" font-size="6">R8</text>
+      <rect x="435" y="60" width="175" height="3" fill="#666" stroke="#000" stroke-width="0.5"/>
+      <text x="522" y="72" text-anchor="middle" font-size="6">R9</text>
+
+      <!-- X-bracing panel 1 (S4-S7) -->
+      <line x1="65" y1="280" x2="240" y2="27" stroke="#c00" stroke-width="1.5"/>
+      <line x1="65" y1="20" x2="240" y2="280" stroke="#c00" stroke-width="1.5"/>
+      <text x="130" y="260" font-size="7" fill="#c00" font-weight="bold">X1</text>
+      <text x="170" y="260" font-size="7" fill="#c00" font-weight="bold">X2</text>
+
+      <!-- Gusset plates panel 1 -->
+      <rect x="58" y="272" width="12" height="12" fill="#fc0" stroke="#000" stroke-width="0.5"/>
+      <text x="50" y="290" font-size="6" fill="#960">G1</text>
+      <rect x="236" y="272" width="12" height="12" fill="#fc0" stroke="#000" stroke-width="0.5"/>
+      <text x="255" y="290" font-size="6" fill="#960">G2</text>
+
+      <!-- X-bracing panel 3 (S8-S11) -->
+      <line x1="435" y1="280" x2="610" y2="40" stroke="#c00" stroke-width="1.5"/>
+      <line x1="435" y1="33" x2="610" y2="280" stroke="#c00" stroke-width="1.5"/>
+      <text x="500" y="260" font-size="7" fill="#c00" font-weight="bold">X3</text>
+      <text x="540" y="260" font-size="7" fill="#c00" font-weight="bold">X4</text>
+
+      <!-- Gusset plates panel 3 -->
+      <rect x="428" y="272" width="12" height="12" fill="#fc0" stroke="#000" stroke-width="0.5"/>
+      <text x="420" y="290" font-size="6" fill="#960">G3</text>
+      <rect x="606" y="272" width="12" height="12" fill="#fc0" stroke="#000" stroke-width="0.5"/>
+      <text x="625" y="290" font-size="6" fill="#960">G4</text>
+
+      <!-- Panel 2 oznaczenie -->
+      <text x="337" y="260" text-anchor="middle" font-size="7" fill="#999" font-style="italic">bez stezen X</text>
+
+      <!-- Zastrzaly -->
+      <line x1="65" y1="55" x2="105" y2="20" stroke="#090" stroke-width="1.5"/>
+      <text x="75" y="16" font-size="6" fill="#090">Z1</text>
+      <line x1="250" y1="55" x2="285" y2="27" stroke="#090" stroke-width="1.5"/>
+      <text x="260" y="18" font-size="6" fill="#090">Z2</text>
+      <line x1="435" y1="55" x2="465" y2="33" stroke="#090" stroke-width="1.5"/>
+      <text x="445" y="18" font-size="6" fill="#090">Z3</text>
+      <line x1="610" y1="60" x2="580" y2="40" stroke="#090" stroke-width="1.5"/>
+      <text x="575" y="36" font-size="6" fill="#090">Z4</text>
+
+      <!-- Wymiarowanie: panele -->
+      <line x1="60" y1="305" x2="245" y2="305" stroke="#000" stroke-width="0.5"/>
+      <line x1="60" y1="301" x2="60" y2="309" stroke="#000" stroke-width="0.5"/>
+      <line x1="245" y1="301" x2="245" y2="309" stroke="#000" stroke-width="0.5"/>
+      <text x="152" y="318" text-anchor="middle" font-size="7" font-weight="bold">2250 mm</text>
+
+      <line x1="245" y1="305" x2="430" y2="305" stroke="#000" stroke-width="0.5"/>
+      <line x1="430" y1="301" x2="430" y2="309" stroke="#000" stroke-width="0.5"/>
+      <text x="337" y="318" text-anchor="middle" font-size="7" font-weight="bold">2260 mm</text>
+
+      <line x1="430" y1="305" x2="615" y2="305" stroke="#000" stroke-width="0.5"/>
+      <line x1="615" y1="301" x2="615" y2="309" stroke="#000" stroke-width="0.5"/>
+      <text x="522" y="318" text-anchor="middle" font-size="7" font-weight="bold">2250 mm</text>
+
+      <!-- Wymiarowanie: calkowita -->
+      <line x1="60" y1="335" x2="615" y2="335" stroke="#000" stroke-width="0.5"/>
+      <line x1="60" y1="331" x2="60" y2="339" stroke="#000" stroke-width="0.5"/>
+      <line x1="615" y1="331" x2="615" y2="339" stroke="#000" stroke-width="0.5"/>
+      <text x="337" y="348" text-anchor="middle" font-size="8" font-weight="bold">6920 mm (os S4-S11)</text>
+
+      <!-- Wymiarowanie: wysokosci -->
+      <line x1="680" y1="20" x2="680" y2="280" stroke="#000" stroke-width="0.5"/>
+      <line x1="676" y1="20" x2="684" y2="20" stroke="#000" stroke-width="0.5"/>
+      <line x1="676" y1="280" x2="684" y2="280" stroke="#000" stroke-width="0.5"/>
+      <text x="695" y="155" text-anchor="middle" font-size="8" font-weight="bold" transform="rotate(90,695,155)">2600 mm (S4)</text>
+
+      <!-- Stopy slupow -->
+      <line x1="45" y1="280" x2="75" y2="280" stroke="#000" stroke-width="2"/>
+      <line x1="230" y1="280" x2="260" y2="280" stroke="#000" stroke-width="2"/>
+      <line x1="415" y1="280" x2="445" y2="280" stroke="#000" stroke-width="2"/>
+      <line x1="600" y1="280" x2="630" y2="280" stroke="#000" stroke-width="2"/>
+
+      <!-- Legenda -->
+      <line x1="50" y1="365" x2="70" y2="365" stroke="#c00" stroke-width="1.5"/>
+      <text x="75" y="368" font-size="7">Stezenia X (plaskownik 40&times;5)</text>
+      <rect x="200" y="360" width="10" height="10" fill="#fc0" stroke="#000" stroke-width="0.5"/>
+      <text x="215" y="368" font-size="7">Blacha wezlowa 80&times;100&times;5</text>
+      <line x1="380" y1="365" x2="400" y2="365" stroke="#090" stroke-width="1.5"/>
+      <text x="405" y="368" font-size="7">Zastrzal SHS 60&times;60&times;3</text>
+    </svg>
+  </div>
+
+  <!-- FA5: Lista narzedzi -->
+  <div class="tool-list">
+    <b>Potrzebujesz:</b> identyczny zestaw jak FA4 &mdash; katowniki magnetyczne (2 szt.), svorki (6 szt.),
+    poziomica, tasma 8 m, szlifierka z lamelka i tarcza tnaaca, spawarka MIG &empty; 0.8 mm,
+    kozly (4 szt.), sznurek murarski
+  </div>
+
+  <!-- FA5: Instrukcja montazu -->
+  <h3>6.4. Instrukcja montazu FA5</h3>
+
+  <p style="font-size:8pt; color:#555;"><i>Procedura montazu FA5 jest lustrzanym odbiciem FA4
+  (prawa strona garazu zamiast lewej). Wymiary identyczne. Ponizej podano pelna instrukcje
+  z wlasnymi ID elementow.</i></p>
+
+  <div class="step"><b>Krok 1.</b> Przytnij elementy profilew zamknietych: S4 (2600), S7 (2533), S8 (2467),
+  S11 (2400 mm). 9 rygli: 3&times;2250, 3&times;2260, 3&times;2250 mm. 4 zastrzaly 600 mm.
+  4 blachy wezlowe 80&times;100&times;5. Plaskownikow X nie tnij &mdash; dlugosc wg pomiaru.</div>
+
+  <div class="step"><b>Krok 2.</b> Oszlifuj konce profili &mdash; tarcza lamelkowa P60, 20 mm od konca.</div>
+
+  <div class="qc-check">
+    <b>Kontrola QC-1:</b> Dlugosci: S4=2600, S7=2533, S8=2467, S11=2400 mm (&plusmn;1 mm).
+    Rygle: 6&times;2250 i 3&times;2260 mm (&plusmn;1 mm). Zastrzaly: 4&times;600 mm. Blachy: 4&times;80&times;100 mm.
+  </div>
+
+  <div class="step"><b>Krok 3.</b> Rozloż kozly. Poloz 4 slupy rownolegle: S4 (najwyzszy) po lewej,
+  S11 (najnizszy) po prawej. Rozstawy osiowe: S4-S7=2330, S7-S8=2340, S8-S11=2330 mm.</div>
+
+  <div class="step"><b>Krok 4.</b> Odmierz pozycje rygli na slupach: 800, 1600, 2200 mm od dolu.</div>
+
+  <div class="step"><b>Krok 5.</b> Sczep rygle panelu srodkowego (S7-S8): FA5-R5 (h=1600), FA5-R4 (h=800),
+  FA5-R6 (h=2200). Swiatlo 2260 mm.</div>
+
+  <div class="step"><b>Krok 6.</b> Sczep rygle panelu S4-S7: FA5-R2 (h=1600), FA5-R1 (h=800), FA5-R3 (h=2200).
+  Swiatlo 2250 mm.</div>
+
+  <div class="step"><b>Krok 7.</b> Sczep rygle panelu S8-S11: FA5-R8 (h=1600), FA5-R7 (h=800), FA5-R9 (h=2200).
+  Swiatlo 2250 mm.</div>
+
+  <div class="qc-check">
+    <b>Kontrola QC-2:</b> 9 rygli sczepione. Katy 90&deg;, rozstawy slupow 2330/2340/2330 mm,
+    linia spadku dachu S4-S7-S8-S11 (&plusmn;3 mm).
+  </div>
+
+  <div class="step"><b>Krok 8.</b> Spawaj rygle &mdash; a=3-4 mm (Tabela 1.1). Kolejnosc: srodkowy panel,
+  lewy panel, prawy panel. Przerwy ~10 min miedzy panelami na stygniecie.</div>
+
+  <div class="step"><b>Krok 9. Blachy wezlowe.</b> Sczep FA5-G1 (narog S4-dol), FA5-G2 (narog S7-dol),
+  FA5-G3 (narog S8-dol), FA5-G4 (narog S11-dol). Spawaj &mdash; a=3 mm, pelny obwod
+  (Tabela 1.3: 3 do 5 mm).</div>
+
+  <div class="step"><b>Krok 10. Pomiar stezen X.</b> Zmierz przekatne paneli 1 i 3 od srodkow blach wezlowych.
+  Przytnij plaskowniki FA5-X1..X4 na wymiar.</div>
+
+  <div class="step"><b>Krok 11. Montaz i spawanie stezen X.</b> Sczep, potem spawaj &mdash; a=3 mm, L=40 mm
+  po kazdej stronie (Faza 2, Detal E). 16 krotkich spoin.</div>
+
+  <div class="step"><b>Krok 12.</b> Sczep i spawaj zastrzaly FA5-Z1..Z4 &mdash; a=4 mm, pelny obwod.</div>
+
+  <div class="step"><b>Krok 13.</b> Test napreženia stezen X (mlotkiem &mdash; wysoki dzwiek = OK).</div>
+
+  <div class="step"><b>Krok 14.</b> Oczyszcz spoiny po ostygnięciu &mdash; odpryski, tarcza P60.</div>
+
+  <div class="step"><b>Krok 15.</b> Kontrola koncowa: przekatne paneli, linia dachu, wymiary.</div>
+
+  <div class="tip-box">
+    <b>Wskazowka &mdash; kontrola symetrii FA4/FA5:</b> Po zmontowaniu obu ram bocznych, uloż je
+    obok siebie (lub naprzeciwko) i porownaj: odpowiadajace slupy musza miec identyczne wysokosci
+    (S1/S4, S5/S7, S6/S8, S9/S11), rygle na tych samych poziomach, stezenia X w lustrzanych panelach.
+    Roznice &gt; 3 mm wymiarow wymagaja korekty przed montazem na budowie.
+  </div>
+
+  <div class="qc-check">
+    <b>Kontrola QC-3 (koncowa FA5):</b>
+    <ul style="margin:2pt 0 0 14pt;">
+      <li>Dlugosci slupow: S4=2600, S7=2533, S8=2467, S11=2400 mm (&plusmn;1 mm)</li>
+      <li>Rygle: 6&times;2250 mm i 3&times;2260 mm (&plusmn;1 mm)</li>
+      <li>Katy slup-rygiel: 90&deg; (&plusmn;1&deg;)</li>
+      <li>Rozstaw slupow: 2330/2340/2330 mm os-os (&plusmn;2 mm)</li>
+      <li>Przekatne panelu: roznica &le; 3 mm</li>
+      <li>Stezenia X: napiete, spawy a=3 mm, L=40 mm</li>
+      <li>Blachy wezlowe: spawy a=3 mm pelny obwod</li>
+      <li>Linia spadku dachu: S4-S7-S8-S11 w jednej linii (&plusmn;3 mm)</li>
+      <li>Spoiny: brak porow, brak podciec</li>
+      <li><b>Symetria FA4/FA5:</b> odpowiadajace wymiary identyczne (&plusmn;2 mm)</li>
+      <li><b>Slupy narozne S4, S11:</b> boki do FA2/FA6 wolne od odpryskow</li>
+    </ul>
+  </div>
 
   <!-- FA3: Rama bram -->
   <!-- FA3 -->
