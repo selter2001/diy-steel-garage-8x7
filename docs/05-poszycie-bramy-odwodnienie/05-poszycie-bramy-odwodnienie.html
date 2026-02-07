@@ -1999,20 +1999,252 @@
   <!-- SEKCJA B BRAMY -->
   <h2 id="sec-b">B. Bramy segmentowe sprezynowe</h2>
 
+  <p>Dokumentacja dotyczy 2 bram segmentowych recznych sprezynowych 3000&times;2200&nbsp;mm
+    (brama lewa: S2--SC, brama prawa: SC--S3). Kazda brama sklada sie z 4--5 paneli segmentowych,
+    prowadnic pionowych i poziomych, sprezyny skretnej na wale, lin stalowych i bebnow nawojowych.
+    Orientacyjny koszt: <b>4&nbsp;250 PLN/szt.</b></p>
+
+  <!-- ============================================= -->
+  <!-- B.1. OTWOR BRAMOWY -- WYMIARY I TOLERANCJE   -->
+  <!-- ============================================= -->
   <h3 id="sec-b1">B.1. Otwor bramowy -- wymiary i tolerancje</h3>
-  <p><i>Sekcja zostanie uzupelniona w planie 05-03.</i></p>
 
+  <p><b>a) SVG otworu bramowego</b> -- widok elewacji frontowej, jeden otwor (identyczny dla obu bram):</p>
+
+  <div class="sheet-layout">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" font-family="Arial, sans-serif" font-size="9">
+      <defs>
+        <marker id="arr-gate" markerWidth="6" markerHeight="4" refX="6" refY="2" orient="auto">
+          <path d="M0,0 L6,2 L0,4 Z" fill="#333"/>
+        </marker>
+        <marker id="arr-gate-rev" markerWidth="6" markerHeight="4" refX="0" refY="2" orient="auto">
+          <path d="M6,0 L0,2 L6,4 Z" fill="#333"/>
+        </marker>
+      </defs>
+
+      <!-- === TLO === -->
+      <rect x="0" y="0" width="600" height="420" fill="#fafafa" stroke="none"/>
+
+      <!-- === POSADZKA === -->
+      <rect x="50" y="340" width="500" height="12" fill="#ccc" stroke="#666" stroke-width="0.5"/>
+      <text x="300" y="360" text-anchor="middle" font-size="7" fill="#666">POSADZKA +0.00</text>
+
+      <!-- === SLUPKI SHS 80x80x3 === -->
+      <!-- Lewy slupek -->
+      <rect x="100" y="60" width="24" height="280" fill="#999" stroke="#333" stroke-width="0.8"/>
+      <text x="112" y="55" text-anchor="middle" font-size="7" fill="#555">SHS 80x80x3</text>
+      <!-- Prawy slupek -->
+      <rect x="476" y="60" width="24" height="280" fill="#999" stroke="#333" stroke-width="0.8"/>
+      <text x="488" y="55" text-anchor="middle" font-size="7" fill="#555">SHS 80x80x3</text>
+
+      <!-- === NADPROZE RHS 120x80x4 === -->
+      <rect x="100" y="60" width="400" height="36" fill="#777" stroke="#333" stroke-width="0.8"/>
+      <text x="300" y="82" text-anchor="middle" font-size="8" fill="#fff" font-weight="bold">Nadproze RHS 120x80x4</text>
+      <text x="300" y="55" text-anchor="middle" font-size="7" fill="#555">(120 mm pionowo)</text>
+
+      <!-- === OTWOR BRAMOWY (biale pole) === -->
+      <rect x="124" y="96" width="352" height="244" fill="#fff" stroke="#333" stroke-width="1"/>
+
+      <!-- === PLATEW P1 (na h=2600mm, nad nadprozem) === -->
+      <line x1="80" y1="20" x2="520" y2="20" stroke="#666" stroke-width="0.5" stroke-dasharray="4,3"/>
+      <text x="530" y="23" font-size="7" fill="#666">P1 (h=2600)</text>
+
+      <!-- === WYMIAROWANIE SZEROKOSC === -->
+      <line x1="124" y1="370" x2="476" y2="370" stroke="#333" stroke-width="0.5"
+            marker-start="url(#arr-gate-rev)" marker-end="url(#arr-gate)"/>
+      <text x="300" y="383" text-anchor="middle" font-size="9" font-weight="bold">3000 mm &plusmn;3 mm</text>
+
+      <!-- === WYMIAROWANIE WYSOKOSC (lewa) === -->
+      <line x1="75" y1="96" x2="75" y2="340" stroke="#333" stroke-width="0.5"
+            marker-start="url(#arr-gate-rev)" marker-end="url(#arr-gate)"/>
+      <text x="68" y="220" text-anchor="middle" font-size="9" font-weight="bold"
+            transform="rotate(-90,68,220)">2200 mm &plusmn;3 mm</text>
+
+      <!-- === WYMIAROWANIE HEADROOM (prawa) === -->
+      <line x1="525" y1="20" x2="525" y2="60" stroke="#0066cc" stroke-width="0.5"
+            marker-start="url(#arr-gate-rev)" marker-end="url(#arr-gate)"/>
+      <text x="560" y="38" font-size="7" fill="#0066cc">400 mm</text>
+      <text x="560" y="48" font-size="6" fill="#0066cc">&ge; 220 mm min. OK</text>
+
+      <!-- === PRZEKATNE (linie przerywane) === -->
+      <line x1="124" y1="96" x2="476" y2="340" stroke="#cc6600" stroke-width="0.7" stroke-dasharray="6,4"/>
+      <line x1="476" y1="96" x2="124" y2="340" stroke="#cc6600" stroke-width="0.7" stroke-dasharray="6,4"/>
+      <text x="300" y="230" text-anchor="middle" font-size="8" fill="#cc6600" font-weight="bold">D1 = D2 &plusmn;3 mm</text>
+
+      <!-- === WEGAREK BOCZNY (min. 110mm) === -->
+      <line x1="100" y1="400" x2="124" y2="400" stroke="#333" stroke-width="0.5"
+            marker-start="url(#arr-gate-rev)" marker-end="url(#arr-gate)"/>
+      <text x="112" y="412" text-anchor="middle" font-size="7">&ge;110</text>
+      <line x1="476" y1="400" x2="500" y2="400" stroke="#333" stroke-width="0.5"
+            marker-start="url(#arr-gate-rev)" marker-end="url(#arr-gate)"/>
+      <text x="488" y="412" text-anchor="middle" font-size="7">&ge;110</text>
+
+      <!-- === PUNKTY KOTWIENIA PROWADNIC (trojkaty czerwone) === -->
+      <!-- Lewa prowadnica: 6 punktow co ~400mm -->
+      <polygon points="124,310 132,306 132,314" fill="#cc0000" stroke="#cc0000" stroke-width="0.5"/>
+      <polygon points="124,270 132,266 132,274" fill="#cc0000" stroke="#cc0000" stroke-width="0.5"/>
+      <polygon points="124,230 132,226 132,234" fill="#cc0000" stroke="#cc0000" stroke-width="0.5"/>
+      <polygon points="124,190 132,186 132,194" fill="#cc0000" stroke="#cc0000" stroke-width="0.5"/>
+      <polygon points="124,150 132,146 132,154" fill="#cc0000" stroke="#cc0000" stroke-width="0.5"/>
+      <polygon points="124,110 132,106 132,114" fill="#cc0000" stroke="#cc0000" stroke-width="0.5"/>
+
+      <!-- Prawa prowadnica: 6 punktow -->
+      <polygon points="476,310 468,306 468,314" fill="#cc0000" stroke="#cc0000" stroke-width="0.5"/>
+      <polygon points="476,270 468,266 468,274" fill="#cc0000" stroke="#cc0000" stroke-width="0.5"/>
+      <polygon points="476,230 468,226 468,234" fill="#cc0000" stroke="#cc0000" stroke-width="0.5"/>
+      <polygon points="476,190 468,186 468,194" fill="#cc0000" stroke="#cc0000" stroke-width="0.5"/>
+      <polygon points="476,150 468,146 468,154" fill="#cc0000" stroke="#cc0000" stroke-width="0.5"/>
+      <polygon points="476,110 468,106 468,114" fill="#cc0000" stroke="#cc0000" stroke-width="0.5"/>
+
+      <!-- Etykieta punktow kotwienia -->
+      <text x="140" y="320" font-size="6" fill="#cc0000">Kotwienie prowadnic</text>
+      <text x="140" y="328" font-size="6" fill="#cc0000">(co ~400 mm, 6 pkt/strone)</text>
+
+      <!-- === PUNKT MOCOWANIA WALU SPREZYNOWEGO === -->
+      <rect x="293" y="64" width="14" height="14" fill="none" stroke="#cc0000" stroke-width="1.5"/>
+      <text x="300" y="74" text-anchor="middle" font-size="5" fill="#cc0000">W</text>
+      <text x="330" y="73" font-size="6" fill="#cc0000">Wal sprezynowy (srodek)</text>
+
+      <!-- === LEGENDA === -->
+      <rect x="10" y="375" width="8" height="8" fill="#999" stroke="#333" stroke-width="0.5"/>
+      <text x="22" y="382" font-size="6">Slupek SHS 80x80x3</text>
+      <rect x="10" y="387" width="8" height="8" fill="#777" stroke="#333" stroke-width="0.5"/>
+      <text x="22" y="394" font-size="6">Nadproze RHS 120x80x4</text>
+      <polygon points="10,402 18,398 18,406" fill="#cc0000"/>
+      <text x="22" y="405" font-size="6">Punkt kotwienia prowadnicy</text>
+      <rect x="10" y="410" width="8" height="8" fill="none" stroke="#cc0000" stroke-width="1"/>
+      <text x="22" y="417" font-size="6">Mocowanie walu sprezynowego</text>
+    </svg>
+  </div>
+
+  <p><b>b) Kontrola otworu przed montazem bramy</b></p>
+
+  <div class="qc-check">
+    <b>QC -- kontrola otworu bramowego (wykonaj PRZED montazem!):</b><br>
+    <ol style="margin:2pt 0; padding-left:16pt;">
+      <li>Zmierz <b>szerokosc</b> otworu na dole i na gorze -- roznica &lt; 3&nbsp;mm.</li>
+      <li>Zmierz <b>wysokosc</b> po lewej i prawej stronie -- roznica &lt; 3&nbsp;mm.</li>
+      <li>Zmierz obie <b>przekatne</b> D1 i D2 -- roznica |D1 &minus; D2| &lt; 3&nbsp;mm.</li>
+      <li>Sprawdz <b>plaskos posadzki</b> w progu bramy -- nierownos &lt; 2&nbsp;mm na 3000&nbsp;mm (poziomnica 2&nbsp;m + klin pomiarowy).</li>
+      <li>Sprawdz <b>pion slupkow</b> -- odchylenie &lt; 2&nbsp;mm/m (poziomnica przylozona do kazdego slupka).</li>
+      <li>Upewnij sie, ze <b>obrobki blacharskie przy bramach</b> (z <a href="#sec-a6">A.6</a>) sa juz zamontowane.</li>
+    </ol>
+  </div>
+
+  <!-- ============================================= -->
+  <!-- B.2. MONTAZ PROWADNIC I PANELI               -->
+  <!-- ============================================= -->
   <h3 id="sec-b2">B.2. Montaz prowadnic i paneli</h3>
-  <p><i>Sekcja zostanie uzupelniona w planie 05-03.</i></p>
 
+  <div class="tool-list">
+    <b>Narzedzia i materialy:</b><br>
+    <ul style="margin:2pt 0; padding-left:14pt;">
+      <li>Wkretarka akumulatorowa + klucz nasadowy 8&nbsp;mm</li>
+      <li>Wkrety TEK samowiertne 5.5x19&nbsp;mm (prowadnice pionowe do slupkow)</li>
+      <li>Wkrety TEK samowiertne 5.5x25&nbsp;mm (wieszaki poziome do platew)</li>
+      <li>Poziomica 120&nbsp;cm + pion murarski (sznurek z ciezarkiem)</li>
+      <li>Sznurek traserski (kontrola prostoliniowosci prowadnic poziomych)</li>
+      <li>Miarka stalowa 5&nbsp;m + laser kreskowy (opcjonalnie)</li>
+      <li>Klucz plaski 10/13&nbsp;mm (regulacja rolkowa)</li>
+    </ul>
+  </div>
+
+  <p><b>a) Prowadnice pionowe</b></p>
+
+  <div class="install-step">
+    <b>Krok 1.</b> Zmontuj prowadnice pionowa z profili dostarczonych w zestawie bramy (C-ksztalt lub L-ksztalt).
+    Dlugosc prowadnicy: rowna wysokosci otworu = 2200&nbsp;mm.
+  </div>
+  <div class="install-step">
+    <b>Krok 2.</b> Przytnij wsporniki kotwiace -- <b>6 wspornikow na prowadnice</b> (co ~400&nbsp;mm od dolu).
+    Wsporniki umozliwiaja regulacje odleglosci prowadnicy od scianki slupka.
+  </div>
+  <div class="install-step">
+    <b>Krok 3.</b> Przymierz prowadnice w otworze. Ustaw <b>luz boczny: ~5&nbsp;mm</b> miedzy krawedzia panelu
+    a prowadnica (zapewnia swobodny ruch panelu bez szarpania).
+  </div>
+  <div class="install-step">
+    <b>Krok 4.</b> Przymocuj wsporniki do slupkow <b>SHS 80&times;80&times;3</b> wkretami TEK samowiertnymi 5.5&times;19&nbsp;mm
+    (min. 4 wkrety na wspornik) <b>LUB</b> spaw punktowy + wkret M6 przez otwor fi&nbsp;6.5&nbsp;mm.
+  </div>
+  <div class="install-step">
+    <b>Krok 5.</b> Sprawdz <b>pion prowadnic</b> i rownoleglosc -- rozstaw na dole = rozstaw na gorze &plusmn;2&nbsp;mm.
+    Korekta: poluzuj wsporniki, przesuir prowadnice, dokrecz ponownie.
+  </div>
+
+  <p><b>b) Prowadnice poziome (sufitowe)</b></p>
+
+  <div class="install-step">
+    <b>Krok 1.</b> Polacz prowadnice pozioma z pionowa pod katem <b>~87&ndash;90&deg;</b>
+    (lekki spadek w glab garazu ulatwia zamykanie bramy pod wlasnym ciezarem).
+  </div>
+  <div class="install-step">
+    <b>Krok 2.</b> Zamontuj wieszaki metalowe do <b>platew P1 i P2</b> co 600&nbsp;mm.
+    Wieszak: plaskkownik stalowy lub perforowany kat 30&times;30&times;2.
+  </div>
+  <div class="install-step">
+    <b>Krok 3.</b> Mocowanie wieszakow do platew <b>RHS 80&times;40&times;3</b>: wkrety TEK 5.5&times;25&nbsp;mm
+    (min. 2 na wieszak). Alternatywnie: nitonakretka M6 + sruba M6x16 (wg Phase 4, <a href="#sec-a1">A.1</a>).
+  </div>
+  <div class="install-step">
+    <b>Krok 4.</b> Prowadnica pozioma musi byc <b>idealnie prosta</b>: rozciagnij sznurek kontrolny na calej dlugosci
+    -- ugieciie &lt; 2&nbsp;mm. Korekta: przesuir wieszak lub dodaj podkladke.
+  </div>
+  <div class="install-step">
+    <b>Krok 5.</b> Dlugosc prowadnicy poziomej: <b>~2500&nbsp;mm</b> (wystarczy na pelne otwarcie paneli).
+    Koniec prowadnicy zabezpiecz zderzakiem gumowym.
+  </div>
+
+  <p><b>c) Montaz paneli (od dolu)</b></p>
+
+  <div class="install-step">
+    <b>Krok 1.</b> Ustaw <b>dolny panel (nr 1)</b> w prowadnicach pionowych. Wyrownaj do posadzki
+    (dolna krawedz panelu na posadzce + uszczelka podlogowa).
+  </div>
+  <div class="install-step">
+    <b>Krok 2.</b> Zamontuj zawiasy miedzy panelem 1 a 2. Wsuir panel 2 w prowadnice.
+    Sprawdz, czy zawiasy pozwalaja na swobodne zginanie.
+  </div>
+  <div class="install-step">
+    <b>Krok 3.</b> Powtorz dla paneli 3, 4 (i ewentualnie 5 -- zaleznie od producenta).
+    Kazdy panel wsuwaj od gory i mocuj zawiasami do poprzedniego.
+  </div>
+  <div class="install-step">
+    <b>Krok 4.</b> Ostatni (gorny) panel ma <b>mocowanie do lin stalowych</b> (bebenki nawojowe).
+    Wsporniki lin montuje sie po bokach gornego panelu.
+  </div>
+  <div class="install-step">
+    <b>Krok 5.</b> Sprawdz, czy panele <b>plynnie jezdza</b> w prowadnicach.
+    Jezli zacina -- skoryguj ustawienie prowadnic (luz 5&nbsp;mm po kazdej stronie).
+  </div>
+  <div class="install-step">
+    <b>Krok 6.</b> Zamontuj <b>uszczelki gumowe</b> na dolnym i gornym panelu oraz miedzy panelami
+    (uszczelki z zestawu bramy -- kazdy panel ma rowek pod uszczelke).
+  </div>
+
+  <div class="tip-box">
+    <b>Wskazowka:</b> Prowadnicy pionowe MUSZA byc zamontowane <b>przed</b> panelami.
+    Panele montuj TYLKO od dolu (1, 2, 3...). <b>Nigdy nie zaczynaj od gornego</b> -- brak podparcia
+    grozi zawaleniem panelu i powaznym urazem.
+  </div>
+
+  <!-- ============================================= -->
+  <!-- B.3. SPREZYNA SKRETNA (NIEBEZPIECZENSTWO)    -->
+  <!-- ============================================= -->
   <h3 id="sec-b3">B.3. Sprezyna skretna (NIEBEZPIECZENSTWO)</h3>
-  <p><i>Sekcja zostanie uzupelniona w planie 05-03.</i></p>
+  <p><i>Sekcja B.3 zostanie uzupelniona ponizej.</i></p>
 
+  <!-- ============================================= -->
+  <!-- B.4. REGULACJA I KONTROLA                    -->
+  <!-- ============================================= -->
   <h3 id="sec-b4">B.4. Regulacja i kontrola</h3>
-  <p><i>Sekcja zostanie uzupelniona w planie 05-03.</i></p>
+  <p><i>Sekcja B.4 zostanie uzupelniona ponizej.</i></p>
 
+  <!-- ============================================= -->
+  <!-- B.5. PRZYGOTOWANIE POD NAPED                 -->
+  <!-- ============================================= -->
   <h3 id="sec-b5">B.5. Przygotowanie pod naped</h3>
-  <p><i>Sekcja zostanie uzupelniona w planie 05-03.</i></p>
+  <p><i>Sekcja B.5 zostanie uzupelniona ponizej.</i></p>
 
   <!-- ============================================= -->
   <!-- C. ODWODNIENIE DACHU                          -->
