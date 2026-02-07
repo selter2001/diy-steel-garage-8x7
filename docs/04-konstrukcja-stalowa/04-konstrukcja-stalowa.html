@@ -2410,8 +2410,406 @@
     </ul>
   </div>
 
-  <!-- FA3: Rama bram -->
-  <!-- FA3 -->
+  <!-- ============================================= -->
+  <!-- 7. FA3: RAMA BRAM (S2-SC-S3 + nadproza)      -->
+  <!-- ============================================= -->
+  <h2 id="fa3" class="section-break">7. FA3: Rama bram (S2-SC-S3 + nadproza N1, N2)</h2>
+
+  <p>FA3 to najtrudniejsza rama w calej konstrukcji. Obejmuje trzy slupy bramy frontowej
+  (S2, SC, S3), dwa nadproza (N1, N2) oraz cztery zastrzaly. Rama formuje dwa otwory
+  bramowe 3000&times;2200 mm z tolerancja przekatnych &plusmn;3 mm. Nadproza RHS 120&times;80&times;4
+  sa orientowane &bdquo;na sztorc&rdquo; (120 mm PIONOWO) i spawane do slupow spoina a=5 mm
+  &mdash; jedyna spoina a=5 mm w calej prefabrykacji. To takze jedyne polaczenie z naddatkiem
+  na dlugosc ciecia (2&times;50 mm wg Detalu G, Phase 2).</p>
+
+  <p style="font-size:8pt; color:#c00; font-weight:bold;">UWAGA: FA3 jest najciezsza i najszersza
+  rama (~6.2 m, ~80 kg). Wymaga min. 2 osob do podniesienia i transportu. Przygotuj podpory
+  tymczasowe PRZED wznoszeniem (Phase 7).</p>
+
+  <!-- FA3: Tabela numeracji -->
+  <h3>7.1. Numeracja elementow FA3</h3>
+  <table class="naming-table">
+    <thead>
+      <tr><th>ID w ramie</th><th>ID globalne</th><th>Profil</th><th>Opis</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>FA3-S2</td><td>S2</td><td>SHS 80&times;80&times;3</td><td>Slup bramy lewy, h=2600 mm</td></tr>
+      <tr><td>FA3-SC</td><td>SC</td><td>RHS 100&times;100&times;4</td><td>Slupek centralny, h=2600 mm</td></tr>
+      <tr><td>FA3-S3</td><td>S3</td><td>SHS 80&times;80&times;3</td><td>Slup bramy prawy, h=2600 mm</td></tr>
+      <tr><td>FA3-N1</td><td>N1</td><td>RHS 120&times;80&times;4</td><td>Nadproze bramy lewej, L=3100 mm</td></tr>
+      <tr><td>FA3-N2</td><td>N2</td><td>RHS 120&times;80&times;4</td><td>Nadproze bramy prawej, L=3100 mm</td></tr>
+      <tr><td>FA3-Z1</td><td>&mdash;</td><td>SHS 60&times;60&times;3</td><td>Zastrzal gorny, slup S2</td></tr>
+      <tr><td>FA3-Z2</td><td>&mdash;</td><td>SHS 60&times;60&times;3</td><td>Zastrzal gorny, slup SC (strona lewa &rarr; N1)</td></tr>
+      <tr><td>FA3-Z3</td><td>&mdash;</td><td>SHS 60&times;60&times;3</td><td>Zastrzal gorny, slup SC (strona prawa &rarr; N2)</td></tr>
+      <tr><td>FA3-Z4</td><td>&mdash;</td><td>SHS 60&times;60&times;3</td><td>Zastrzal gorny, slup S3</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:7pt; color:#555;">SC ma 2 zastrzaly (Z2+Z3) bo jest slupem posrednim miedzy dwoma nadprozami.</p>
+
+  <!-- FA3: Lista ciec -->
+  <h3>7.2. Lista ciec FA3</h3>
+  <table class="cutting-table">
+    <thead>
+      <tr>
+        <th>Lp.</th>
+        <th>ID</th>
+        <th>Profil</th>
+        <th>Dl. netto [mm]</th>
+        <th>Naddatek [mm]</th>
+        <th>Dl. ciecia [mm]</th>
+        <th>Uwagi</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="num">1</td>
+        <td>FA3-S2</td>
+        <td>SHS 80&times;80&times;3</td>
+        <td class="num">2600</td>
+        <td class="num">0</td>
+        <td class="num">2600</td>
+        <td class="uwagi">Slup bramy lewy h=2600 mm</td>
+      </tr>
+      <tr>
+        <td class="num">2</td>
+        <td>FA3-SC</td>
+        <td>RHS 100&times;100&times;4</td>
+        <td class="num">2600</td>
+        <td class="num">0</td>
+        <td class="num">2600</td>
+        <td class="uwagi">Slupek centralny &mdash; <b>grubszy profil (4 mm)!</b></td>
+      </tr>
+      <tr>
+        <td class="num">3</td>
+        <td>FA3-S3</td>
+        <td>SHS 80&times;80&times;3</td>
+        <td class="num">2600</td>
+        <td class="num">0</td>
+        <td class="num">2600</td>
+        <td class="uwagi">Slup bramy prawy h=2600 mm</td>
+      </tr>
+      <tr style="background:#fff8e0;">
+        <td class="num">4</td>
+        <td>FA3-N1</td>
+        <td>RHS 120&times;80&times;4</td>
+        <td class="num">3000</td>
+        <td class="num">+100 (2&times;50)</td>
+        <td class="num"><b>3100</b></td>
+        <td class="uwagi"><b>Naddatek polaczenia wg Detal G (Phase 2):</b> swiatlo 3000 mm + 2&times;50 mm = 3100 mm. Orientacja: 120 mm PIONOWO!</td>
+      </tr>
+      <tr style="background:#fff8e0;">
+        <td class="num">5</td>
+        <td>FA3-N2</td>
+        <td>RHS 120&times;80&times;4</td>
+        <td class="num">3000</td>
+        <td class="num">+100 (2&times;50)</td>
+        <td class="num"><b>3100</b></td>
+        <td class="uwagi">Symetrycznie jak N1. Swiatlo 3000 mm + 2&times;50 mm = 3100 mm</td>
+      </tr>
+      <tr>
+        <td class="num">6</td>
+        <td>FA3-Z1</td>
+        <td>SHS 60&times;60&times;3</td>
+        <td class="num">600</td>
+        <td class="num">0</td>
+        <td class="num">600</td>
+        <td class="uwagi">Zastrzal gorny, slup S2</td>
+      </tr>
+      <tr>
+        <td class="num">7</td>
+        <td>FA3-Z2</td>
+        <td>SHS 60&times;60&times;3</td>
+        <td class="num">600</td>
+        <td class="num">0</td>
+        <td class="num">600</td>
+        <td class="uwagi">Zastrzal gorny, SC strona lewa</td>
+      </tr>
+      <tr>
+        <td class="num">8</td>
+        <td>FA3-Z3</td>
+        <td>SHS 60&times;60&times;3</td>
+        <td class="num">600</td>
+        <td class="num">0</td>
+        <td class="num">600</td>
+        <td class="uwagi">Zastrzal gorny, SC strona prawa</td>
+      </tr>
+      <tr>
+        <td class="num">9</td>
+        <td>FA3-Z4</td>
+        <td>SHS 60&times;60&times;3</td>
+        <td class="num">600</td>
+        <td class="num">0</td>
+        <td class="num">600</td>
+        <td class="uwagi">Zastrzal gorny, slup S3</td>
+      </tr>
+    </tbody>
+  </table>
+  <p style="font-size:7pt; color:#c00; font-weight:bold;">UWAGA: Nadproza N1 i N2 to JEDYNE elementy
+  w calej dokumentacji z naddatkiem &ne; 0 mm. Naddatek 2&times;50 mm = zakladka na slupy wg Detalu G (Phase 2, R02-08).</p>
+
+  <!-- FA3: Szkic SVG -->
+  <h3>7.3. Szkic montazowy FA3</h3>
+  <div class="frame-svg">
+    <svg viewBox="0 0 660 420" xmlns="http://www.w3.org/2000/svg" style="font-family:Arial,sans-serif; font-size:10px;">
+      <!-- Tlo -->
+      <rect x="0" y="0" width="660" height="420" fill="#fff" stroke="none"/>
+
+      <!-- === SLUPY === -->
+      <!-- Slup S2 (lewy, SHS 80x80x3) -->
+      <rect x="60" y="30" width="10" height="300" fill="#333" stroke="#000" stroke-width="1"/>
+      <text x="42" y="180" text-anchor="middle" font-size="8" font-weight="bold" transform="rotate(-90,42,180)">FA3-S2 (SHS 80)</text>
+
+      <!-- Slup SC (srodkowy, RHS 100x100x4, GRUBSZY) -->
+      <rect x="320" y="30" width="14" height="300" fill="#555" stroke="#000" stroke-width="2"/>
+      <text x="327" y="22" text-anchor="middle" font-size="8" font-weight="bold" fill="#c00">FA3-SC (RHS 100x100x4)</text>
+
+      <!-- Slup S3 (prawy, SHS 80x80x3) -->
+      <rect x="584" y="30" width="10" height="300" fill="#333" stroke="#000" stroke-width="1"/>
+      <text x="614" y="180" text-anchor="middle" font-size="8" font-weight="bold" transform="rotate(90,614,180)">FA3-S3 (SHS 80)</text>
+
+      <!-- === NADPROZA na h=2200 (y_nadproza) === -->
+      <!-- h=2200 -> y = 330 - (2200/2600)*300 = 330 - 253.8 = 76.2 -->
+      <!-- h=2320 (gora nadproza) -> y = 330 - (2320/2600)*300 = 330 - 267.7 = 62.3 -->
+
+      <!-- Nadproze N1 (S2-SC) -->
+      <rect x="55" y="63" width="284" height="14" fill="#c90" stroke="#000" stroke-width="1"/>
+      <text x="197" y="58" text-anchor="middle" font-size="9" font-weight="bold" fill="#960">FA3-N1 (RHS 120x80x4)</text>
+
+      <!-- Nadproze N2 (SC-S3) -->
+      <rect x="315" y="63" width="284" height="14" fill="#c90" stroke="#000" stroke-width="1"/>
+      <text x="457" y="58" text-anchor="middle" font-size="9" font-weight="bold" fill="#960">FA3-N2 (RHS 120x80x4)</text>
+
+      <!-- Nota orientacja pionowa nadprozy -->
+      <text x="197" y="90" text-anchor="middle" font-size="8" fill="#c00" font-weight="bold">120 mm PIONOWO!</text>
+      <text x="457" y="90" text-anchor="middle" font-size="8" fill="#c00" font-weight="bold">120 mm PIONOWO!</text>
+
+      <!-- === OTWORY BRAM (zakreskowane) === -->
+      <!-- Brama lewa: od S2(70) do SC(320), od posadzki (330) do nadproza (77) -->
+      <rect x="70" y="77" width="250" height="253" fill="none" stroke="#999" stroke-width="0.5" stroke-dasharray="4,4"/>
+      <text x="195" y="210" text-anchor="middle" font-size="10" fill="#666">BRAMA LEWA</text>
+      <text x="195" y="224" text-anchor="middle" font-size="9" fill="#666">3000 &times; 2200</text>
+
+      <!-- Brama prawa: od SC(334) do S3(584), od posadzki (330) do nadproza (77) -->
+      <rect x="334" y="77" width="250" height="253" fill="none" stroke="#999" stroke-width="0.5" stroke-dasharray="4,4"/>
+      <text x="459" y="210" text-anchor="middle" font-size="10" fill="#666">BRAMA PRAWA</text>
+      <text x="459" y="224" text-anchor="middle" font-size="9" fill="#666">3000 &times; 2200</text>
+
+      <!-- === ZASTRZALY === -->
+      <!-- Z1: S2 gora-lewo -->
+      <line x1="70" y1="63" x2="110" y2="30" stroke="#c00" stroke-width="2"/>
+      <text x="75" y="25" font-size="7" fill="#c00">Z1</text>
+
+      <!-- Z2: SC gora-lewo (strona N1) -->
+      <line x1="320" y1="63" x2="285" y2="30" stroke="#c00" stroke-width="2"/>
+      <text x="285" y="25" font-size="7" fill="#c00">Z2</text>
+
+      <!-- Z3: SC gora-prawo (strona N2) -->
+      <line x1="334" y1="63" x2="369" y2="30" stroke="#c00" stroke-width="2"/>
+      <text x="362" y="25" font-size="7" fill="#c00">Z3</text>
+
+      <!-- Z4: S3 gora-prawo -->
+      <line x1="584" y1="63" x2="544" y2="30" stroke="#c00" stroke-width="2"/>
+      <text x="555" y="25" font-size="7" fill="#c00">Z4</text>
+
+      <!-- === WYMIAROWANIE === -->
+      <!-- Swiatlo bramy lewej: 3000mm -->
+      <line x1="70" y1="345" x2="320" y2="345" stroke="#000" stroke-width="0.5"/>
+      <line x1="70" y1="341" x2="70" y2="349" stroke="#000" stroke-width="0.5"/>
+      <line x1="320" y1="341" x2="320" y2="349" stroke="#000" stroke-width="0.5"/>
+      <text x="195" y="358" text-anchor="middle" font-size="9" font-weight="bold">3000 mm (swiatlo)</text>
+
+      <!-- Swiatlo bramy prawej: 3000mm -->
+      <line x1="334" y1="345" x2="584" y2="345" stroke="#000" stroke-width="0.5"/>
+      <line x1="334" y1="341" x2="334" y2="349" stroke="#000" stroke-width="0.5"/>
+      <line x1="584" y1="341" x2="584" y2="349" stroke="#000" stroke-width="0.5"/>
+      <text x="459" y="358" text-anchor="middle" font-size="9" font-weight="bold">3000 mm (swiatlo)</text>
+
+      <!-- Rozstaw osiowy S2-SC: 3090mm -->
+      <line x1="65" y1="370" x2="327" y2="370" stroke="#00c" stroke-width="0.3"/>
+      <line x1="65" y1="367" x2="65" y2="373" stroke="#00c" stroke-width="0.3"/>
+      <line x1="327" y1="367" x2="327" y2="373" stroke="#00c" stroke-width="0.3"/>
+      <text x="196" y="382" text-anchor="middle" font-size="8" fill="#00c">3090 mm os-os</text>
+
+      <!-- Rozstaw osiowy SC-S3: 3090mm -->
+      <line x1="327" y1="370" x2="589" y2="370" stroke="#00c" stroke-width="0.3"/>
+      <line x1="589" y1="367" x2="589" y2="373" stroke="#00c" stroke-width="0.3"/>
+      <text x="458" y="382" text-anchor="middle" font-size="8" fill="#00c">3090 mm os-os</text>
+
+      <!-- Calkowity S2-S3: 6180mm -->
+      <line x1="65" y1="394" x2="589" y2="394" stroke="#000" stroke-width="0.5"/>
+      <line x1="65" y1="390" x2="65" y2="398" stroke="#000" stroke-width="0.5"/>
+      <line x1="589" y1="390" x2="589" y2="398" stroke="#000" stroke-width="0.5"/>
+      <text x="327" y="410" text-anchor="middle" font-size="9" font-weight="bold">6180 mm (S2&ndash;S3 calkowity)</text>
+
+      <!-- Wysokosc slupow: 2600mm po prawej -->
+      <line x1="635" y1="30" x2="635" y2="330" stroke="#000" stroke-width="0.5"/>
+      <line x1="631" y1="30" x2="639" y2="30" stroke="#000" stroke-width="0.5"/>
+      <line x1="631" y1="330" x2="639" y2="330" stroke="#000" stroke-width="0.5"/>
+      <text x="648" y="185" text-anchor="middle" font-size="9" font-weight="bold" transform="rotate(90,648,185)">2600 mm</text>
+
+      <!-- Wysokosc otworu: 2200mm po lewej -->
+      <line x1="25" y1="77" x2="25" y2="330" stroke="#000" stroke-width="0.5"/>
+      <line x1="21" y1="77" x2="29" y2="77" stroke="#000" stroke-width="0.5"/>
+      <line x1="21" y1="330" x2="29" y2="330" stroke="#000" stroke-width="0.5"/>
+      <text x="12" y="210" text-anchor="middle" font-size="9" font-weight="bold" transform="rotate(-90,12,210)">2200 mm</text>
+
+      <!-- Nadproze dlugosc: 3100mm -->
+      <line x1="55" y1="100" x2="339" y2="100" stroke="#960" stroke-width="0.3"/>
+      <line x1="55" y1="97" x2="55" y2="103" stroke="#960" stroke-width="0.3"/>
+      <line x1="339" y1="97" x2="339" y2="103" stroke="#960" stroke-width="0.3"/>
+      <text x="197" y="112" text-anchor="middle" font-size="8" fill="#960">N1: 3100 mm (z naddatkiem 2&times;50)</text>
+
+      <!-- Stopy slupow -->
+      <line x1="50" y1="330" x2="80" y2="330" stroke="#000" stroke-width="2"/>
+      <line x1="50" y1="333" x2="80" y2="333" stroke="#000" stroke-width="0.5"/>
+      <line x1="310" y1="330" x2="344" y2="330" stroke="#000" stroke-width="2"/>
+      <line x1="310" y1="333" x2="344" y2="333" stroke="#000" stroke-width="0.5"/>
+      <line x1="574" y1="330" x2="604" y2="330" stroke="#000" stroke-width="2"/>
+      <line x1="574" y1="333" x2="604" y2="333" stroke="#000" stroke-width="0.5"/>
+
+      <!-- Naddatek 50mm na N1 lewy koniec -->
+      <line x1="55" y1="63" x2="55" y2="77" stroke="#c00" stroke-width="1" stroke-dasharray="2,2"/>
+      <line x1="70" y1="63" x2="70" y2="77" stroke="#c00" stroke-width="1" stroke-dasharray="2,2"/>
+      <text x="62" y="86" text-anchor="middle" font-size="6" fill="#c00">50</text>
+    </svg>
+  </div>
+
+  <!-- FA3: Lista narzedzi -->
+  <div class="tool-list">
+    <b>Potrzebujesz:</b> katownik magnetyczny 90&deg; (2 szt.), svorki srubowe (4 szt.),
+    poziomica 60 cm, <b>tasma miernicza min. 8 m</b> (kontrola calej ramy 6.2 m),
+    szlifierka katowa z tarcza lamelkowa P60,
+    spawarka MIG z drutem SG2 &empty; 0.8 mm (slupy/zastrzaly) i &empty; 1.0 mm (nadproza a=5),
+    <b>2&times; podpora regulowana</b> (utrzymanie nadproza na poziomie h=2200 mm podczas spawania),
+    sznurek/linka do sprawdzenia prostoliniowosci
+  </div>
+
+  <!-- FA3: Instrukcja montazu -->
+  <h3>7.4. Instrukcja montazu FA3</h3>
+
+  <div class="step"><b>Krok 1.</b> Przytnij wszystkie 9 elementow wg listy ciec (Tabela 7.2). Oznacz kazdy element
+  markerem: ID, dlugosc, profil. Sprawdz dlugosci tasma &mdash; tolerancja &plusmn;1 mm.
+  <b>Nadproza N1 i N2: sprawdz dlugosc 3100 mm (nie 3000!).</b></div>
+
+  <div class="step"><b>Krok 2.</b> Oszlifuj konce profili tarcza lamelkowa P60 &mdash; usun zadziory i zendre walcownicza
+  na 30 mm od kazdego konca (strefa spoiny). Nadproza: oszlifuj wszystkie 4 boki na obu koncach.</div>
+
+  <div class="qc-check">
+    <b>Kontrola QC-1:</b> Sprawdz dlugosci po cieciu:<br>
+    FA3-S2, FA3-S3 = 2600 mm; FA3-SC = 2600 mm; FA3-N1, FA3-N2 = <b>3100 mm</b>;
+    FA3-Z1..Z4 = 600 mm. Tolerancja &plusmn;1 mm. Wszystkie konce oczyszczone z zendry.
+    Sprawdz profil SC &mdash; musi byc RHS 100&times;100&times;4 (grubszy niz SHS 80).
+  </div>
+
+  <div class="step"><b>Krok 3.</b> Poloz 3 slupy rownolegle na plaskiej powierzchni (stol spawalniczy lub kozly).
+  Rozstaw osi: S2&ndash;SC = 3090 mm, SC&ndash;S3 = 3090 mm. Calkowity rozstaw S2&ndash;S3 = 6180 mm.
+  Wyrownaj dolne konce (poziom posadzki). Gorne konce na jednym poziomie (h=2600 mm).</div>
+
+  <div class="step"><b>Krok 4.</b> <b>Sprawdz orientacje SC</b> &mdash; profil RHS 100&times;100&times;4 jest kwadratowy,
+  ale upewnij sie ze lezy plasko (100 mm szerokosc widoczna). Sprawdz rowniez ze grubosc
+  scianki SC to 4 mm (NIE 3 mm jak slupy S2/S3).</div>
+
+  <div class="step"><b>Krok 5.</b> Odmierz i zaznacz pozycje nadprozy na slupach: gorna krawedz otworu bram =
+  h=2200 mm od posadzki. Dolna krawedz nadproza = h=2200 mm. Gorna krawedz nadproza =
+  h=2200+120 = 2320 mm (120 mm na sztorc).</div>
+
+  <div class="step"><b>Krok 6.</b> Poloz nadproze FA3-N1 miedzy slupem S2 a SC na znacznikach h=2200 mm.
+  <b>ORIENTACJA KRYTYCZNA: 120 mm PIONOWO (na sztorc).</b> 80 mm to szerokosc widziana
+  od czola profilu. Podloż pod nadproze 2 podpory regulowane ustawione na h=2200 mm.</div>
+
+  <div class="step"><b>Krok 7.</b> Nadproze N1 naklada sie na slup S2 o 50 mm z lewej strony i na slup SC
+  o 50 mm z prawej (wg Detalu G, Phase 2). Sprawdz: swiatlo miedzy wewnetrznymi licami
+  slupow = <b>3000 mm</b>. Jesli masz linijke krotka &mdash; odmierz 1500 mm od srodka na obie strony.</div>
+
+  <div class="step"><b>Krok 8.</b> Sczep N1 do S2 i SC: po 2 sczepienia na kazdy koniec (gora i dol profilu
+  nadproza), kazde ~15 mm dlugosci. <b>UWAGA: polaczenie mieszane 3 mm (slup SHS 80) do 4 mm
+  (nadproze RHS 120&times;80) &mdash; luk celuj w nadproze (grubsze).</b> Parametry sczepki: patrz
+  Tabela 1.3 (3 mm do 4 mm).</div>
+
+  <div class="step"><b>Krok 9.</b> Powtorz kroki 6&ndash;8 dla nadproza FA3-N2 (miedzy SC a S3). Symetrycznie.</div>
+
+  <div class="qc-check">
+    <b>Kontrola QC-2 (po sczepieniu nadprozy):</b>
+    <ul style="margin:2pt 0 0 14pt;">
+      <li>Swiatlo bramy lewej (S2&ndash;SC wewnetrzne lica): <b>3000 mm &plusmn;3 mm</b></li>
+      <li>Swiatlo bramy prawej (SC&ndash;S3 wewnetrzne lica): <b>3000 mm &plusmn;3 mm</b></li>
+      <li>Przekatne otworu bramy lewej: &radic;(3000&sup2;+2200&sup2;) &asymp; 3720 mm &mdash; obie przekatne rowne &plusmn;3 mm</li>
+      <li>Przekatne otworu bramy prawej: identycznie &asymp; 3720 mm &plusmn;3 mm</li>
+      <li>Prostokatnosc: katownik na kazdym narozu otworu (4 narozy per brama = 8 narozy)</li>
+      <li>Nadproza: 120 mm PIONOWO, 80 mm szerokosc (sprawdz katownikiem)</li>
+    </ul>
+  </div>
+
+  <div class="step"><b>Krok 10.</b> Spawanie nadprozy &mdash; spoina pachwinowa <b>a=5 mm</b>, dookola obwodu styku
+  nadproze&ndash;slup. Parametry: polaczenie mieszane 3 mm (slup) do 4 mm (nadproze) &mdash; patrz
+  Tabela 1.3, ale z wieksza spoina (a=5 mm zamiast typowej a=3-4 mm). Uzyj drutu &empty; 0.8 mm,
+  CO<sub>2</sub>: 17&ndash;18 V, podawanie 4.5&ndash;5.0 m/min. Celuj luk w strone nadproza.</div>
+
+  <div class="step"><b>Krok 11.</b> Kolejnosc spawania nadprozy (minimalizacja odksztalcen):<br>
+  (a) lewy koniec N1 (S2) &rarr; (b) prawy koniec N2 (S3) &rarr; (c) prawy koniec N1 (SC) &rarr;
+  (d) lewy koniec N2 (SC). Spawaj naprzemiennie lewe&ndash;prawe, aby skurcze spawalnicze
+  kompensowaly sie wzajemnie.</div>
+
+  <div class="tip-box">
+    <b>Wskazowki praktyczne &mdash; spawanie nadprozy:</b>
+    <ol style="margin:2pt 0 0 14pt; padding:0;">
+      <li>Spoina a=5 mm w jednym przejsciu: drut &empty; 0.8 mm, napiecie 17&ndash;18 V (CO<sub>2</sub>),
+      podawanie 4.5&ndash;5.0 m/min. Celuj luk w strone nadproza (4 mm &gt; 3 mm slupa).</li>
+      <li>Profil 120 mm na sztorc tworzy &bdquo;polke&rdquo; &mdash; spawaj gorny szew w pozycji PA (podolna)
+      obracajac rame. Dolny szew rowniez w PA po odwroceniu.</li>
+      <li>Jezeli nie mozesz obrocic ramy (za ciezka ~80 kg): spawaj w pozycji PB (pochylona).
+      Zmniejsz parametry o ~10% (napiecie &minus;1 V, podawanie &minus;0.5 m/min).</li>
+      <li><b>NIGDY nie spawaj nadproza &bdquo;w powietrzu&rdquo;</b> &mdash; rama musi lezec na plasko, nadproze
+      oparte na podporach.</li>
+      <li>Po kazdym spawie kontroluj swiatlo bramy &mdash; skurcz spoiny moze sciagnac slup o 1&ndash;2 mm.</li>
+      <li>Jesli swiatlo zmniejszylo sie o &gt;2 mm: STOP. Rozwierc slup lekko delikatnym uderzeniem
+      mlotka gumowego w dolna czesc (daleko od spawu). Nigdy nie prostuj &bdquo;na goraco&rdquo;.</li>
+    </ol>
+  </div>
+
+  <div class="step"><b>Krok 12.</b> Montaz zastrzalow. Ustaw FA3-Z1 (600 mm) diagonalnie w gornym narozu slupa S2:
+  jeden koniec przy gorze slupa (tuz nad nadprozem N1 na h=2320 mm), drugi koniec na slupie
+  S2 powyzej nadproza. Kat ~45&deg;. Sczep w 2 punktach.</div>
+
+  <div class="step"><b>Krok 13.</b> Ustaw FA3-Z2 na SC od strony bramy lewej (nad N1) i FA3-Z3 na SC od strony
+  bramy prawej (nad N2). Oba zastrzaly na slupie centralnym SC &mdash; <b>Z2 w lewo, Z3 w prawo.</b>
+  Sczep kazdy w 2 punktach.</div>
+
+  <div class="step"><b>Krok 14.</b> Ustaw FA3-Z4 (600 mm) diagonalnie w gornym narozu slupa S3 (lustrzane odbicie Z1).
+  Sczep w 2 punktach.</div>
+
+  <div class="step"><b>Krok 15.</b> Spawaj zastrzaly &mdash; spoina pachwinowa a=3 mm, L=40 mm na kazdy koniec (jak
+  w pozostalych ramach). Parametry: 3 mm / CO<sub>2</sub> (Tabela 1.1). Kolejnosc: Z1, Z4, Z2, Z3
+  (naprzemiennie lewy&ndash;prawy, na koncu srodkowe).</div>
+
+  <div class="step"><b>Krok 16.</b> Po ostygnięciu (~20 min &mdash; duza rama stygnie dluzej): oczyszcz wszystkie
+  spoiny. Usun odpryski mlotkiem/dlutkiem i przeszlifuj tarcza lamelkowa P60.</div>
+
+  <div class="qc-check">
+    <b>Kontrola QC-3 (koncowa FA3):</b>
+    <ul style="margin:2pt 0 0 14pt;">
+      <li><b>Swiatlo bramy lewej:</b> 3000 mm &plusmn;3 mm</li>
+      <li><b>Swiatlo bramy prawej:</b> 3000 mm &plusmn;3 mm</li>
+      <li><b>Przekatne otworow:</b> obie przekatne kazdego otworu rowne &plusmn;3 mm (&asymp;3720 mm)</li>
+      <li><b>Wymiar calkowity S2&ndash;S3:</b> 6180 mm &plusmn;3 mm</li>
+      <li><b>Wysokosc slupow:</b> 2600 mm &plusmn;2 mm (kazdy)</li>
+      <li><b>Nadproza:</b> h=2200 mm (dolna krawedz), 120 mm PIONOWO, zakladka 50 mm po kazdej stronie</li>
+      <li><b>Plaskosc ramy:</b> rama lezy plasko bez &bdquo;srubowania&rdquo;</li>
+      <li><b>Spoiny nadprozy:</b> a=5 mm, pelny obwod, brak porow i podciec</li>
+      <li><b>Spoiny zastrzalow:</b> a=3 mm, L=40 mm, brak porow</li>
+      <li><b>Slupy S2, S3:</b> boki do FA1/FA2 wolne od odpryskow (polaczenie na budowie)</li>
+    </ul>
+  </div>
+
+  <div class="step"><b>Krok 17.</b> Oznacz rame &bdquo;FA3&rdquo; i dolna krawedz (poziom posadzki) markerem
+  na kazdym slupie. Zaznacz strzalka &bdquo;DOL&rdquo; i &bdquo;PRZOD&rdquo;.</div>
+
+  <div class="tip-box">
+    <b>Wazne:</b> FA3 jest najciezsza i najszersza rama w konstrukcji (~6.2 m, ~80 kg).
+    Wymaga minimum 2 osob do podniesienia i transportu. Przygotuj podpory tymczasowe
+    PRZED wznoszeniem ramy (Phase 7). Skladuj poziomo na kozlach &mdash; nie opieraj
+    pionowo o sciane (ryzyko przewrocenia i uszkodzenia nadprozy).
+  </div>
 
   <!-- Belki dachowe -->
   <!-- BELKI -->
