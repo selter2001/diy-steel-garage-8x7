@@ -5,23 +5,23 @@
 See: .planning/PROJECT.md (updated 2026-02-06)
 
 **Core value:** Dokumentacja na tyle precyzyjna, aby majsterkowicz ze spawarka mogl samodzielnie wybudowac garaz od fundamentu po wykonczenie.
-**Current focus:** Phase 4 -- Konstrukcja Stalowa i Antykorozja (Phases 1-3 COMPLETE)
+**Current focus:** Phase 5 -- Poszycie, Bramy i Odwodnienie (Phases 1-4 COMPLETE)
 
 ## Current Position
 
-Phase: 4 of 8 (Konstrukcja Stalowa i Antykorozja)
-Plan: 3 of 4 in current phase
+Phase: 5 of 8 (Poszycie, Bramy i Odwodnienie)
+Plan: 1 of 4 in current phase
 Status: In progress
-Last activity: 2026-02-07 -- Completed 04-03-PLAN.md (FA3 rama bram + belki BD1-BD3 + platwie P1-P7)
+Last activity: 2026-02-07 -- Completed 05-01-PLAN.md (szkielet HTML + dach T-35 + obrobki + uszczelnienia)
 
-Progress: [████████████████░░░░░░░░░░░░░░░] 52% (16/31)
+Progress: [█████████████████░░░░░░░░░░░░░░] 55% (17/31)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 16
+- Total plans completed: 17
 - Average duration: 5.6 min
-- Total execution time: 89 min
+- Total execution time: 95 min
 
 **By Phase:**
 
@@ -30,11 +30,12 @@ Progress: [████████████████░░░░░░░
 | 1. Obliczenia | 3/3 | 13 min | 4.3 min |
 | 2. Rysunki Techniczne | 3/3 | 41 min | 13.7 min |
 | 3. Zestawienie Materialowe | 5/5 | 13 min | 2.6 min |
-| 4. Konstrukcja Stalowa | 3/4 | 22 min | 7.3 min |
+| 4. Konstrukcja Stalowa | 4/4 | 22 min | 5.5 min |
+| 5. Poszycie/Bramy/Odwodnienie | 1/4 | 6 min | 6.0 min |
 
 **Recent Trend:**
-- Last 5 plans: 03-04 (3 min), 03-05 (2 min), 04-01 (6 min), 04-02 (8 min), 04-03 (8 min)
-- Trend: Phase 4 plans ~7-8 min each due to complex SVG+HTML generation with detailed instructions
+- Last 5 plans: 03-05 (2 min), 04-01 (6 min), 04-02 (8 min), 04-03 (8 min), 05-01 (6 min)
+- Trend: Phase 5 plan 01 on par with Phase 4 (SVG+HTML heavy)
 
 *Updated after each plan completion*
 
@@ -96,6 +97,9 @@ Recent decisions affecting current work:
 - [04-03]: Laczenie belek w przesle (y~6000mm), platew NA podporze BD2 (moment=0)
 - [04-03]: Spawanie przerywane 20/30mm dla platew 3mm (zapobieganie przepaleniu)
 - [04-03]: Alternatywa nitonakretki M6 dla platew (latwiejsze dla poczatkujacych)
+- [05-01]: Wzorzec wkretow dachowych: kazdy grzbiet na P1/P7, co 2. na P2-P6 = 45/arkusz, 360 razem (BOM 290 to minimum)
+- [05-01]: Kierunek ukladania arkuszy E->W (od BD3 do BD1) -- wiatr zachodni slizga sie PO zakladach
+- [05-01]: Wszystkie 3 uszczelnienia OBOWIAZKOWE przy 1.6st: pianka okap, pianka front, butyl zaklady (~50 mb)
 
 ### Pending Todos
 
@@ -109,6 +113,6 @@ None.
 
 ## Session Continuity
 
-Last session: 2026-02-07 13:17 UTC
-Stopped at: Completed 04-03-PLAN.md (FA3 rama bram + belki BD1-BD3 + platwie P1-P7)
+Last session: 2026-02-07 16:19 UTC
+Stopped at: Completed 05-01-PLAN.md (szkielet HTML + dach T-35 + obrobki + uszczelnienia)
 Resume file: None
