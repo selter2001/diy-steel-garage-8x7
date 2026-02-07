@@ -104,13 +104,13 @@ Plans:
   3. Dokumentacja bram zawiera wymiary otworu z tolerancjami (+/-3mm przekatnych), rozmieszczenie prowadnic i punkt mocowania sprezyny
   4. Schemat odwodnienia pokazuje rynne fi125 ze spadkiem 3mm/m, 2x rure spustowa fi90 i odprowadzenie na teren
   5. Rozmieszczenie kratek wentylacyjnych (2x nawiew dolny, 2x wywiew gorny) z wymiarami i lokalizacja na rysunku
-**Plans**: TBD
+**Plans**: 4 plans in 4 waves
 
 Plans:
-- [ ] 05-01: Dokumentacja montazu blachy dachowej T-35 i obrobek
-- [ ] 05-02: Dokumentacja montazu blachy sciennej T-18, naroznikow i uszczelek
-- [ ] 05-03: Dokumentacja montazu bram segmentowych i przygotowania pod napedy
-- [ ] 05-04: Dokumentacja odwodnienia dachu i wentylacji grawitacyjnej
+- [ ] 05-01-PLAN.md — Szkielet HTML + CSS + rozdzial A dach: SVG ukladu 8 ark. T-35, wzorzec wkretow, obrobki, uszczelnienia niskonachyleniowe (Wave 1)
+- [ ] 05-02-PLAN.md — Rozdzial A sciany: SVG ukladu T-18 na 4 scianach, wzorzec wkretow w dolinie, obrobki narozne/bramowe, przepusty kablowe (Wave 2)
+- [ ] 05-03-PLAN.md — Rozdzial B bramy: SVG otworu bramowego, instrukcja krok-po-kroku, DANGER sprezyna skretna, przygotowanie pod naped (Wave 3)
+- [ ] 05-04-PLAN.md — Rozdzial C odwodnienie (rynna fi125, rury fi90) + rozdzial D wentylacja grawitacyjna (4 kratki) + finalizacja TOC (Wave 4)
 
 ### Phase 6: Instalacje Elektryczne
 **Goal**: Dokumentacja zawiera kompletne schematy elektryczne -- czytelnik (lub elektryk) moze wykonac instalacje zgodnie z PN-HD 60364
@@ -177,11 +177,11 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8
 | 2. Rysunki Techniczne | 3/3 | Complete | 2026-02-06 |
 | 3. Zestawienie Materialowe | 5/5 | Complete | 2026-02-07 |
 | 4. Konstrukcja Stalowa | 0/4 | Planned | - |
-| 5. Poszycie i Bramy | 0/4 | Not started | - |
+| 5. Poszycie i Bramy | 0/4 | Planned | - |
 | 6. Instalacje Elektryczne | 0/4 | Not started | - |
 | 7. Instrukcja Step-by-Step | 0/5 | Not started | - |
 | 8. Ergonomia i Warsztat | 0/3 | Not started | - |
 
 ---
 *Roadmap created: 2026-02-06*
-*Last updated: 2026-02-07 (Phase 4 planned)*
+*Last updated: 2026-02-07 (Phase 5 planned)*
