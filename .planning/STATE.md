@@ -5,33 +5,35 @@
 See: .planning/PROJECT.md (updated 2026-02-06)
 
 **Core value:** Dokumentacja na tyle precyzyjna, aby majsterkowicz ze spawarka mogl samodzielnie wybudowac garaz od fundamentu po wykonczenie.
-**Current focus:** Phase 2 -- Architektura i Rysunki Techniczne (Phase 1 COMPLETE)
+**Current focus:** Phase 3 -- Zestawienie Materialowe (Phases 1-2 COMPLETE)
 
 ## Current Position
 
-Phase: 2 of 8 (Architektura i Rysunki Techniczne) -- NOT STARTED
-Plan: 0 of 3 in current phase
-Status: Phase not yet planned
-Last activity: 2026-02-06 -- Phase 1 COMPLETE (verified 5/5)
+Phase: 3 of 8 (Zestawienie Materialowe) -- In progress
+Plan: 1 of 5 in current phase
+Status: In progress
+Last activity: 2026-02-07 -- Completed 03-01-PLAN.md (szkielet HTML + sekcja F)
 
-Progress: [███░░░░░░░░░░░░░░░░░░░░░░░░░░░░] 10% (3/31)
+Progress: [█████████░░░░░░░░░░░░░░░░░░░░░░] 29% (9/31)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 3
-- Average duration: 4.3 min
-- Total execution time: 13 min
+- Total plans completed: 9
+- Average duration: 6.3 min
+- Total execution time: 57 min
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
 | 1. Obliczenia | 3/3 | 13 min | 4.3 min |
+| 2. Rysunki Techniczne | 3/3 | 41 min | 13.7 min |
+| 3. Zestawienie Materialowe | 1/5 | 3 min | 3.0 min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01 (4 min), 01-02 (6 min), 01-03 (3 min)
-- Trend: stable
+- Last 5 plans: 02-01 (9 min), 02-02 (7 min), 02-03 (25 min), 03-01 (3 min)
+- Trend: HTML BOM tables faster than SVG drawings
 
 *Updated after each plan completion*
 
@@ -55,6 +57,16 @@ Recent decisions affecting current work:
 - [01-02]: Nadproza: Iy=295 cm4 konserwatywnie (rozne zrodla 295-350)
 - [01-03]: Platwie RHS 80x40x3 w zestawieniu (zgodnie z 01-02)
 - [01-03]: Ilosci orientacyjne -- dokladne odlozone do Phase 3
+- [02-02]: Przekroj A-A na y=2330mm (linia slupow S5/S7) -- jednoznaczna wysokosc
+- [02-02]: Zastrzaly na wszystkich 5 slupach ramy bram (S1, S2, SC, S3, S4)
+- [02-01]: Pozycje osiowe slupow sfinalizowane: S1=40, S2=910, SC=4000, S3=7090, S4=7960mm (x); 0/2330/4670/7000mm (y)
+- [02-01]: 7 platew P1-P7 w rozstawie ~1167mm (rownomiernie od y=0 do y=7000)
+- [02-01]: Stezenia dachu w 2 polach srodkowych (BD1-BD2 i BD2-BD3, y=2330-4670)
+- [02-01]: Osie konstrukcyjne: A-E (x) i 1-4 (y)
+- [03-01]: Ceny orientacyjne brutto z VAT 23% (rynek 2025/2026)
+- [03-01]: Dwie kolumny ilosciowe (netto/brutto) z jawnym naddatkiem procentowym
+- [03-01]: F.7 rozbite na F.7a (zywica) i F.7b (prety gwintowane) -- lepsza czytelnosc zakupow
+- [03-01]: Sekcja F razem: ~50 392 kg, 12 534,10 PLN orientacyjnie
 
 ### Pending Todos
 
@@ -68,6 +80,6 @@ None.
 
 ## Session Continuity
 
-Last session: 2026-02-06 18:21 UTC
-Stopped at: Completed 01-03-PLAN.md -- Phase 1 COMPLETE
+Last session: 2026-02-07 11:04 UTC
+Stopped at: Completed 03-01-PLAN.md (szkielet HTML zestawienia + sekcja F fundament)
 Resume file: None
