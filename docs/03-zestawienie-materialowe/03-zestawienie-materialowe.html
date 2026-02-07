@@ -567,6 +567,140 @@
     </tbody>
   </table>
 
+  <!-- Plan rozkroju profili stalowych -->
+  <h3>Plan rozkroju profili stalowych</h3>
+  <p style="font-size: 7pt; margin-bottom: 4pt;">
+    Dlugosc handlowa standardowa: 6000 mm. Naddatek na ciecie (kerf): 3 mm. Rozkroj optymalny metoda First Fit Decreasing (FFD).
+    Profile dluzsze niz 6 m wymagaja laczenia (spawanie czolowe lub nakladki &mdash; patrz K.11).
+  </p>
+
+  <table class="bom-table" style="font-size: 7pt;">
+    <thead>
+      <tr>
+        <th>Profil</th>
+        <th>Elementy do wyciecia</th>
+        <th>Dl. handl. [mm]</th>
+        <th>Rozkroj (szt. handlowe &rarr; ciecia)</th>
+        <th>Ilosc szt. handl.</th>
+        <th>Odpad sr. [%]</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- SHS 80x80x3 -->
+      <tr>
+        <td>SHS 80&times;80&times;3</td>
+        <td style="font-size: 6.5pt;">11 slupow: 4&times;2600, 2&times;2530, 2&times;2470, 3&times;2400</td>
+        <td class="num">6000</td>
+        <td style="font-size: 6.5pt;">
+          #1: 2600+2400 (odp. 997)<br>
+          #2: 2600+2400 (odp. 997)<br>
+          #3: 2600+2400 (odp. 997)<br>
+          #4: 2600+2530 (odp. 867)<br>
+          #5: 2530+2470 (odp. 997)<br>
+          #6: 2470 (odp. 3530 &mdash; zachowac na zastrzaly)
+        </td>
+        <td class="num">6</td>
+        <td class="num">23,3</td>
+      </tr>
+      <!-- RHS 100x100x4 -->
+      <tr>
+        <td>RHS 100&times;100&times;4</td>
+        <td style="font-size: 6.5pt;">1 slupek: 1&times;2600</td>
+        <td class="num">6000</td>
+        <td style="font-size: 6.5pt;">
+          #1: 2600 (odp. 3400 &mdash; reszta do magazynu)
+        </td>
+        <td class="num">1</td>
+        <td class="num">56,7</td>
+      </tr>
+      <!-- RHS 140x80x5 -->
+      <tr>
+        <td>RHS 140&times;80&times;5</td>
+        <td style="font-size: 6.5pt;">3 belki dachowe: 3&times;7000 (laczenie!)</td>
+        <td class="num">6000</td>
+        <td style="font-size: 6.5pt;">
+          #1&ndash;#3: po 6000 (glowne odcinki)<br>
+          #4: 3&times;1000 (przedluzki; odp. 2994)
+        </td>
+        <td class="num">4</td>
+        <td class="num">12,5</td>
+      </tr>
+      <!-- RHS 80x40x3 -->
+      <tr>
+        <td>RHS 80&times;40&times;3</td>
+        <td style="font-size: 6.5pt;">7 platwi: 7&times;8000 (laczenie!)</td>
+        <td class="num">6000</td>
+        <td style="font-size: 6.5pt;">
+          #1&ndash;#7: po 6000 (glowne odcinki)<br>
+          #8&ndash;#10: po 2&times;2000 (odp. 1997 kazdy)<br>
+          #11: 1&times;2000 (odp. 4000)
+        </td>
+        <td class="num">11</td>
+        <td class="num">15,2</td>
+      </tr>
+      <!-- RHS 120x80x4 -->
+      <tr>
+        <td>RHS 120&times;80&times;4</td>
+        <td style="font-size: 6.5pt;">2 nadproza: 2&times;3100</td>
+        <td class="num">6000</td>
+        <td style="font-size: 6.5pt;">
+          #1: 3100 (odp. 2900)<br>
+          #2: 3100 (odp. 2900 &mdash; zachowac)
+        </td>
+        <td class="num">2</td>
+        <td class="num">48,3</td>
+      </tr>
+      <!-- RHS 100x50x3 -->
+      <tr>
+        <td>RHS 100&times;50&times;3</td>
+        <td style="font-size: 6.5pt;">18 rygli: 18&times;2330</td>
+        <td class="num">6000</td>
+        <td style="font-size: 6.5pt;">
+          #1&ndash;#9: po 2&times;2330 (odp. 1337 kazdy)
+        </td>
+        <td class="num">9</td>
+        <td class="num">22,3</td>
+      </tr>
+      <!-- SHS 60x60x3 -->
+      <tr>
+        <td>SHS 60&times;60&times;3</td>
+        <td style="font-size: 6.5pt;">12 zastrzalow: 12&times;600</td>
+        <td class="num">6000</td>
+        <td style="font-size: 6.5pt;">
+          #1: 9&times;600 (odp. 576)<br>
+          #2: 3&times;600 (odp. 4194 &mdash; lub ciac z reszty SHS 80)
+        </td>
+        <td class="num">2</td>
+        <td class="num">39,8</td>
+      </tr>
+      <!-- Plaskownik 40x5 -->
+      <tr>
+        <td>Plask. 40&times;5</td>
+        <td style="font-size: 6.5pt;">8 stezen scian: 8&times;3440<br>4 stezen dachu: 4&times;4634</td>
+        <td class="num">6000</td>
+        <td style="font-size: 6.5pt;">
+          #1&ndash;#4: po 1&times;4634 (odp. 1366)<br>
+          #5&ndash;#12: po 1&times;3440 (odp. 2560)
+        </td>
+        <td class="num">12</td>
+        <td class="num">36,0</td>
+      </tr>
+      <!-- PODSUMOWANIE -->
+      <tr class="subtotal">
+        <td colspan="4"><strong>RAZEM profile handlowe do zamowienia (6 m)</strong></td>
+        <td class="num"><strong>47</strong></td>
+        <td class="num"><strong>~25</strong></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p style="font-size: 7pt; margin-top: 4pt;">
+    <strong>Laczna liczba profili handlowych do zamowienia: 47 szt. &times; 6000 mm.</strong>
+    Przy zamowieniu wiekszej partii mozliwe negocjowanie ceny lub ciecie w hurtowni na wymiar.
+    Reszty z ciecia &gt; 1 m zachowac do poprawek i elementow drobnych.
+    Profile &gt; 6 m (belki dachowe, platwie) wymagaja laczenia &mdash; patrz detal polaczen (rozdzial 2, rys. 02-07).
+  </p>
+
   <!-- SEKCJA P: Poszycie -->
 
   <!-- SEKCJA I: Instalacje -->
