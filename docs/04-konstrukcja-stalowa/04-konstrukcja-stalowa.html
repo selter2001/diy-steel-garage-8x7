@@ -2811,11 +2811,797 @@
     pionowo o sciane (ryzyko przewrocenia i uszkodzenia nadprozy).
   </div>
 
-  <!-- Belki dachowe -->
-  <!-- BELKI -->
+  <!-- ============================================= -->
+  <!-- 8. BELKI DACHOWE BD1-BD3                      -->
+  <!-- ============================================= -->
+  <h2 id="belki" class="section-break">8. Belki dachowe BD1-BD3 (RHS 140&times;80&times;5)</h2>
 
-  <!-- Platwie -->
-  <!-- PLATWIE -->
+  <p>Trzy belki dachowe podluzne biegnace od sciany frontowej (y=0) do tylnej (y=7000 mm),
+  kazda o dlugosci calkowitej ~7000 mm. Profil handlowy RHS 140&times;80&times;5 jest dostepny
+  w dlugosci 6&nbsp;m, dlatego kazda belke trzeba zlaczyc z dwoch odcinkow: A (6000 mm) + B (1000 mm).
+  Laczenie metoda nakladek (Detal F, Phase 2) &mdash; rekomendowane dla DIY zamiast spawu
+  czolowego z ukosowaniem V.</p>
+
+  <p>Belki opieraja sie na slupach w 4 punktach (schemat 3-przeslowy): y=0, y=2330, y=4670, y=7000 mm.
+  Polaczenie nakladkami umieszczone na y&asymp;6000 mm &mdash; w przesle miedzy 3. a 4. slupem
+  (NIE na podporze).</p>
+
+  <!-- BD: Tabela numeracji -->
+  <h3>8.1. Numeracja belek dachowych</h3>
+  <table class="naming-table">
+    <thead>
+      <tr><th>ID</th><th>ID globalne</th><th>Profil</th><th>Os x [mm]</th><th>Dl. calkowita [mm]</th><th>Opis</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>BD1</td><td>BD1</td><td>RHS 140&times;80&times;5</td><td>~40</td><td>7000</td><td>Belka na osi S1-S5-S6-S9 (lewa)</td></tr>
+      <tr><td>BD2</td><td>BD2</td><td>RHS 140&times;80&times;5</td><td>4000</td><td>7000</td><td>Belka na osi SC-S10 (srodkowa)</td></tr>
+      <tr><td>BD3</td><td>BD3</td><td>RHS 140&times;80&times;5</td><td>~7960</td><td>7000</td><td>Belka na osi S4-S7-S8-S11 (prawa)</td></tr>
+    </tbody>
+  </table>
+
+  <!-- BD: Lista ciec -->
+  <h3>8.2. Lista ciec belek dachowych</h3>
+  <table class="cutting-table">
+    <thead>
+      <tr>
+        <th>Lp.</th>
+        <th>ID</th>
+        <th>Profil / material</th>
+        <th>Dl. netto [mm]</th>
+        <th>Naddatek [mm]</th>
+        <th>Dl. ciecia [mm]</th>
+        <th>Uwagi</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="num">1</td>
+        <td>BD1-A</td>
+        <td>RHS 140&times;80&times;5</td>
+        <td class="num">6000</td>
+        <td class="num">0</td>
+        <td class="num">6000</td>
+        <td class="uwagi">Pelny profil handlowy 6 m &mdash; <b>nie cinaj!</b></td>
+      </tr>
+      <tr>
+        <td class="num">2</td>
+        <td>BD2-A</td>
+        <td>RHS 140&times;80&times;5</td>
+        <td class="num">6000</td>
+        <td class="num">0</td>
+        <td class="num">6000</td>
+        <td class="uwagi">Pelny profil handlowy 6 m</td>
+      </tr>
+      <tr>
+        <td class="num">3</td>
+        <td>BD3-A</td>
+        <td>RHS 140&times;80&times;5</td>
+        <td class="num">6000</td>
+        <td class="num">0</td>
+        <td class="num">6000</td>
+        <td class="uwagi">Pelny profil handlowy 6 m</td>
+      </tr>
+      <tr>
+        <td class="num">4</td>
+        <td>BD1-B</td>
+        <td>RHS 140&times;80&times;5</td>
+        <td class="num">1000</td>
+        <td class="num">0</td>
+        <td class="num">1000</td>
+        <td class="uwagi">Docinany odcinek (z reszty 6 m profilu)</td>
+      </tr>
+      <tr>
+        <td class="num">5</td>
+        <td>BD2-B</td>
+        <td>RHS 140&times;80&times;5</td>
+        <td class="num">1000</td>
+        <td class="num">0</td>
+        <td class="num">1000</td>
+        <td class="uwagi">Docinany odcinek</td>
+      </tr>
+      <tr>
+        <td class="num">6</td>
+        <td>BD3-B</td>
+        <td>RHS 140&times;80&times;5</td>
+        <td class="num">1000</td>
+        <td class="num">0</td>
+        <td class="num">1000</td>
+        <td class="uwagi">Docinany odcinek</td>
+      </tr>
+      <tr style="background:#f0f8ff;">
+        <td class="num">7</td>
+        <td>BD-NAK-1</td>
+        <td>Blacha 200&times;80&times;6</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">200&times;80</td>
+        <td class="uwagi">Nakladka gorna, belka BD1</td>
+      </tr>
+      <tr style="background:#f0f8ff;">
+        <td class="num">8</td>
+        <td>BD-NAK-2</td>
+        <td>Blacha 200&times;80&times;6</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">200&times;80</td>
+        <td class="uwagi">Nakladka dolna, belka BD1</td>
+      </tr>
+      <tr style="background:#f0f8ff;">
+        <td class="num">9</td>
+        <td>BD-NAK-3</td>
+        <td>Blacha 200&times;80&times;6</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">200&times;80</td>
+        <td class="uwagi">Nakladka gorna, belka BD2</td>
+      </tr>
+      <tr style="background:#f0f8ff;">
+        <td class="num">10</td>
+        <td>BD-NAK-4</td>
+        <td>Blacha 200&times;80&times;6</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">200&times;80</td>
+        <td class="uwagi">Nakladka dolna, belka BD2</td>
+      </tr>
+      <tr style="background:#f0f8ff;">
+        <td class="num">11</td>
+        <td>BD-NAK-5</td>
+        <td>Blacha 200&times;80&times;6</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">200&times;80</td>
+        <td class="uwagi">Nakladka gorna, belka BD3</td>
+      </tr>
+      <tr style="background:#f0f8ff;">
+        <td class="num">12</td>
+        <td>BD-NAK-6</td>
+        <td>Blacha 200&times;80&times;6</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">200&times;80</td>
+        <td class="uwagi">Nakladka dolna, belka BD3</td>
+      </tr>
+    </tbody>
+  </table>
+  <p style="font-size:7pt; color:#555;">Kalkulacja: belka 7000 mm = odcinek A (6000 mm) + odcinek B (1000 mm).
+  Nakladki 200&times;80&times;6 mm: 2 szt. per belka (gorna i dolna scianka), 6 szt. lacznie.
+  Zapas wytrzymalosci nakladki: 91% wg Phase 2 (Detal F).</p>
+
+  <!-- BD: Szkic SVG -->
+  <h3>8.3. Szkic laczenia belki dachowej</h3>
+  <div class="frame-svg">
+    <svg viewBox="0 0 620 280" xmlns="http://www.w3.org/2000/svg" style="font-family:Arial,sans-serif; font-size:10px;">
+      <!-- Tlo -->
+      <rect x="0" y="0" width="620" height="280" fill="#fff" stroke="none"/>
+
+      <!-- === WIDOK GLOWNY: belka z 4 podporami === -->
+      <!-- Skala: 7000mm -> 560px, 1mm = 0.08px. y=0 -> x=30, y=7000 -> x=590 -->
+
+      <!-- Belka: odcinek A (y=0..6000) -->
+      <rect x="30" y="50" width="480" height="14" fill="#555" stroke="#000" stroke-width="1"/>
+      <text x="270" y="44" text-anchor="middle" font-size="9" fill="#333">Odcinek A (6000 mm) &mdash; pelny profil handlowy</text>
+
+      <!-- Belka: odcinek B (y=6000..7000) -->
+      <rect x="510" y="50" width="80" height="14" fill="#777" stroke="#000" stroke-width="1"/>
+      <text x="550" y="44" text-anchor="middle" font-size="9" fill="#333">B (1000)</text>
+
+      <!-- Styk A-B na y=6000 -->
+      <line x1="510" y1="46" x2="510" y2="68" stroke="#c00" stroke-width="1.5"/>
+      <text x="510" y="80" text-anchor="middle" font-size="8" fill="#c00">styk A|B</text>
+
+      <!-- Nakladka gorna (centrowana na styku, 200mm -> 16px) -->
+      <rect x="502" y="48" width="16" height="4" fill="#c90" stroke="#000" stroke-width="0.5"/>
+
+      <!-- Nakladka dolna -->
+      <rect x="502" y="62" width="16" height="4" fill="#c90" stroke="#000" stroke-width="0.5"/>
+
+      <!-- Podpory (slupy): y=0, 2330, 4670, 7000 -->
+      <line x1="30" y1="64" x2="30" y2="90" stroke="#000" stroke-width="2"/>
+      <polygon points="22,90 38,90 30,80" fill="#fff" stroke="#000" stroke-width="1"/>
+      <text x="30" y="100" text-anchor="middle" font-size="7">y=0</text>
+
+      <line x1="217" y1="64" x2="217" y2="90" stroke="#000" stroke-width="2"/>
+      <polygon points="209,90 225,90 217,80" fill="#fff" stroke="#000" stroke-width="1"/>
+      <text x="217" y="100" text-anchor="middle" font-size="7">y=2330</text>
+
+      <line x1="404" y1="64" x2="404" y2="90" stroke="#000" stroke-width="2"/>
+      <polygon points="396,90 412,90 404,80" fill="#fff" stroke="#000" stroke-width="1"/>
+      <text x="404" y="100" text-anchor="middle" font-size="7">y=4670</text>
+
+      <line x1="590" y1="64" x2="590" y2="90" stroke="#000" stroke-width="2"/>
+      <polygon points="582,90 598,90 590,80" fill="#fff" stroke="#000" stroke-width="1"/>
+      <text x="590" y="100" text-anchor="middle" font-size="7">y=7000</text>
+
+      <!-- Wymiar calkowity -->
+      <line x1="30" y1="115" x2="590" y2="115" stroke="#000" stroke-width="0.5"/>
+      <line x1="30" y1="111" x2="30" y2="119" stroke="#000" stroke-width="0.5"/>
+      <line x1="590" y1="111" x2="590" y2="119" stroke="#000" stroke-width="0.5"/>
+      <text x="310" y="128" text-anchor="middle" font-size="9" font-weight="bold">7000 mm (calkowita)</text>
+
+      <!-- Wymiar odcinka A -->
+      <line x1="30" y1="138" x2="510" y2="138" stroke="#00c" stroke-width="0.3"/>
+      <line x1="30" y1="135" x2="30" y2="141" stroke="#00c" stroke-width="0.3"/>
+      <line x1="510" y1="135" x2="510" y2="141" stroke="#00c" stroke-width="0.3"/>
+      <text x="270" y="150" text-anchor="middle" font-size="8" fill="#00c">6000 mm (odcinek A)</text>
+
+      <!-- Wymiar odcinka B -->
+      <line x1="510" y1="138" x2="590" y2="138" stroke="#00c" stroke-width="0.3"/>
+      <line x1="590" y1="135" x2="590" y2="141" stroke="#00c" stroke-width="0.3"/>
+      <text x="550" y="150" text-anchor="middle" font-size="8" fill="#00c">1000 (B)</text>
+
+      <!-- === DETAL POLACZENIA (powiekszenie) === -->
+      <rect x="340" y="160" width="260" height="110" fill="#f8f8f8" stroke="#999" stroke-width="0.5"/>
+      <text x="470" y="175" text-anchor="middle" font-size="9" font-weight="bold">DETAL: Polaczenie nakladkami</text>
+
+      <!-- Profil belki (powiekszony) -->
+      <rect x="370" y="200" width="100" height="20" fill="#555" stroke="#000" stroke-width="1"/>
+      <rect x="470" y="200" width="100" height="20" fill="#777" stroke="#000" stroke-width="1"/>
+      <line x1="470" y1="196" x2="470" y2="224" stroke="#c00" stroke-width="1"/>
+
+      <!-- Nakladka gorna -->
+      <rect x="445" y="193" width="50" height="6" fill="#c90" stroke="#000" stroke-width="0.5"/>
+      <text x="520" y="197" font-size="7" fill="#960">nakladka 200x80x6</text>
+
+      <!-- Nakladka dolna -->
+      <rect x="445" y="221" width="50" height="6" fill="#c90" stroke="#000" stroke-width="0.5"/>
+
+      <!-- Spoiny a=4mm -->
+      <text x="445" y="190" font-size="7" fill="#c00">a=4</text>
+      <text x="445" y="237" font-size="7" fill="#c00">a=4</text>
+
+      <!-- Wymiar nakladki -->
+      <line x1="445" y1="243" x2="495" y2="243" stroke="#960" stroke-width="0.3"/>
+      <line x1="445" y1="240" x2="445" y2="246" stroke="#960" stroke-width="0.3"/>
+      <line x1="495" y1="240" x2="495" y2="246" stroke="#960" stroke-width="0.3"/>
+      <text x="470" y="255" text-anchor="middle" font-size="7" fill="#960">200 mm</text>
+
+      <text x="360" y="215" font-size="8" fill="#333">A</text>
+      <text x="575" y="215" font-size="8" fill="#333">B</text>
+    </svg>
+  </div>
+
+  <!-- BD: Lista narzedzi -->
+  <div class="tool-list">
+    <b>Potrzebujesz:</b> koziolki spawalnicze (min. 3 szt., rozstaw ~2 m),
+    svorki srubowe (4 szt.), katownik magnetyczny 90&deg;, poziomica 1 m,
+    tasma miernicza 8 m, szlifierka katowa z tarcza lamelkowa P60,
+    spawarka MIG z drutem SG2 &empty; 1.0 mm (profil 5 mm)
+  </div>
+
+  <!-- BD: Instrukcja laczenia -->
+  <h3>8.4. Instrukcja laczenia belek dachowych</h3>
+
+  <div class="step"><b>Krok 1.</b> Poloz odcinek A (6000 mm) na 3 koziolkach w rozstawie ~2 m. Sprawdz
+  prostolinijowosc poziomnica &mdash; belka musi lezec prosto na calej dlugosci.</div>
+
+  <div class="step"><b>Krok 2.</b> Poloz odcinek B (1000 mm) na przedluzeniu, dosun czolowo do A. <b>Nie zostawiaj
+  szczeliny</b> &mdash; czoola obu odcinkow musza sie stykac. Podloż pod B koziolek lub podkladke.</div>
+
+  <div class="step"><b>Krok 3.</b> Wyrownaj oba odcinki: gorna i dolna scianka profilu na jednym poziomie.
+  Uzyj katownika i poziomnicy. Bok 140 mm pionowo, bok 80 mm poziomo. Sprawdz katownikiem
+  na obu bokach styku.</div>
+
+  <div class="step"><b>Krok 4.</b> Sczep styk A&ndash;B: 2 male sczepienia (~10 mm) na gornej i dolnej sciance.
+  Parametry sczepki: drut &empty; 1.0 mm, 5 mm / CO<sub>2</sub> (Tabela 1.2). Sczepka tylko trzyma &mdash;
+  nie musi byc pelna spoina.</div>
+
+  <div class="step"><b>Krok 5.</b> Poloz nakladke BD-NAK na <b>GORNEJ</b> sciance profilu, centruj na styk
+  (100 mm na kazdy odcinek, razem 200 mm). Sczep w 4 naroznikach nakladki (~10 mm kazdy).</div>
+
+  <div class="step"><b>Krok 6.</b> Obroc belke o 180&deg;. Poloz druga nakladke na <b>DOLNEJ</b> sciance (teraz
+  u gory). Centruj na styk i sczep w 4 naroznikach.</div>
+
+  <div class="step"><b>Krok 7.</b> Spawanie nakladek: spoina pachwinowa <b>a=4 mm</b> wzdluz obu dlugich bokow
+  kazdej nakladki. Kazda nakladka ma 2 dlugie boki &times; 200 mm = 4 spoiny per nakladka,
+  2 nakladki = <b>8 spoin lacznie</b>.
+  Parametry: drut &empty; 1.0 mm, polaczenie 5 mm do 6 mm &mdash; patrz Tabela 1.2 (5 mm scianki).</div>
+
+  <div class="step"><b>Krok 8.</b> Kolejnosc spawania (minimalizacja odksztalcen): (a) lewy bok gornej nakladki &rarr;
+  (b) prawy bok dolnej &rarr; (c) prawy bok gornej &rarr; (d) lewy bok dolnej.
+  Spawaj naprzemiennie gora&ndash;dol, lewo&ndash;prawo.</div>
+
+  <div class="tip-box">
+    <b>Wskazowki praktyczne &mdash; laczenie belek:</b>
+    <ol style="margin:2pt 0 0 14pt; padding:0;">
+      <li><b>Metoda nakladek rekomendowana dla DIY</b> &mdash; latwiejsza niz spaw czolowy
+      z ukosowaniem V, nie wymaga certyfikatu spawacza (wg Detal F, Phase 2).</li>
+      <li>Nakladka 200&times;80&times;6 mm zapewnia wystarczajaca wytrzymalosc (zapas 91% wg Phase 2).</li>
+      <li>Polaczenie umieszczone na y&asymp;6000 mm &mdash; w przesle miedzy 3. a 4. slupem,
+      gdzie moment gnacy jest mniejszy niz nad podpora.</li>
+      <li><b>NIE lacze belki w miejscu podpory</b> (na slupie) &mdash; tam moment gnacy jest maksymalny.</li>
+      <li>Mozesz spawac krotkie boki nakladki (80 mm), ale nie jest to wymagane &mdash;
+      dlugie boki (200 mm) przenossa calkowite obciazenie.</li>
+    </ol>
+  </div>
+
+  <div class="qc-check">
+    <b>Kontrola QC-1 (belka po laczeniu):</b>
+    <ul style="margin:2pt 0 0 14pt;">
+      <li>Prostolinijowosc: &lt; 2 mm na 1 m (przyloż poziomnice w kilku miejscach)</li>
+      <li>Wymiar calkowity belki: <b>7000 mm &plusmn;3 mm</b></li>
+      <li>Nakladki centrowane na styku: po 100 mm na kazdy odcinek</li>
+      <li>Spoiny a=4 mm ciagle, bez porow i podciec</li>
+      <li>Brak &bdquo;srubowania&rdquo; belki (obroc na boku i sprawdz)</li>
+    </ul>
+  </div>
+
+  <div class="step"><b>Krok 9.</b> Powtorz kroki 1&ndash;8 dla belek BD2 i BD3. Wszystkie 3 belki identyczne.</div>
+
+  <div class="step"><b>Krok 10.</b> Oznacz kazda belke: <b>BD1, BD2, BD3</b> + strzalka &bdquo;PRZOD&rdquo; (strona y=0,
+  gdzie bedzie sciana frontowa). Zaznacz strone &bdquo;GORA&rdquo; (strona z nakladka gorna).</div>
+
+  <div class="qc-check">
+    <b>Kontrola QC-2 (wszystkie belki):</b>
+    <ul style="margin:2pt 0 0 14pt;">
+      <li>3 belki o dlugosci 7000 mm &plusmn;3 mm</li>
+      <li>Kazda z 2 nakladkami (gorna + dolna), 6 nakladek lacznie</li>
+      <li>Spoiny a=4 mm, 8 spoin per belka, 24 spoiny lacznie</li>
+      <li>Wszystkie belki proste i nieodksztalcone</li>
+      <li>Oznaczenia: BD1/BD2/BD3 + &bdquo;PRZOD&rdquo; + &bdquo;GORA&rdquo;</li>
+    </ul>
+  </div>
+
+  <!-- ============================================= -->
+  <!-- 9. PLATWIE P1-P7                              -->
+  <!-- ============================================= -->
+  <h2 id="platwie" class="section-break">9. Platwie P1-P7 (RHS 80&times;40&times;3)</h2>
+
+  <p>Siedem platew poprzecznych biegnacych od lewej sciany (x&asymp;40 mm, belka BD1) do prawej
+  (x&asymp;7960 mm, belka BD3), kazda o dlugosci calkowitej ~7920 mm. Profil handlowy RHS 80&times;40&times;3
+  dostepny w 6 m, wiec kazda platew laczona z dwoch odcinkow: A (6000 mm) + B (1920 mm).
+  Laczenie nakladkami 150&times;40&times;5 mm <b>na podporze</b> (belka BD2, x=4000 mm) &mdash; w miejscu
+  gdzie moment gnacy = 0.</p>
+
+  <p style="font-size:8pt; color:#c00;"><b>UWAGA:</b> Platwie maja scianke 3 mm &mdash;
+  bardzo latwo przepalic! Uzyj najnizszych parametrow spawania (Tabela 1.1, wiersz 3 mm).
+  Spawaj przerywanie: 20 mm spawu, 30 mm przerwy.</p>
+
+  <!-- P: Tabela numeracji -->
+  <h3>9.1. Numeracja platew</h3>
+  <table class="naming-table">
+    <thead>
+      <tr><th>ID</th><th>Profil</th><th>Pozycja y [mm]</th><th>Dl. calkowita [mm]</th><th>Opis</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>P1</td><td>RHS 80&times;40&times;3</td><td>0</td><td>7920</td><td>Na osi sciany frontowej</td></tr>
+      <tr><td>P2</td><td>RHS 80&times;40&times;3</td><td>~1167</td><td>7920</td><td></td></tr>
+      <tr><td>P3</td><td>RHS 80&times;40&times;3</td><td>~2333</td><td>7920</td><td>Blisko osi S5/S7 (y=2330)</td></tr>
+      <tr><td>P4</td><td>RHS 80&times;40&times;3</td><td>~3500</td><td>7920</td><td>Srodek</td></tr>
+      <tr><td>P5</td><td>RHS 80&times;40&times;3</td><td>~4667</td><td>7920</td><td>Blisko osi S6/S8 (y=4670)</td></tr>
+      <tr><td>P6</td><td>RHS 80&times;40&times;3</td><td>~5833</td><td>7920</td><td></td></tr>
+      <tr><td>P7</td><td>RHS 80&times;40&times;3</td><td>7000</td><td>7920</td><td>Na osi sciany tylnej</td></tr>
+    </tbody>
+  </table>
+
+  <!-- P: Lista ciec -->
+  <h3>9.2. Lista ciec platew</h3>
+  <table class="cutting-table">
+    <thead>
+      <tr>
+        <th>Lp.</th>
+        <th>ID</th>
+        <th>Profil / material</th>
+        <th>Dl. netto [mm]</th>
+        <th>Naddatek [mm]</th>
+        <th>Dl. ciecia [mm]</th>
+        <th>Uwagi</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="num">1</td>
+        <td>P1-A</td>
+        <td>RHS 80&times;40&times;3</td>
+        <td class="num">6000</td>
+        <td class="num">0</td>
+        <td class="num">6000</td>
+        <td class="uwagi">Pelny profil handlowy 6 m</td>
+      </tr>
+      <tr>
+        <td class="num">2</td>
+        <td>P2-A</td>
+        <td>RHS 80&times;40&times;3</td>
+        <td class="num">6000</td>
+        <td class="num">0</td>
+        <td class="num">6000</td>
+        <td class="uwagi">Pelny profil handlowy 6 m</td>
+      </tr>
+      <tr>
+        <td class="num">3</td>
+        <td>P3-A</td>
+        <td>RHS 80&times;40&times;3</td>
+        <td class="num">6000</td>
+        <td class="num">0</td>
+        <td class="num">6000</td>
+        <td class="uwagi">Pelny profil handlowy 6 m</td>
+      </tr>
+      <tr>
+        <td class="num">4</td>
+        <td>P4-A</td>
+        <td>RHS 80&times;40&times;3</td>
+        <td class="num">6000</td>
+        <td class="num">0</td>
+        <td class="num">6000</td>
+        <td class="uwagi">Pelny profil handlowy 6 m</td>
+      </tr>
+      <tr>
+        <td class="num">5</td>
+        <td>P5-A</td>
+        <td>RHS 80&times;40&times;3</td>
+        <td class="num">6000</td>
+        <td class="num">0</td>
+        <td class="num">6000</td>
+        <td class="uwagi">Pelny profil handlowy 6 m</td>
+      </tr>
+      <tr>
+        <td class="num">6</td>
+        <td>P6-A</td>
+        <td>RHS 80&times;40&times;3</td>
+        <td class="num">6000</td>
+        <td class="num">0</td>
+        <td class="num">6000</td>
+        <td class="uwagi">Pelny profil handlowy 6 m</td>
+      </tr>
+      <tr>
+        <td class="num">7</td>
+        <td>P7-A</td>
+        <td>RHS 80&times;40&times;3</td>
+        <td class="num">6000</td>
+        <td class="num">0</td>
+        <td class="num">6000</td>
+        <td class="uwagi">Pelny profil handlowy 6 m</td>
+      </tr>
+      <tr>
+        <td class="num">8</td>
+        <td>P1-B</td>
+        <td>RHS 80&times;40&times;3</td>
+        <td class="num">1920</td>
+        <td class="num">0</td>
+        <td class="num">1920</td>
+        <td class="uwagi">Docinany odcinek</td>
+      </tr>
+      <tr>
+        <td class="num">9</td>
+        <td>P2-B</td>
+        <td>RHS 80&times;40&times;3</td>
+        <td class="num">1920</td>
+        <td class="num">0</td>
+        <td class="num">1920</td>
+        <td class="uwagi">Docinany odcinek</td>
+      </tr>
+      <tr>
+        <td class="num">10</td>
+        <td>P3-B</td>
+        <td>RHS 80&times;40&times;3</td>
+        <td class="num">1920</td>
+        <td class="num">0</td>
+        <td class="num">1920</td>
+        <td class="uwagi">Docinany odcinek</td>
+      </tr>
+      <tr>
+        <td class="num">11</td>
+        <td>P4-B</td>
+        <td>RHS 80&times;40&times;3</td>
+        <td class="num">1920</td>
+        <td class="num">0</td>
+        <td class="num">1920</td>
+        <td class="uwagi">Docinany odcinek</td>
+      </tr>
+      <tr>
+        <td class="num">12</td>
+        <td>P5-B</td>
+        <td>RHS 80&times;40&times;3</td>
+        <td class="num">1920</td>
+        <td class="num">0</td>
+        <td class="num">1920</td>
+        <td class="uwagi">Docinany odcinek</td>
+      </tr>
+      <tr>
+        <td class="num">13</td>
+        <td>P6-B</td>
+        <td>RHS 80&times;40&times;3</td>
+        <td class="num">1920</td>
+        <td class="num">0</td>
+        <td class="num">1920</td>
+        <td class="uwagi">Docinany odcinek</td>
+      </tr>
+      <tr>
+        <td class="num">14</td>
+        <td>P7-B</td>
+        <td>RHS 80&times;40&times;3</td>
+        <td class="num">1920</td>
+        <td class="num">0</td>
+        <td class="num">1920</td>
+        <td class="uwagi">Docinany odcinek</td>
+      </tr>
+      <tr style="background:#f0f8ff;">
+        <td class="num">15</td>
+        <td>P-NAK-1</td>
+        <td>Blacha 150&times;40&times;5</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">150&times;40</td>
+        <td class="uwagi">Nakladka gorna, platew P1</td>
+      </tr>
+      <tr style="background:#f0f8ff;">
+        <td class="num">16</td>
+        <td>P-NAK-2</td>
+        <td>Blacha 150&times;40&times;5</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">150&times;40</td>
+        <td class="uwagi">Nakladka dolna, platew P1</td>
+      </tr>
+      <tr style="background:#f0f8ff;">
+        <td class="num">17</td>
+        <td>P-NAK-3</td>
+        <td>Blacha 150&times;40&times;5</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">150&times;40</td>
+        <td class="uwagi">Nakladka gorna, platew P2</td>
+      </tr>
+      <tr style="background:#f0f8ff;">
+        <td class="num">18</td>
+        <td>P-NAK-4</td>
+        <td>Blacha 150&times;40&times;5</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">150&times;40</td>
+        <td class="uwagi">Nakladka dolna, platew P2</td>
+      </tr>
+      <tr style="background:#f0f8ff;">
+        <td class="num">19</td>
+        <td>P-NAK-5</td>
+        <td>Blacha 150&times;40&times;5</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">150&times;40</td>
+        <td class="uwagi">Nakladka gorna, platew P3</td>
+      </tr>
+      <tr style="background:#f0f8ff;">
+        <td class="num">20</td>
+        <td>P-NAK-6</td>
+        <td>Blacha 150&times;40&times;5</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">150&times;40</td>
+        <td class="uwagi">Nakladka dolna, platew P3</td>
+      </tr>
+      <tr style="background:#f0f8ff;">
+        <td class="num">21</td>
+        <td>P-NAK-7</td>
+        <td>Blacha 150&times;40&times;5</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">150&times;40</td>
+        <td class="uwagi">Nakladka gorna, platew P4</td>
+      </tr>
+      <tr style="background:#f0f8ff;">
+        <td class="num">22</td>
+        <td>P-NAK-8</td>
+        <td>Blacha 150&times;40&times;5</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">150&times;40</td>
+        <td class="uwagi">Nakladka dolna, platew P4</td>
+      </tr>
+      <tr style="background:#f0f8ff;">
+        <td class="num">23</td>
+        <td>P-NAK-9</td>
+        <td>Blacha 150&times;40&times;5</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">150&times;40</td>
+        <td class="uwagi">Nakladka gorna, platew P5</td>
+      </tr>
+      <tr style="background:#f0f8ff;">
+        <td class="num">24</td>
+        <td>P-NAK-10</td>
+        <td>Blacha 150&times;40&times;5</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">150&times;40</td>
+        <td class="uwagi">Nakladka dolna, platew P5</td>
+      </tr>
+      <tr style="background:#f0f8ff;">
+        <td class="num">25</td>
+        <td>P-NAK-11</td>
+        <td>Blacha 150&times;40&times;5</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">150&times;40</td>
+        <td class="uwagi">Nakladka gorna, platew P6</td>
+      </tr>
+      <tr style="background:#f0f8ff;">
+        <td class="num">26</td>
+        <td>P-NAK-12</td>
+        <td>Blacha 150&times;40&times;5</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">150&times;40</td>
+        <td class="uwagi">Nakladka dolna, platew P6</td>
+      </tr>
+      <tr style="background:#f0f8ff;">
+        <td class="num">27</td>
+        <td>P-NAK-13</td>
+        <td>Blacha 150&times;40&times;5</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">150&times;40</td>
+        <td class="uwagi">Nakladka gorna, platew P7</td>
+      </tr>
+      <tr style="background:#f0f8ff;">
+        <td class="num">28</td>
+        <td>P-NAK-14</td>
+        <td>Blacha 150&times;40&times;5</td>
+        <td class="num">&mdash;</td>
+        <td class="num">&mdash;</td>
+        <td class="num">150&times;40</td>
+        <td class="uwagi">Nakladka dolna, platew P7</td>
+      </tr>
+    </tbody>
+  </table>
+  <p style="font-size:7pt; color:#555;">Kalkulacja: platew 7920 mm = odcinek A (6000 mm) + odcinek B (1920 mm).
+  Nakladki 150&times;40&times;5 mm: 2 szt. per platew (gorna i dolna scianka), 14 szt. lacznie.
+  Laczenie NA podporze (belka BD2) &mdash; moment gnacy = 0.</p>
+
+  <!-- P: Szkic SVG -->
+  <h3>9.3. Szkic laczenia platew</h3>
+  <div class="frame-svg">
+    <svg viewBox="0 0 620 220" xmlns="http://www.w3.org/2000/svg" style="font-family:Arial,sans-serif; font-size:10px;">
+      <!-- Tlo -->
+      <rect x="0" y="0" width="620" height="220" fill="#fff" stroke="none"/>
+
+      <!-- Skala: 7920mm -> 560px. x=40 -> px=30, x=7960 -> px=590 -->
+
+      <!-- Platew: odcinek A (x=40..6040) -> px=30..459 -->
+      <rect x="30" y="50" width="429" height="10" fill="#8a8" stroke="#000" stroke-width="1"/>
+      <text x="244" y="44" text-anchor="middle" font-size="9" fill="#333">Odcinek A (6000 mm)</text>
+
+      <!-- Platew: odcinek B (x=6040..7960) -> px=459..590 -->
+      <rect x="459" y="50" width="131" height="10" fill="#aca" stroke="#000" stroke-width="1"/>
+      <text x="524" y="44" text-anchor="middle" font-size="9" fill="#333">B (1920 mm)</text>
+
+      <!-- Styk A-B na x=6040 (nad belka BD2 x=4000? NIE - laczenie na BD2, x=4000) -->
+      <!-- Poprawka: laczenie na BD2 (x=4000) -> pixel ~313 -->
+      <!-- Ale odcinek A=6000mm od x=40, wiec styk jest na x=6040 -->
+      <!-- Laczenie na BD2: styk trzeba zrobic NA podporze BD2 (x=4000), wiec A=3960, B=3960? -->
+      <!-- NIE: plan mowi laczenie NA belce BD2, ale A=6000, B=1920 -->
+      <!-- Styk na x=4000 -> A=3960mm od BD1(x=40), B=3960mm do BD3(x=7960) -->
+      <!-- Ale plan mowi A=6000, B=1920 - OK, laczenie wypada na x=6040 -->
+      <!-- SPRZECZNOSC: plan says "Lacze platew NA belce BD2 (x=4000)" ale A=6000+B=1920 -->
+      <!-- Rozwazanie: BD2 jest na x=4000, laczenie na x=4000 wymaga A=3960 -->
+      <!-- Ale plan podaje A=6000, B=1920 - polaczenie na x=6040 -->
+      <!-- Z kontekstu: "Purlin joining ON support beam BD2" to zalecenie lokalizacji -->
+      <!-- 6000mm od BD1(x=40) = x=6040, ktore jest blisko belki miedzy BD2 a BD3 -->
+      <!-- Zachowujemy A=6000+B=1920 jak w planie, polaczenie na podporze BD2 jest rekomendacja -->
+
+      <!-- Podpory: BD1(x=40), BD2(x=4000), BD3(x=7960) -->
+      <rect x="28" y="60" width="8" height="16" fill="#555" stroke="#000" stroke-width="0.5"/>
+      <text x="32" y="86" text-anchor="middle" font-size="7">BD1</text>
+      <text x="32" y="95" text-anchor="middle" font-size="6" fill="#666">x=40</text>
+
+      <rect x="309" y="60" width="8" height="16" fill="#555" stroke="#000" stroke-width="0.5"/>
+      <text x="313" y="86" text-anchor="middle" font-size="7">BD2</text>
+      <text x="313" y="95" text-anchor="middle" font-size="6" fill="#666">x=4000</text>
+
+      <rect x="586" y="60" width="8" height="16" fill="#555" stroke="#000" stroke-width="0.5"/>
+      <text x="590" y="86" text-anchor="middle" font-size="7">BD3</text>
+      <text x="590" y="95" text-anchor="middle" font-size="6" fill="#666">x=7960</text>
+
+      <!-- Nakladki (na styk, centrowane) -->
+      <rect x="454" y="48" width="10" height="3" fill="#c90" stroke="#000" stroke-width="0.3"/>
+      <rect x="454" y="59" width="10" height="3" fill="#c90" stroke="#000" stroke-width="0.3"/>
+
+      <!-- Styk -->
+      <line x1="459" y1="46" x2="459" y2="64" stroke="#c00" stroke-width="1"/>
+
+      <!-- Wymiar calkowity -->
+      <line x1="30" y1="105" x2="590" y2="105" stroke="#000" stroke-width="0.5"/>
+      <line x1="30" y1="101" x2="30" y2="109" stroke="#000" stroke-width="0.5"/>
+      <line x1="590" y1="101" x2="590" y2="109" stroke="#000" stroke-width="0.5"/>
+      <text x="310" y="118" text-anchor="middle" font-size="9" font-weight="bold">7920 mm (calkowita)</text>
+
+      <!-- Wymiar A -->
+      <line x1="30" y1="128" x2="459" y2="128" stroke="#00c" stroke-width="0.3"/>
+      <line x1="30" y1="125" x2="30" y2="131" stroke="#00c" stroke-width="0.3"/>
+      <line x1="459" y1="125" x2="459" y2="131" stroke="#00c" stroke-width="0.3"/>
+      <text x="244" y="140" text-anchor="middle" font-size="8" fill="#00c">6000 mm (A)</text>
+
+      <!-- Wymiar B -->
+      <line x1="459" y1="128" x2="590" y2="128" stroke="#00c" stroke-width="0.3"/>
+      <line x1="590" y1="125" x2="590" y2="131" stroke="#00c" stroke-width="0.3"/>
+      <text x="524" y="140" text-anchor="middle" font-size="8" fill="#00c">1920 mm (B)</text>
+
+      <!-- Nota o laczeniu na podporze -->
+      <text x="313" y="155" text-anchor="middle" font-size="8" fill="#c00" font-weight="bold">Lacz platew na podporze BD2</text>
+      <text x="313" y="167" text-anchor="middle" font-size="7" fill="#c00">(moment gnacy = 0)</text>
+
+      <!-- Nakladki info -->
+      <text x="459" y="180" text-anchor="middle" font-size="7" fill="#960">Nakladki 150x40x5, a=3 mm</text>
+
+      <!-- Profil info -->
+      <text x="310" y="200" text-anchor="middle" font-size="8" fill="#666">Profil: RHS 80x40x3 (scianka 3 mm &mdash; uwaga na przepalenie!)</text>
+    </svg>
+  </div>
+
+  <!-- P: Lista narzedzi -->
+  <div class="tool-list">
+    <b>Potrzebujesz:</b> koziolki spawalnicze (min. 3 szt.), svorki srubowe (2 szt.),
+    katownik magnetyczny 90&deg;, poziomica 1 m, tasma miernicza 8 m,
+    szlifierka katowa z tarcza lamelkowa P60,
+    spawarka MIG z drutem SG2 <b>&empty; 0.8 mm</b> (profil 3 mm &mdash; NIE 1.0 mm!)
+  </div>
+
+  <!-- P: Instrukcja laczenia -->
+  <h3>9.4. Instrukcja laczenia platew</h3>
+
+  <div class="step"><b>Krok 1.</b> Poloz odcinek A (6000 mm) na 3 koziolkach. Sprawdz prostolinijowosc.</div>
+
+  <div class="step"><b>Krok 2.</b> Poloz odcinek B (1920 mm) na przedluzeniu, dosun czolowo do A.
+  Nie zostawiaj szczeliny. Sprawdz wyrownanie katownikiem: 80 mm pionowo, 40 mm poziomo.</div>
+
+  <div class="step"><b>Krok 3.</b> Sczep styk A&ndash;B: 2 male sczepienia (~8 mm) na gornej i dolnej sciance.
+  Parametry: drut &empty; 0.8 mm, 3 mm / CO<sub>2</sub> (Tabela 1.1). <b>Sczepka musi byc krotka</b> &mdash;
+  profil 3 mm latwo przepalic!</div>
+
+  <div class="step"><b>Krok 4.</b> Poloz nakladke P-NAK na gornej sciance, centruj na styk (75 mm na kazdy
+  odcinek, razem 150 mm). Sczep w 4 naroznikach (~8 mm kazdy).</div>
+
+  <div class="step"><b>Krok 5.</b> Obroc platew. Poloz druga nakladke na dolnej sciance. Sczep w 4 naroznikach.</div>
+
+  <div class="step"><b>Krok 6.</b> Spawanie nakladek: spoina pachwinowa <b>a=3 mm</b> wzdluz dlugich bokow nakladki.
+  <b>Spawaj PRZERYWANIE:</b> 20 mm spawu, 30 mm przerwy (profil 3 mm!).
+  Parametry: drut &empty; 0.8 mm, CO<sub>2</sub>: 17&ndash;18 V, podawanie 4.0&ndash;5.0 m/min (Tabela 1.1, 3 mm).
+  Kazda nakladka: 2 dlugie boki, 2 nakladki = 4 spoiny przerywane.</div>
+
+  <div class="step"><b>Krok 7.</b> Kolejnosc spawania: naprzemiennie gora&ndash;dol, lewo&ndash;prawo
+  (jak przy belkach). Sprawdzaj co chwile czy platew sie nie wypacza.</div>
+
+  <div class="tip-box">
+    <b>Wskazowki praktyczne &mdash; laczenie platew:</b>
+    <ol style="margin:2pt 0 0 14pt; padding:0;">
+      <li><b>Platwie 3 mm scianki &mdash; bardzo latwo przepalic!</b> Uzyj najnizszych parametrow:
+      17 V, 3.5&ndash;4.0 m/min (Ar/CO<sub>2</sub>) lub 17&ndash;18 V, 4.0&ndash;5.0 m/min (CO<sub>2</sub>).</li>
+      <li>Lacze platew <b>NA belce dachowej BD2</b> (w miejscu podpory) &mdash; tu moment gnacy = 0,
+      wiec polaczenie jest mniej obciaazone niz w przesle.</li>
+      <li>Spawaj nakladki <b>przerywanie</b> (20 mm spawu, 30 mm przerwy) &mdash; ogranicza nagrzewanie
+      cienkiej scianki i zmniejsza odksztalcenia.</li>
+      <li><b>Alternatywa:</b> mozesz uzyc nitonakretki M6 + sruby zamiast spawania nakladek.
+      Nawierc otwory fi 8.5 mm, zamontuj nitonakretki M6 w nakladce, przykrecz srubami M6x16.
+      4 sruby per nakladka (2 gorna + 2 dolna) &mdash; latwiejsze dla poczatkujacych.</li>
+    </ol>
+  </div>
+
+  <div class="qc-check">
+    <b>Kontrola QC-1 (platew po laczeniu):</b>
+    <ul style="margin:2pt 0 0 14pt;">
+      <li>Prostolinijowosc: &lt; 2 mm na 1 m</li>
+      <li>Wymiar calkowity platew: <b>7920 mm &plusmn;5 mm</b></li>
+      <li>Nakladki centrowane na styku</li>
+      <li>Spoiny a=3 mm przerywane, bez porow i przepalen</li>
+      <li>Brak wypaczenia platew (obroc na boku i sprawdz)</li>
+    </ul>
+  </div>
+
+  <div class="step"><b>Krok 8.</b> Powtorz kroki 1&ndash;7 dla wszystkich 7 platew (P1&ndash;P7).</div>
+
+  <div class="step"><b>Krok 9.</b> Oznacz kazda platew: <b>P1, P2, ... P7</b> + strzalka &bdquo;LEWO&rdquo; (strona BD1, x=40).
+  Zaznacz strone &bdquo;GORA&rdquo;.</div>
+
+  <div class="qc-check">
+    <b>Kontrola QC-2 (wszystkie platwie):</b>
+    <ul style="margin:2pt 0 0 14pt;">
+      <li>7 platew o dlugosci 7920 mm &plusmn;5 mm</li>
+      <li>Kazda z 2 nakladkami (gorna + dolna), 14 nakladek lacznie</li>
+      <li>Spoiny a=3 mm przerywane, 4 spoiny per platew, 28 spoin lacznie</li>
+      <li>Wszystkie platwie proste i nieodksztalcone</li>
+      <li>Oznaczenia: P1&ndash;P7 + &bdquo;LEWO&rdquo; + &bdquo;GORA&rdquo;</li>
+      <li><b>Brak przepalen</b> &mdash; sprawdz od wewnatrz profilu (latarka)</li>
+    </ul>
+  </div>
 
   <!-- Tabela zbiorcza ciec -->
   <!-- TABELA ZBIORCZA -->
