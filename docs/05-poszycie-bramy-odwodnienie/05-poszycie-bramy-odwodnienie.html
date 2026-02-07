@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Garaz Stalowy 800x700cm -- Poszycie, Bramy i Odwodnienie</title>
+  <style>
+    /* === USTAWIENIA STRONY (DRUK) === */
+    @page {
+      size: A4 portrait;
+      margin: 12mm 10mm 12mm 10mm;
+    }
+
+    /* === PODSTAWY === */
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 9pt;
+      line-height: 1.3;
+      color: #000;
+      margin: 0 auto;
+      padding: 10mm;
+      max-width: 210mm;
+    }
+
+    /* === NAGLOWKI === */
+    h1 {
+      font-size: 14pt;
+      margin-bottom: 2pt;
+      text-align: center;
+    }
+    h2 {
+      font-size: 11pt;
+      margin-top: 12pt;
+      margin-bottom: 4pt;
+      border-bottom: 1pt solid #666;
+    }
+    h3 {
+      font-size: 9pt;
+      margin-top: 8pt;
+      margin-bottom: 2pt;
+    }
+
+    /* === META NAGLOWKA === */
+    .header-meta {
+      text-align: center;
+      font-size: 8pt;
+      color: #444;
+      margin-bottom: 8pt;
+    }
+    .header-note {
+      text-align: center;
+      font-size: 7pt;
+      color: #555;
+      margin-bottom: 10pt;
+    }
+
+    /* === SPIS TRESCI === */
+    .toc {
+      font-size: 8pt;
+      margin-bottom: 10pt;
+    }
+    .toc a {
+      text-decoration: none;
+      color: #000;
+    }
+    .toc a:hover {
+      text-decoration: underline;
+    }
+    .toc ul {
+      list-style: none;
+      padding-left: 0;
+      margin: 2pt 0;
+    }
+    .toc li {
+      margin: 1pt 0;
+    }
+    .toc ul ul {
+      padding-left: 12pt;
+    }
+
+    /* === TABELA BOM (z Phase 3) === */
+    .bom-table {
+      width: 100%;
+      font-size: 8pt;
+      border-collapse: collapse;
+    }
+    .bom-table th {
+      font-size: 7pt;
+      background: #f0f0f0;
+      font-weight: bold;
+      text-align: center;
+      padding: 1pt 2pt;
+      white-space: nowrap;
+      border: 0.5pt solid #333;
+    }
+    .bom-table td {
+      padding: 1pt 3pt;
+      vertical-align: top;
+      border: 0.5pt solid #333;
+    }
+    .bom-table .num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+    .bom-table .uwagi {
+      font-size: 7pt;
+      max-width: 45mm;
+    }
+    .bom-table .nazwa {
+      min-width: 30mm;
+    }
+    .bom-table .wymiar {
+      font-size: 7pt;
+      min-width: 28mm;
+    }
+
+    /* === CHECKBOX === */
+    .chk {
+      font-size: 12pt;
+      text-align: center;
+      width: 14pt;
+      padding: 0;
+    }
+
+    /* === PODSUMOWANIE SEKCJI === */
+    .subtotal {
+      font-weight: bold;
+      background: #e8e8e8;
+    }
+    .subtotal td {
+      border-top: 1.5pt solid #000;
+    }
+
+    /* === SEKCJA BREAK === */
+    .section-break {
+      page-break-before: always;
+      break-before: page;
+    }
+
+    /* === DRUK === */
+    @media print {
+      body {
+        padding: 0;
+        max-width: none;
+      }
+      thead {
+        display: table-header-group;
+      }
+      tr {
+        page-break-inside: avoid;
+        break-inside: avoid;
+      }
+      .no-print {
+        display: none;
+      }
+    }
+
+    /* ============================================= */
+    /* === STYLE WSPOLNE Z PHASE 4 ================ */
+    /* ============================================= */
+
+    /* --- Lista narzedzi --- */
+    .tool-list {
+      background: #f8f8e0;
+      border-left: 3pt solid #c0a000;
+      padding: 6pt;
+      margin: 6pt 0;
+      font-size: 8pt;
+    }
+
+    /* --- Blok kontroli jakosci --- */
+    .qc-check {
+      background: #e8f8e8;
+      border-left: 3pt solid #00a000;
+      padding: 6pt;
+      margin: 6pt 0;
+      font-size: 8pt;
+    }
+
+    /* --- Blok wskazowek praktycznych --- */
+    .tip-box {
+      background: #e8e8f8;
+      border-left: 3pt solid #0000a0;
+      padding: 6pt;
+      margin: 6pt 0;
+      font-size: 8pt;
+    }
+
+    /* ============================================= */
+    /* === STYLE SPECYFICZNE DLA PHASE 5 ========== */
+    /* ============================================= */
+
+    /* --- Ramka ostrzezenia BHP --- */
+    .danger-box {
+      border: 3pt solid #cc0000;
+      background: #fff0f0;
+      padding: 8pt;
+      margin: 10pt 0;
+      page-break-inside: avoid;
+    }
+    .danger-icon {
+      font-size: 12pt;
+      font-weight: bold;
+      color: #cc0000;
+      text-align: center;
+      margin-bottom: 4pt;
+    }
+    .danger-content {
+      font-size: 9pt;
+    }
+
+    /* --- Kontener SVG ukladu arkuszy --- */
+    .sheet-layout {
+      max-width: 700px;
+      margin: 8pt auto;
+      display: block;
+      text-align: center;
+    }
+    .sheet-layout svg {
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* --- Kontener SVG wzorca wkretow --- */
+    .screw-pattern {
+      max-width: 500px;
+      margin: 8pt auto;
+      text-align: center;
+    }
+    .screw-pattern svg {
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* --- Kontener SVG przekroju uszczelek --- */
+    .seal-detail {
+      max-width: 400px;
+      margin: 6pt auto;
+      text-align: center;
+    }
+    .seal-detail svg {
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* --- Numerowany krok montazu --- */
+    .install-step {
+      margin-left: 10pt;
+      padding: 4pt 0;
+      border-bottom: 0.5pt dotted #ccc;
+    }
+    .install-step b {
+      color: #333;
+    }
+
+    /* --- Tabela wkretow --- */
+    .screw-table {
+      width: 100%;
+      font-size: 8pt;
+      border-collapse: collapse;
+      margin: 4pt 0 8pt 0;
+    }
+    .screw-table th {
+      font-size: 7pt;
+      background: #f0f0f0;
+      font-weight: bold;
+      text-align: center;
+      padding: 2pt 3pt;
+      white-space: nowrap;
+      border: 0.5pt solid #333;
+    }
+    .screw-table td {
+      padding: 2pt 3pt;
+      vertical-align: top;
+      border: 0.5pt solid #333;
+    }
+    .screw-table .num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ============================================= -->
+  <!-- NAGLOWEK DOKUMENTU                            -->
+  <!-- ============================================= -->
+  <h1>Garaz Stalowy 800x700cm</h1>
+  <h1 style="font-size:12pt; margin-top:0;">Poszycie, Bramy i Odwodnienie</h1>
+
+  <div class="header-meta">
+    Projekt: Garaz stalowy w Jaroszewicach | Data opracowania: luty 2026<br>
+    Faza 5 z 8 -- Montaz poszycia blachowego, bram, odwodnienia i wentylacji
+  </div>
+
+  <div class="header-note">
+    Wartosci rozstawu wkretow sa zgodne z wytycznymi producentow blachy trapezowej (Pruszynski, Blachotrapez).<br>
+    Przy niskim nachyleniu dachu 1.6&deg; uszczelnienia sa OBOWIAZKOWE.
+  </div>
+
+  <!-- ============================================= -->
+  <!-- SPIS TRESCI                                   -->
+  <!-- ============================================= -->
+  <h2>Spis tresci</h2>
+  <div class="toc">
+    <ul>
+      <li><b><a href="#sec-a">A. Montaz blachy trapezowej</a></b>
+        <ul>
+          <li><a href="#sec-a1">A.1. Przygotowanie i zasady ogolne</a></li>
+          <li><a href="#sec-a2">A.2. Blacha dachowa T-35</a></li>
+          <li><a href="#sec-a3">A.3. Obrobki dachowe</a></li>
+          <li><a href="#sec-a4">A.4. Uszczelnienia dachowe</a></li>
+          <li><a href="#sec-a5">A.5. Blacha scienna T-18</a></li>
+          <li><a href="#sec-a6">A.6. Obrobki scienne</a></li>
+          <li><a href="#sec-a7">A.7. Uszczelnienia scienne</a></li>
+          <li><a href="#sec-a8">A.8. Przepusty kablowe</a></li>
+        </ul>
+      </li>
+      <li><b><a href="#sec-b">B. Bramy segmentowe sprezynowe</a></b>
+        <ul>
+          <li><a href="#sec-b1">B.1. Otwor bramowy -- wymiary i tolerancje</a></li>
+          <li><a href="#sec-b2">B.2. Montaz prowadnic i paneli</a></li>
+          <li><a href="#sec-b3">B.3. Sprezyna skretna (NIEBEZPIECZENSTWO)</a></li>
+          <li><a href="#sec-b4">B.4. Regulacja i kontrola</a></li>
+          <li><a href="#sec-b5">B.5. Przygotowanie pod naped</a></li>
+        </ul>
+      </li>
+      <li><b><a href="#sec-c">C. Odwodnienie dachu</a></b>
+        <ul>
+          <li><a href="#sec-c1">C.1. Schemat odwodnienia</a></li>
+          <li><a href="#sec-c2">C.2. Montaz rynny fi125</a></li>
+          <li><a href="#sec-c3">C.3. Rury spustowe fi90</a></li>
+        </ul>
+      </li>
+      <li><b><a href="#sec-d">D. Wentylacja grawitacyjna</a></b>
+        <ul>
+          <li><a href="#sec-d1">D.1. Rozmieszczenie kratek</a></li>
+          <li><a href="#sec-d2">D.2. Montaz kratek nawiewnych i wywiewnych</a></li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+
+  <!-- ============================================= -->
+  <!-- A. MONTAZ BLACHY TRAPEZOWEJ                   -->
+  <!-- ============================================= -->
+  <h2 id="sec-a">A. Montaz blachy trapezowej</h2>
+
+  <!-- ============================================= -->
+  <!-- A.1. PRZYGOTOWANIE I ZASADY OGOLNE            -->
+  <!-- ============================================= -->
+  <h3 id="sec-a1">A.1. Przygotowanie i zasady ogolne</h3>
+
+  <div class="tool-list">
+    <b>Narzedzia i materialy:</b><br>
+    <ul style="margin:2pt 0; padding-left:14pt;">
+      <li>Wkretarka akumulatorowa z regulacja momentu obrotowego</li>
+      <li>Wkrety samowiercace EPDM 5.5x35 mm (dach -- grzbiet fali)</li>
+      <li>Wkrety samowiercace EPDM 4.8x35 mm (sciany -- dolina fali)</li>
+      <li>Wkrety zszywkowe 4.8x20 mm (zaklady boczne)</li>
+      <li>Tasma butylowa 15 mm (uszczelnienie zakladow)</li>
+      <li>Pianka uszczelniajaca profilowana T-35 (okap i front)</li>
+      <li>Pianka uszczelniajaca profilowana T-18 (sciany)</li>
+      <li>Nozyce do blachy -- lewe i prawe</li>
+      <li>Szlifierka katowa z tarcza tnaca 1 mm (ciecia proste)</li>
+      <li>Poziomica 60 cm</li>
+      <li>Sznurek traserski</li>
+      <li>Rekawice ochronne (blacha tnie!)</li>
+      <li>Okulary ochronne</li>
+      <li>Kask ochronny</li>
+    </ul>
+  </div>
+
+  <div class="qc-check">
+    <b>ZASADA KRYTYCZNA -- BLAD NR 1:</b><br><br>
+    <b>DACH T-35:</b> wkrety w <u>GRZBIECIE</u> fali (crest).<br>
+    <b>SCIANY T-18:</b> wkrety w <u>DOLINIE</u> fali (valley).<br><br>
+    Pomylenie to BLAD NR 1 u poczatkujacych -- dach bedzie przeciekal, bo wkret w dolinie
+    zbiera wode splywajaca po fali. Na scianie odwrotnie: wkret w grzbiecie nie dociska blachy
+    do konstrukcji (brak kontaktu z platew/rygle).
+  </div>
+
+  <div class="tip-box">
+    <b>Kierunek ukladania arkuszy:</b><br>
+    Ukladaj arkusze od <b>WSCHODNIEJ</b> krawedzi (strona BD3) w kierunku <b>ZACHODNIM</b> (strona BD1).
+    Wiatr dominujacy zachodni slizga sie PO zakladach, nie wpycha wody POD zaklady.
+  </div>
+
+  <div class="danger-box">
+    <div class="danger-icon">UWAGA -- DACH NISKONACHYLENIOWY 1.6&deg;</div>
+    <div class="danger-content">
+      Przy nachyleniu dachu &lt; 7&deg; <b>OBOWIAZKOWE</b> sa:<br>
+      <ol style="margin:4pt 0; padding-left:16pt;">
+        <li><b>Tasma butylowa</b> w KAZDYM zakladzie bocznym (7 zakladow x ~7070 mm = ~50 mb).</li>
+        <li><b>Pianka uszczelniajaca T-35</b> na okapie (P7) i na froncie (P1).</li>
+        <li><b>Pelne arkusze</b> bez laczenia poprzecznego -- brak zakladow poprzecznych eliminuje dodatkowe ryzyko przecieku.</li>
+      </ol>
+      Pominiecie ktorejkolwiek pozycji przy dachu 1.6&deg; <b>gwarantuje</b> przecieki przy deszczu z wiatrem.
+    </div>
+  </div>
+
+  <h3>Diagram dokrecania wkreta EPDM</h3>
+  <p style="font-size:8pt; text-align:center; color:#555;">Prawidlowy docisk -- podkladka EPDM wystaje ~1 mm poza leb wkreta:</p>
+
+  <div style="text-align:center; margin: 8pt 0;">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 100" width="420" height="100" style="max-width:100%;">
+      <!-- ZA SLABO -->
+      <g transform="translate(10,10)">
+        <text x="50" y="0" text-anchor="middle" font-size="8" font-weight="bold" fill="#cc0000">ZA SLABO</text>
+        <rect x="10" y="40" width="80" height="3" fill="#888" rx="1"/>
+        <!-- screw -->
+        <rect x="45" y="15" width="10" height="25" fill="#555"/>
+        <rect x="40" y="38" width="20" height="6" fill="#333" rx="1"/>
+        <!-- EPDM -->
+        <rect x="38" y="44" width="24" height="4" fill="#e67700" rx="1"/>
+        <!-- sheet -->
+        <rect x="10" y="50" width="80" height="3" fill="#4a86c8"/>
+        <!-- gap arrow -->
+        <line x1="25" y1="48" x2="25" y2="52" stroke="#cc0000" stroke-width="1.5"/>
+        <text x="50" y="68" text-anchor="middle" font-size="7" fill="#cc0000">szczelina!</text>
+        <text x="50" y="78" text-anchor="middle" font-size="6" fill="#888">woda wnika</text>
+      </g>
+
+      <!-- DOBRZE -->
+      <g transform="translate(150,10)">
+        <text x="50" y="0" text-anchor="middle" font-size="8" font-weight="bold" fill="#00a000">DOBRZE</text>
+        <rect x="10" y="40" width="80" height="3" fill="#888" rx="1"/>
+        <!-- screw -->
+        <rect x="45" y="18" width="10" height="22" fill="#555"/>
+        <rect x="40" y="38" width="20" height="6" fill="#333" rx="1"/>
+        <!-- EPDM docisniete prawidlowo -->
+        <rect x="36" y="44" width="28" height="5" fill="#e67700" rx="2"/>
+        <!-- sheet -->
+        <rect x="10" y="49" width="80" height="3" fill="#4a86c8"/>
+        <!-- ~1mm mark -->
+        <line x1="64" y1="44" x2="74" y2="44" stroke="#00a000" stroke-width="0.5"/>
+        <line x1="64" y1="49" x2="74" y2="49" stroke="#00a000" stroke-width="0.5"/>
+        <text x="78" y="48" font-size="5" fill="#00a000">~1mm</text>
+        <text x="50" y="68" text-anchor="middle" font-size="7" fill="#00a000">EPDM wystaje ~1 mm</text>
+        <text x="50" y="78" text-anchor="middle" font-size="6" fill="#888">szczelne</text>
+      </g>
+
+      <!-- ZA MOCNO -->
+      <g transform="translate(290,10)">
+        <text x="50" y="0" text-anchor="middle" font-size="8" font-weight="bold" fill="#cc0000">ZA MOCNO</text>
+        <rect x="10" y="40" width="80" height="3" fill="#888" rx="1"/>
+        <!-- screw -->
+        <rect x="45" y="20" width="10" height="20" fill="#555"/>
+        <rect x="40" y="38" width="20" height="6" fill="#333" rx="1"/>
+        <!-- EPDM zgniecione -->
+        <ellipse cx="50" cy="46" rx="18" ry="3" fill="#e67700"/>
+        <!-- sheet dimpled -->
+        <path d="M10,49 Q30,49 40,52 Q50,54 60,52 Q70,49 90,49" stroke="#4a86c8" stroke-width="3" fill="none"/>
+        <text x="50" y="68" text-anchor="middle" font-size="7" fill="#cc0000">zgniecione!</text>
+        <text x="50" y="78" text-anchor="middle" font-size="6" fill="#888">blacha odksztalcona</text>
+      </g>
+    </svg>
+  </div>
+
+  <!-- SEKCJA A.2 DACH T-35 -->
+
+  <!-- SEKCJA A.3 OBROBKI DACHOWE -->
+
+  <!-- SEKCJA A.4 USZCZELNIENIA DACHOWE -->
+
+  <!-- SEKCJA A.5 SCIANY T-18 -->
+  <h3 id="sec-a5">A.5. Blacha scienna T-18</h3>
+  <p><i>Sekcja zostanie uzupelniona w planie 05-02.</i></p>
+
+  <!-- SEKCJA A.6 OBROBKI SCIENNE -->
+  <h3 id="sec-a6">A.6. Obrobki scienne</h3>
+  <p><i>Sekcja zostanie uzupelniona w planie 05-02.</i></p>
+
+  <!-- SEKCJA A.7 USZCZELNIENIA SCIENNE -->
+  <h3 id="sec-a7">A.7. Uszczelnienia scienne</h3>
+  <p><i>Sekcja zostanie uzupelniona w planie 05-02.</i></p>
+
+  <!-- SEKCJA A.8 PRZEPUSTY -->
+  <h3 id="sec-a8">A.8. Przepusty kablowe</h3>
+  <p><i>Sekcja zostanie uzupelniona w planie 05-02.</i></p>
+
+  <!-- ============================================= -->
+  <!-- B. BRAMY SEGMENTOWE SPREZYNOWE                -->
+  <!-- ============================================= -->
+  <!-- SEKCJA B BRAMY -->
+  <h2 id="sec-b">B. Bramy segmentowe sprezynowe</h2>
+
+  <h3 id="sec-b1">B.1. Otwor bramowy -- wymiary i tolerancje</h3>
+  <p><i>Sekcja zostanie uzupelniona w planie 05-03.</i></p>
+
+  <h3 id="sec-b2">B.2. Montaz prowadnic i paneli</h3>
+  <p><i>Sekcja zostanie uzupelniona w planie 05-03.</i></p>
+
+  <h3 id="sec-b3">B.3. Sprezyna skretna (NIEBEZPIECZENSTWO)</h3>
+  <p><i>Sekcja zostanie uzupelniona w planie 05-03.</i></p>
+
+  <h3 id="sec-b4">B.4. Regulacja i kontrola</h3>
+  <p><i>Sekcja zostanie uzupelniona w planie 05-03.</i></p>
+
+  <h3 id="sec-b5">B.5. Przygotowanie pod naped</h3>
+  <p><i>Sekcja zostanie uzupelniona w planie 05-03.</i></p>
+
+  <!-- ============================================= -->
+  <!-- C. ODWODNIENIE DACHU                          -->
+  <!-- ============================================= -->
+  <!-- SEKCJA C ODWODNIENIE -->
+  <h2 id="sec-c">C. Odwodnienie dachu</h2>
+
+  <h3 id="sec-c1">C.1. Schemat odwodnienia</h3>
+  <p><i>Sekcja zostanie uzupelniona w planie 05-04.</i></p>
+
+  <h3 id="sec-c2">C.2. Montaz rynny fi125</h3>
+  <p><i>Sekcja zostanie uzupelniona w planie 05-04.</i></p>
+
+  <h3 id="sec-c3">C.3. Rury spustowe fi90</h3>
+  <p><i>Sekcja zostanie uzupelniona w planie 05-04.</i></p>
+
+  <!-- ============================================= -->
+  <!-- D. WENTYLACJA GRAWITACYJNA                    -->
+  <!-- ============================================= -->
+  <!-- SEKCJA D WENTYLACJA -->
+  <h2 id="sec-d">D. Wentylacja grawitacyjna</h2>
+
+  <h3 id="sec-d1">D.1. Rozmieszczenie kratek</h3>
+  <p><i>Sekcja zostanie uzupelniona w planie 05-04.</i></p>
+
+  <h3 id="sec-d2">D.2. Montaz kratek nawiewnych i wywiewnych</h3>
+  <p><i>Sekcja zostanie uzupelniona w planie 05-04.</i></p>
+
+</body>
+</html>
