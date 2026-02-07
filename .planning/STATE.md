@@ -5,23 +5,23 @@
 See: .planning/PROJECT.md (updated 2026-02-06)
 
 **Core value:** Dokumentacja na tyle precyzyjna, aby majsterkowicz ze spawarka mogl samodzielnie wybudowac garaz od fundamentu po wykonczenie.
-**Current focus:** Phase 3 -- Zestawienie Materialowe (Phases 1-2 COMPLETE) -- PHASE COMPLETE
+**Current focus:** Phase 4 -- Konstrukcja Stalowa i Antykorozja (Phases 1-3 COMPLETE)
 
 ## Current Position
 
-Phase: 3 of 8 (Zestawienie Materialowe) -- Phase complete
-Plan: 5 of 5 in current phase
-Status: Phase complete
-Last activity: 2026-02-07 -- Completed 03-05-PLAN.md (Podsumowanie zbiorcze + weryfikacja)
+Phase: 4 of 8 (Konstrukcja Stalowa i Antykorozja)
+Plan: 1 of 4 in current phase
+Status: In progress
+Last activity: 2026-02-07 -- Completed 04-01-PLAN.md (Szkielet HTML + parametry spawania + FA1 + FA2)
 
-Progress: [█████████████░░░░░░░░░░░░░░░░░░] 42% (13/31)
+Progress: [██████████████░░░░░░░░░░░░░░░░░] 45% (14/31)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 13
+- Total plans completed: 14
 - Average duration: 5.2 min
-- Total execution time: 67 min
+- Total execution time: 73 min
 
 **By Phase:**
 
@@ -30,10 +30,11 @@ Progress: [█████████████░░░░░░░░░░
 | 1. Obliczenia | 3/3 | 13 min | 4.3 min |
 | 2. Rysunki Techniczne | 3/3 | 41 min | 13.7 min |
 | 3. Zestawienie Materialowe | 5/5 | 13 min | 2.6 min |
+| 4. Konstrukcja Stalowa | 1/4 | 6 min | 6.0 min |
 
 **Recent Trend:**
-- Last 5 plans: 03-01 (3 min), 03-02 (3 min), 03-03 (2 min), 03-04 (3 min), 03-05 (2 min)
-- Trend: Phase 3 complete in 13 min total (5 plans, avg 2.6 min/plan)
+- Last 5 plans: 03-02 (3 min), 03-03 (2 min), 03-04 (3 min), 03-05 (2 min), 04-01 (6 min)
+- Trend: Phase 4 started, plan 04-01 took 6 min (HTML+SVG generation, longer than Phase 3 avg)
 
 *Updated after each plan completion*
 
@@ -82,6 +83,10 @@ Recent decisions affecting current work:
 - [03-05]: RAZEM materialy: 69 pozycji, ~52 428 kg, 41 396,10 PLN
 - [03-05]: Rezerwa budzetowa 12%: 4 967,53 PLN; razem z rezerwa: 46 363,63 PLN
 - [03-05]: Top 3 kategorie kosztowe: bramy (20,8%), blacha poszyciowa (19,9%), beton/kruszywo (19,8%)
+- [04-01]: FA1/FA2 to pol-ramy (1 slup + rygle), drugi slup nalezy do FA3 (rama bram)
+- [04-01]: Rygiel swiatlo 790mm (870-80=790, spoiny pachwinowe dostawne, naddatek 0mm)
+- [04-01]: Tabela spawania 10 wierszy: scianki 3/4/5mm x gazy CO2/Ar-CO2 + polaczenia mieszane
+- [04-01]: Wzorzec rozdzialu ramy: numeracja -> lista ciec -> SVG -> narzedzia -> 12 krokow -> 3 QC
 
 ### Pending Todos
 
@@ -95,6 +100,6 @@ None.
 
 ## Session Continuity
 
-Last session: 2026-02-07 11:29 UTC
-Stopped at: Completed 03-05-PLAN.md (Podsumowanie zbiorcze + weryfikacja) -- Phase 3 COMPLETE
+Last session: 2026-02-07 12:49 UTC
+Stopped at: Completed 04-01-PLAN.md (Szkielet HTML + parametry spawania + FA1 + FA2)
 Resume file: None
