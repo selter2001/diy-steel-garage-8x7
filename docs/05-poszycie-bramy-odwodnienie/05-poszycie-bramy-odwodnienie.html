@@ -457,11 +457,633 @@
     </svg>
   </div>
 
-  <!-- SEKCJA A.2 DACH T-35 -->
+  <!-- ============================================= -->
+  <!-- A.2. BLACHA DACHOWA T-35                      -->
+  <!-- ============================================= -->
+  <h3 id="sec-a2" class="section-break">A.2. Blacha dachowa T-35</h3>
 
-  <!-- SEKCJA A.3 OBROBKI DACHOWE -->
+  <p>Dach garazu pokrywamy 8 arkuszami blachy trapezowej T-35 o grubosci 0.50 mm.
+  Kazdy arkusz ma szerokosc uzyteczna 1000 mm i dlugosc ~7070 mm (pelna dlugosc dachu od okapu do frontu).
+  Arkusze ukladamy <b>wzdluz spadku</b> (od P7/okap do P1/front) -- <b>bez zakladow poprzecznych</b>.</p>
 
-  <!-- SEKCJA A.4 USZCZELNIENIA DACHOWE -->
+  <h3>A.2a. Uklad arkuszy na dachu -- widok z gory</h3>
+
+  <div class="sheet-layout">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" width="700" height="465">
+      <defs>
+        <marker id="arrowE" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+          <path d="M0,0 L8,3 L0,6 Z" fill="#00a000"/>
+        </marker>
+      </defs>
+
+      <!-- Title -->
+      <text x="360" y="18" text-anchor="middle" font-size="11" font-weight="bold" fill="#333">Rzut dachu -- uklad arkuszy T-35 (widok z gory)</text>
+
+      <!-- Coordinate labels -->
+      <text x="30" y="40" font-size="8" fill="#888">BD1 (zachod)</text>
+      <text x="640" y="40" font-size="8" fill="#888">BD3 (wschod)</text>
+
+      <!-- Roof outline -->
+      <rect x="60" y="50" width="600" height="350" fill="none" stroke="#333" stroke-width="2"/>
+
+      <!-- Purlin lines P1-P7 (horizontal) -->
+      <!-- P1 (front, y=0 -> SVG y=50) -->
+      <line x1="55" y1="50" x2="665" y2="50" stroke="#666" stroke-width="1.5" stroke-dasharray="4,2"/>
+      <text x="42" y="54" font-size="7" fill="#666" text-anchor="end">P1</text>
+      <text x="672" y="54" font-size="6" fill="#999">y=0</text>
+
+      <!-- P2 (y=1167 -> SVG y=108) -->
+      <line x1="55" y1="108" x2="665" y2="108" stroke="#666" stroke-width="1.5" stroke-dasharray="4,2"/>
+      <text x="42" y="112" font-size="7" fill="#666" text-anchor="end">P2</text>
+
+      <!-- P3 (y=2333 -> SVG y=167) -->
+      <line x1="55" y1="167" x2="665" y2="167" stroke="#666" stroke-width="1.5" stroke-dasharray="4,2"/>
+      <text x="42" y="171" font-size="7" fill="#666" text-anchor="end">P3</text>
+
+      <!-- P4 (y=3500 -> SVG y=225) -->
+      <line x1="55" y1="225" x2="665" y2="225" stroke="#666" stroke-width="1.5" stroke-dasharray="4,2"/>
+      <text x="42" y="229" font-size="7" fill="#666" text-anchor="end">P4</text>
+
+      <!-- P5 (y=4667 -> SVG y=283) -->
+      <line x1="55" y1="283" x2="665" y2="283" stroke="#666" stroke-width="1.5" stroke-dasharray="4,2"/>
+      <text x="42" y="287" font-size="7" fill="#666" text-anchor="end">P5</text>
+
+      <!-- P6 (y=5833 -> SVG y=342) -->
+      <line x1="55" y1="342" x2="665" y2="342" stroke="#666" stroke-width="1.5" stroke-dasharray="4,2"/>
+      <text x="42" y="346" font-size="7" fill="#666" text-anchor="end">P6</text>
+
+      <!-- P7 (okap, y=7000 -> SVG y=400) -->
+      <line x1="55" y1="400" x2="665" y2="400" stroke="#666" stroke-width="1.5" stroke-dasharray="4,2"/>
+      <text x="42" y="404" font-size="7" fill="#666" text-anchor="end">P7</text>
+
+      <!-- Sheet 8 (BD1, zachod, x=0-1000 -> SVG x=60-135) -->
+      <rect x="60" y="50" width="75" height="350" fill="#e8f0fe" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="97" cy="225" r="12" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="97" y="229" text-anchor="middle" font-size="10" font-weight="bold" fill="#4a86c8">8</text>
+
+      <!-- Zaklad 7-8 -->
+      <rect x="130" y="50" width="8" height="350" fill="#ccc" fill-opacity="0.5"/>
+
+      <!-- Sheet 7 -->
+      <rect x="135" y="50" width="75" height="350" fill="#e8f0fe" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="172" cy="225" r="12" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="172" y="229" text-anchor="middle" font-size="10" font-weight="bold" fill="#4a86c8">7</text>
+
+      <!-- Zaklad 6-7 -->
+      <rect x="205" y="50" width="8" height="350" fill="#ccc" fill-opacity="0.5"/>
+
+      <!-- Sheet 6 -->
+      <rect x="210" y="50" width="75" height="350" fill="#e8f0fe" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="247" cy="225" r="12" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="247" y="229" text-anchor="middle" font-size="10" font-weight="bold" fill="#4a86c8">6</text>
+
+      <!-- Zaklad 5-6 -->
+      <rect x="280" y="50" width="8" height="350" fill="#ccc" fill-opacity="0.5"/>
+
+      <!-- Sheet 5 -->
+      <rect x="285" y="50" width="75" height="350" fill="#e8f0fe" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="322" cy="225" r="12" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="322" y="229" text-anchor="middle" font-size="10" font-weight="bold" fill="#4a86c8">5</text>
+
+      <!-- Zaklad 4-5 -->
+      <rect x="355" y="50" width="8" height="350" fill="#ccc" fill-opacity="0.5"/>
+
+      <!-- Sheet 4 -->
+      <rect x="360" y="50" width="75" height="350" fill="#e8f0fe" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="397" cy="225" r="12" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="397" y="229" text-anchor="middle" font-size="10" font-weight="bold" fill="#4a86c8">4</text>
+
+      <!-- Zaklad 3-4 -->
+      <rect x="430" y="50" width="8" height="350" fill="#ccc" fill-opacity="0.5"/>
+
+      <!-- Sheet 3 -->
+      <rect x="435" y="50" width="75" height="350" fill="#e8f0fe" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="472" cy="225" r="12" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="472" y="229" text-anchor="middle" font-size="10" font-weight="bold" fill="#4a86c8">3</text>
+
+      <!-- Zaklad 2-3 -->
+      <rect x="505" y="50" width="8" height="350" fill="#ccc" fill-opacity="0.5"/>
+
+      <!-- Sheet 2 -->
+      <rect x="510" y="50" width="75" height="350" fill="#e8f0fe" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1"/>
+      <circle cx="547" cy="225" r="12" fill="#fff" stroke="#4a86c8" stroke-width="1.5"/>
+      <text x="547" y="229" text-anchor="middle" font-size="10" font-weight="bold" fill="#4a86c8">2</text>
+
+      <!-- Zaklad 1-2 -->
+      <rect x="580" y="50" width="8" height="350" fill="#ccc" fill-opacity="0.5"/>
+
+      <!-- Sheet 1 (BD3, wschod, pierwszy montowany) -->
+      <rect x="585" y="50" width="75" height="350" fill="#e8f0fe" fill-opacity="0.7" stroke="#4a86c8" stroke-width="1.5"/>
+      <circle cx="622" cy="225" r="12" fill="#fff" stroke="#4a86c8" stroke-width="2"/>
+      <text x="622" y="229" text-anchor="middle" font-size="10" font-weight="bold" fill="#4a86c8">1</text>
+
+      <!-- Direction arrow E->W -->
+      <line x1="640" y1="430" x2="100" y2="430" stroke="#00a000" stroke-width="2.5" marker-end="url(#arrowE)"/>
+      <text x="370" y="448" text-anchor="middle" font-size="9" font-weight="bold" fill="#00a000">Kierunek ukladania: E --&gt; W (1 --&gt; 8)</text>
+
+      <!-- Dimension: width 8000mm -->
+      <line x1="60" y1="25" x2="660" y2="25" stroke="#333" stroke-width="0.5"/>
+      <line x1="60" y1="22" x2="60" y2="28" stroke="#333" stroke-width="0.5"/>
+      <line x1="660" y1="22" x2="660" y2="28" stroke="#333" stroke-width="0.5"/>
+      <text x="360" y="32" text-anchor="middle" font-size="8" fill="#333">8000 mm</text>
+
+      <!-- Dimension: depth 7070mm -->
+      <line x1="680" y1="50" x2="680" y2="400" stroke="#333" stroke-width="0.5"/>
+      <line x1="677" y1="50" x2="683" y2="50" stroke="#333" stroke-width="0.5"/>
+      <line x1="677" y1="400" x2="683" y2="400" stroke="#333" stroke-width="0.5"/>
+      <text x="700" y="230" text-anchor="middle" font-size="8" fill="#333" transform="rotate(90,700,230)">7070 mm</text>
+
+      <!-- Labels front/okap -->
+      <text x="360" y="47" text-anchor="middle" font-size="7" fill="#999">FRONT (kalenica)</text>
+      <text x="360" y="413" text-anchor="middle" font-size="7" fill="#999">TYL (okap)</text>
+
+      <!-- Sheet width dimension -->
+      <line x1="585" y1="460" x2="660" y2="460" stroke="#888" stroke-width="0.5"/>
+      <line x1="585" y1="457" x2="585" y2="463" stroke="#888" stroke-width="0.5"/>
+      <line x1="660" y1="457" x2="660" y2="463" stroke="#888" stroke-width="0.5"/>
+      <text x="622" y="472" text-anchor="middle" font-size="7" fill="#888">1000 mm uzyt.</text>
+
+      <!-- Legend: overlap -->
+      <rect x="60" y="460" width="8" height="8" fill="#ccc" fill-opacity="0.5" stroke="#999" stroke-width="0.5"/>
+      <text x="74" y="467" font-size="7" fill="#666">= zaklad boczny (65-100 mm)</text>
+    </svg>
+  </div>
+
+  <!-- ============================================= -->
+  <!-- A.2b. WZORZEC WKRETOW T-35                   -->
+  <!-- ============================================= -->
+  <h3>A.2b. Schemat wzorca wkretow T-35</h3>
+
+  <p style="font-size:8pt;">Widok pojedynczego arkusza T-35 (10 grzbietow, 7 platew).
+  Wkrety farmerskie 5.5x35 EPDM w <b>grzbiecie</b> fali. Wkrety zszywkowe 4.8x20 w zakladzie bocznym.</p>
+
+  <div class="screw-pattern">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" width="500" height="385">
+      <!-- Title -->
+      <text x="260" y="15" text-anchor="middle" font-size="10" font-weight="bold" fill="#333">Wzorzec wkretow -- 1 arkusz T-35</text>
+
+      <!-- Profile T-35 at top (cross-section showing crests and valleys) -->
+      <text x="10" y="35" font-size="7" fill="#666">Profil T-35 (przekroj):</text>
+      <path d="M30,55 L30,42 L55,42 L55,55 L80,55 L80,42 L105,42 L105,55 L130,55 L130,42 L155,42 L155,55 L180,55 L180,42 L205,42 L205,55 L230,55 L230,42 L255,42 L255,55 L280,55 L280,42 L305,42 L305,55 L330,55 L330,42 L355,42 L355,55"
+        fill="none" stroke="#4a86c8" stroke-width="2"/>
+      <!-- Crest/Valley labels -->
+      <text x="42" y="39" text-anchor="middle" font-size="6" fill="#00a000">grzbiet</text>
+      <text x="67" y="65" text-anchor="middle" font-size="6" fill="#cc0000">dolina</text>
+
+      <!-- Grid: 7 purlins x 10 crests -->
+      <!-- Purlin labels (left) -->
+      <text x="8" y="88" font-size="7" fill="#666" font-weight="bold">P1</text>
+      <text x="8" y="128" font-size="7" fill="#666">P2</text>
+      <text x="8" y="168" font-size="7" fill="#666">P3</text>
+      <text x="8" y="208" font-size="7" fill="#666">P4</text>
+      <text x="8" y="248" font-size="7" fill="#666">P5</text>
+      <text x="8" y="288" font-size="7" fill="#666">P6</text>
+      <text x="8" y="328" font-size="7" fill="#666" font-weight="bold">P7</text>
+
+      <!-- Purlin horizontal lines -->
+      <line x1="25" y1="85" x2="370" y2="85" stroke="#ccc" stroke-width="0.5"/>
+      <line x1="25" y1="125" x2="370" y2="125" stroke="#ccc" stroke-width="0.5"/>
+      <line x1="25" y1="165" x2="370" y2="165" stroke="#ccc" stroke-width="0.5"/>
+      <line x1="25" y1="205" x2="370" y2="205" stroke="#ccc" stroke-width="0.5"/>
+      <line x1="25" y1="245" x2="370" y2="245" stroke="#ccc" stroke-width="0.5"/>
+      <line x1="25" y1="285" x2="370" y2="285" stroke="#ccc" stroke-width="0.5"/>
+      <line x1="25" y1="325" x2="370" y2="325" stroke="#ccc" stroke-width="0.5"/>
+
+      <!-- Crest positions (x): 42, 92, 142, 192, 242, 292, 342 and 67,117,167,217,267,317 (valleys) -->
+      <!-- We use 10 crest positions at x: 30,60,90,120,150,180,210,240,270,300 (simplified) -->
+      <!-- Actually let's use consistent positions: crests at x=35,67,99,131,163,195,227,259,291,323 -->
+
+      <!-- P1 (kalenica) - KAZDY grzbiet = 10 dots (filled black) -->
+      <circle cx="35" cy="85" r="3.5" fill="#000"/>
+      <circle cx="67" cy="85" r="3.5" fill="#000"/>
+      <circle cx="99" cy="85" r="3.5" fill="#000"/>
+      <circle cx="131" cy="85" r="3.5" fill="#000"/>
+      <circle cx="163" cy="85" r="3.5" fill="#000"/>
+      <circle cx="195" cy="85" r="3.5" fill="#000"/>
+      <circle cx="227" cy="85" r="3.5" fill="#000"/>
+      <circle cx="259" cy="85" r="3.5" fill="#000"/>
+      <circle cx="291" cy="85" r="3.5" fill="#000"/>
+      <circle cx="323" cy="85" r="3.5" fill="#000"/>
+
+      <!-- P2 (pole) - CO DRUGI grzbiet = 5 dots -->
+      <circle cx="35" cy="125" r="3.5" fill="#000"/>
+      <circle cx="99" cy="125" r="3.5" fill="#000"/>
+      <circle cx="163" cy="125" r="3.5" fill="#000"/>
+      <circle cx="227" cy="125" r="3.5" fill="#000"/>
+      <circle cx="291" cy="125" r="3.5" fill="#000"/>
+
+      <!-- P3 (pole) - CO DRUGI grzbiet = 5 dots -->
+      <circle cx="35" cy="165" r="3.5" fill="#000"/>
+      <circle cx="99" cy="165" r="3.5" fill="#000"/>
+      <circle cx="163" cy="165" r="3.5" fill="#000"/>
+      <circle cx="227" cy="165" r="3.5" fill="#000"/>
+      <circle cx="291" cy="165" r="3.5" fill="#000"/>
+
+      <!-- P4 (pole) - CO DRUGI grzbiet = 5 dots -->
+      <circle cx="35" cy="205" r="3.5" fill="#000"/>
+      <circle cx="99" cy="205" r="3.5" fill="#000"/>
+      <circle cx="163" cy="205" r="3.5" fill="#000"/>
+      <circle cx="227" cy="205" r="3.5" fill="#000"/>
+      <circle cx="291" cy="205" r="3.5" fill="#000"/>
+
+      <!-- P5 (pole) - CO DRUGI grzbiet = 5 dots -->
+      <circle cx="35" cy="245" r="3.5" fill="#000"/>
+      <circle cx="99" cy="245" r="3.5" fill="#000"/>
+      <circle cx="163" cy="245" r="3.5" fill="#000"/>
+      <circle cx="227" cy="245" r="3.5" fill="#000"/>
+      <circle cx="291" cy="245" r="3.5" fill="#000"/>
+
+      <!-- P6 (pole) - CO DRUGI grzbiet = 5 dots -->
+      <circle cx="35" cy="285" r="3.5" fill="#000"/>
+      <circle cx="99" cy="285" r="3.5" fill="#000"/>
+      <circle cx="163" cy="285" r="3.5" fill="#000"/>
+      <circle cx="227" cy="285" r="3.5" fill="#000"/>
+      <circle cx="291" cy="285" r="3.5" fill="#000"/>
+
+      <!-- P7 (okap) - KAZDY grzbiet = 10 dots (filled black) -->
+      <circle cx="35" cy="325" r="3.5" fill="#000"/>
+      <circle cx="67" cy="325" r="3.5" fill="#000"/>
+      <circle cx="99" cy="325" r="3.5" fill="#000"/>
+      <circle cx="131" cy="325" r="3.5" fill="#000"/>
+      <circle cx="163" cy="325" r="3.5" fill="#000"/>
+      <circle cx="195" cy="325" r="3.5" fill="#000"/>
+      <circle cx="227" cy="325" r="3.5" fill="#000"/>
+      <circle cx="259" cy="325" r="3.5" fill="#000"/>
+      <circle cx="291" cy="325" r="3.5" fill="#000"/>
+      <circle cx="323" cy="325" r="3.5" fill="#000"/>
+
+      <!-- Stitch screws on side overlap (right edge, x=355) -->
+      <line x1="355" y1="80" x2="355" y2="330" stroke="#999" stroke-width="1" stroke-dasharray="3,2"/>
+      <circle cx="355" cy="85" r="3" fill="none" stroke="#000" stroke-width="1.5"/>
+      <circle cx="355" cy="135" r="3" fill="none" stroke="#000" stroke-width="1.5"/>
+      <circle cx="355" cy="185" r="3" fill="none" stroke="#000" stroke-width="1.5"/>
+      <circle cx="355" cy="235" r="3" fill="none" stroke="#000" stroke-width="1.5"/>
+      <circle cx="355" cy="285" r="3" fill="none" stroke="#000" stroke-width="1.5"/>
+      <circle cx="355" cy="335" r="3" fill="none" stroke="#000" stroke-width="1.5"/>
+      <circle cx="355" cy="110" r="3" fill="none" stroke="#000" stroke-width="1.5"/>
+      <circle cx="355" cy="160" r="3" fill="none" stroke="#000" stroke-width="1.5"/>
+      <circle cx="355" cy="210" r="3" fill="none" stroke="#000" stroke-width="1.5"/>
+      <circle cx="355" cy="260" r="3" fill="none" stroke="#000" stroke-width="1.5"/>
+      <circle cx="355" cy="310" r="3" fill="none" stroke="#000" stroke-width="1.5"/>
+      <circle cx="355" cy="120" r="3" fill="none" stroke="#000" stroke-width="1.5"/>
+      <circle cx="355" cy="170" r="3" fill="none" stroke="#000" stroke-width="1.5"/>
+      <circle cx="355" cy="220" r="3" fill="none" stroke="#000" stroke-width="1.5"/>
+
+      <!-- Zone labels (right side) -->
+      <text x="385" y="88" font-size="8" fill="#cc0000" font-weight="bold">KALENICA</text>
+      <text x="385" y="98" font-size="7" fill="#cc0000">kazdy grzbiet</text>
+
+      <text x="385" y="208" font-size="8" fill="#0000a0" font-weight="bold">POLE</text>
+      <text x="385" y="218" font-size="7" fill="#0000a0">co 2. grzbiet</text>
+
+      <text x="385" y="328" font-size="8" fill="#cc0000" font-weight="bold">OKAP</text>
+      <text x="385" y="338" font-size="7" fill="#cc0000">kazdy grzbiet</text>
+
+      <!-- Zone brackets -->
+      <line x1="378" y1="80" x2="378" y2="90" stroke="#cc0000" stroke-width="1"/>
+      <line x1="378" y1="118" x2="378" y2="295" stroke="#0000a0" stroke-width="1"/>
+      <line x1="378" y1="320" x2="378" y2="335" stroke="#cc0000" stroke-width="1"/>
+
+      <!-- Stitch label -->
+      <text x="370" y="360" font-size="7" fill="#666">Zaklad boczny:</text>
+      <text x="370" y="372" font-size="7" fill="#666">zszywki co ~500 mm</text>
+      <text x="370" y="384" font-size="7" fill="#666">(14 szt. na zaklad)</text>
+
+      <!-- Legend -->
+      <circle cx="40" cy="370" r="3.5" fill="#000"/>
+      <text x="50" y="373" font-size="7" fill="#333">= wkret farmerski 5.5x35 EPDM (grzbiet)</text>
+      <circle cx="40" cy="385" r="3" fill="none" stroke="#000" stroke-width="1.5"/>
+      <text x="50" y="388" font-size="7" fill="#333">= wkret zszywkowy 4.8x20 (zaklad)</text>
+    </svg>
+  </div>
+
+  <!-- ============================================= -->
+  <!-- A.2c. TABELA ILOSCI WKRETOW                  -->
+  <!-- ============================================= -->
+  <h3>A.2c. Tabela ilosci wkretow na arkusz</h3>
+
+  <table class="screw-table">
+    <thead>
+      <tr>
+        <th>Strefa</th>
+        <th>Typ wkreta</th>
+        <th>Ilosc na 1 arkusz</th>
+        <th>Razem 8 arkuszy</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Okap P7</td>
+        <td>5.5x35 EPDM</td>
+        <td class="num">10</td>
+        <td class="num">80</td>
+      </tr>
+      <tr>
+        <td>Srodek P2-P6</td>
+        <td>5.5x35 EPDM</td>
+        <td class="num">5 x 5 = 25</td>
+        <td class="num">200</td>
+      </tr>
+      <tr>
+        <td>Kalenica P1</td>
+        <td>5.5x35 EPDM</td>
+        <td class="num">10</td>
+        <td class="num">80</td>
+      </tr>
+      <tr class="subtotal">
+        <td><b>Farmerskie razem</b></td>
+        <td><b>5.5x35</b></td>
+        <td class="num"><b>45</b></td>
+        <td class="num"><b>360</b></td>
+      </tr>
+      <tr>
+        <td>Zaklad boczny</td>
+        <td>4.8x20 zszywka</td>
+        <td class="num">14</td>
+        <td class="num">7 zakladow x 14 = 98</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="tip-box">
+    <b>Nota:</b> Phase 3 BOM podaje 290 szt. brutto (z 15% naddatkiem na 250 netto).
+    Przy gestosci wg schematu powyzej wychodzi ~360 szt. farmerskich --
+    <b>zakup minimum 360 szt.</b> lub stosuj gestosc co-2-grzbiet tez na P1/P7 dla oszczednosci
+    (wowczas ~250 netto).<br><br>
+    <b>Rekomendacja:</b> trzymaj sie schematu powyzej (kazdy grzbiet na okapie i kalenicy)
+    dla bezpieczenstwa przy niskim nachyleniu 1.6&deg;.
+  </div>
+
+  <!-- ============================================= -->
+  <!-- A.2d. INSTRUKCJA MONTAZU T-35                 -->
+  <!-- ============================================= -->
+  <h3>A.2d. Instrukcja montazu T-35 -- krok po kroku</h3>
+
+  <div class="install-step">
+    <b>Krok 1.</b> Rozloz arkusz nr 1 na dachu, krawedz wschodnia pokrywa sie z BD3 (belka dachowa).
+    Dolna krawedz arkusza wystaje 30-50 mm poza okapnik (tyl garazu, P7).
+  </div>
+  <div class="install-step">
+    <b>Krok 2.</b> Wyrownaj arkusz do krawedzi bocznej dachu. Sprawdz prostopadlosc miernikiem do
+    bliskiego okapu.
+  </div>
+  <div class="install-step">
+    <b>Krok 3.</b> Zamocuj 2 wkrety w grzbiecie na okapie (P7) -- brzegowe, tymczasowe ustawienie.
+  </div>
+  <div class="install-step">
+    <b>Krok 4.</b> Sprawdz, czy arkusz lezy plasko na platwiach P1-P7 bez zalamania.
+  </div>
+  <div class="install-step">
+    <b>Krok 5.</b> Wkrec wkrety na okapie P7: kazdy grzbiet = 10 wkretow.
+    Dokrecaj az EPDM wystaje ~1 mm (patrz diagram A.1).
+  </div>
+  <div class="install-step">
+    <b>Krok 6.</b> Wkrec wkrety na platwiach P2-P6: co drugi grzbiet = 5 wkretow na platew.
+  </div>
+  <div class="install-step">
+    <b>Krok 7.</b> Wkrec wkrety na froncie/kalenicy P1: kazdy grzbiet = 10 wkretow.
+  </div>
+  <div class="install-step">
+    <b>Krok 8.</b> Naloz <b>tasme butylowa</b> na krawedz zakladu arkusza nr 1 (strona zachodnia,
+    gdzie bedzie arkusz nr 2). Tasma biegnie na calej dlugosci ~7070 mm, 15 mm od krawedzi.
+  </div>
+  <div class="install-step">
+    <b>Krok 9.</b> Rozloz arkusz nr 2. Zakryj zaklad arkusza nr 1 (min. 1 fala zakladu). Docisnij zaklad.
+  </div>
+  <div class="install-step">
+    <b>Krok 10.</b> Zamocuj arkusz nr 2 analogicznie (P7 kazdy grzbiet, P2-P6 co drugi, P1 kazdy).
+  </div>
+  <div class="install-step">
+    <b>Krok 11.</b> Wkrec wkrety zszywkowe w zakladzie bocznym co 500 mm
+    (14 wkretow na zaklad x dlugosci 7070 mm).
+  </div>
+  <div class="install-step">
+    <b>Krok 12.</b> Powtorz kroki 8-11 dla arkuszy 3-8.
+  </div>
+  <div class="install-step">
+    <b>Krok 13.</b> <b>Kontrola koncowa:</b>
+  </div>
+
+  <div class="qc-check">
+    <b>QC -- kontrola po montazu blachy dachowej:</b><br>
+    <ul style="margin:2pt 0; padding-left:14pt;">
+      <li>Sprawdz wizualnie kazdy wkret -- EPDM nie moze byc zgniecione ani za luźne.</li>
+      <li>Polej woda z weza na dach i sprawdz, czy nie przecieka w zakladach.</li>
+      <li>Sprawdz, czy tasma butylowa jest widoczna/wyczuwalna pod zakladami (delikatne odgiecie krawedzi).</li>
+    </ul>
+  </div>
+
+  <!-- ============================================= -->
+  <!-- A.3. OBROBKI DACHOWE                          -->
+  <!-- ============================================= -->
+  <h3 id="sec-a3">A.3. Obrobki dachowe</h3>
+
+  <p>Trzy typy obrobek dachowych. Montaz <b>po</b> zamontowaniu blachy T-35. Wszystkie obrobki
+  mocowane wkretami z podkladka EPDM 4.8x35.</p>
+
+  <h3>A.3a. Okapnik (tyl garazu, strona P7)</h3>
+
+  <div class="tip-box">
+    <b>Dlugosc:</b> 8000 mm = 4 odcinki x 2000 mm (23.3 mb brutto z BOM, ~5% naddatek).<br>
+    <b>Material:</b> Blacha stalowa powlekana, kolor dopasowany do T-35.
+  </div>
+
+  <p><b>Montaz:</b></p>
+  <ul style="font-size:8pt; margin:2pt 0; padding-left:14pt;">
+    <li>Przymocuj okapnik do ostatniej platew P7 lub do belki dachowej, <b>pod</b> krawedz blachy T-35.</li>
+    <li>Blacha dachowa ma wystawac 30-50 mm poza okapnik i kapiac do rynny.</li>
+    <li>Wkrety co 300 mm, wkret z podkladka EPDM 4.8x35.</li>
+    <li>Zaklady okapnikow: min. 50 mm, uszczelnic silikonem lub tasma butylowa.</li>
+  </ul>
+
+  <h3>A.3b. Wiatrownica (krawedzie boczne dachu)</h3>
+
+  <div class="tip-box">
+    <b>Dlugosc:</b> 2 x 7070 mm = 14 140 mm (14.9 mb brutto z BOM).<br>
+    <b>Material:</b> Profil ksztaltowy L zakrywajacy krawedz T-35 i sciane boczna.
+  </div>
+
+  <p><b>Montaz:</b></p>
+  <ul style="font-size:8pt; margin:2pt 0; padding-left:14pt;">
+    <li>Wiatrownica na krawedzi bocznej dachu -- zagina sie na profil T-35 (od gory) i blachy sciennej (z boku).</li>
+    <li>Mocowanie: co 400 mm wkretami 4.8x35 EPDM.</li>
+    <li>Zaklady wiatrownic: min. 100 mm, gora zakrywa dol (woda splywa po zakladzie).</li>
+    <li>Montaz od okapu ku kalenice -- kazdy nastepny zaklad idzie w gore.</li>
+  </ul>
+
+  <h3>A.3c. Obrobka frontowa / kalenicowa (przod garazu, strona P1)</h3>
+
+  <div class="tip-box">
+    <b>Dlugosc:</b> 8000 mm (4 odcinki x 2000 mm).<br>
+    <b>Funkcja:</b> Zamyka gore sciany frontowej -- zakladka na T-35 od gory i na T-18 (panel frontowy) od dolu.
+  </div>
+
+  <p><b>Montaz:</b></p>
+  <ul style="font-size:8pt; margin:2pt 0; padding-left:14pt;">
+    <li>Montaz <b>po</b> zamontowaniu blachy dachowej T-35 <b>i</b> blachy frontowej.</li>
+    <li>Obrobka zachodzi na blachy dachowe min. 80 mm i na blachy scienne min. 50 mm.</li>
+    <li>Wkrety co 300 mm, 4.8x35 EPDM.</li>
+    <li>Pod obrobka umiescic pianke uszczelniajaca T-35 (patrz A.4b).</li>
+  </ul>
+
+  <!-- ============================================= -->
+  <!-- A.4. USZCZELNIENIA DACHOWE                    -->
+  <!-- ============================================= -->
+  <h3 id="sec-a4" class="section-break">A.4. Uszczelnienia dachowe</h3>
+
+  <div class="danger-box">
+    <div class="danger-icon">OBOWIAZKOWE przy nachyleniu &lt; 7&deg;</div>
+    <div class="danger-content">
+      Dach garazu ma nachylenie 1.6&deg; -- ponizej granicznego 7&deg;.
+      Wszystkie trzy typy uszczelek opisane ponizej sa <b>OBOWIAZKOWE</b>.
+      Pominiecie ktorejkolwiek gwarantuje przecieki przy deszczu z wiatrem.
+    </div>
+  </div>
+
+  <h3>A.4a. Pianka uszczelniajaca T-35 na okapie (P7)</h3>
+
+  <p style="font-size:8pt;">Zaslepka piankowa profilowana do profilu T-35 (negatyw profilu).
+  Wklada sie pod dolna krawedz arkuszy T-35 na okapie (P7).
+  Cel: zablokowanie wdmuchiwania wody, owadow i ptakow w przestrzen pod blacha.</p>
+
+  <div class="seal-detail">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 170" width="400" height="170">
+      <text x="200" y="14" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">Przekroj: pianka T-35 na okapie</text>
+
+      <!-- Purlin P7 -->
+      <rect x="80" y="50" width="240" height="12" fill="#888" stroke="#555" stroke-width="1"/>
+      <text x="60" y="60" text-anchor="end" font-size="7" fill="#666">platew P7</text>
+
+      <!-- T-35 profile on top -->
+      <path d="M80,50 L80,35 L110,35 L110,50 L140,50 L140,35 L170,35 L170,50 L200,50 L200,35 L230,35 L230,50 L260,50 L260,35 L290,35 L290,50 L320,50"
+        fill="none" stroke="#4a86c8" stroke-width="2.5"/>
+      <text x="330" y="45" font-size="7" fill="#4a86c8">T-35</text>
+
+      <!-- Foam seal (negative profile) -->
+      <path d="M80,50 L80,48 L110,48 L110,50 L140,50 L140,48 L170,48 L170,50 L200,50 L200,48 L230,48 L230,50 L260,50 L260,48 L290,48 L290,50 L320,50"
+        fill="#f5a623" fill-opacity="0.6" stroke="#d4850a" stroke-width="1"/>
+      <text x="330" y="54" font-size="7" fill="#d4850a">pianka T-35</text>
+
+      <!-- Okapnik below -->
+      <path d="M60,62 L320,62 L330,75 L330,100" fill="none" stroke="#666" stroke-width="2"/>
+      <text x="50" y="72" text-anchor="end" font-size="7" fill="#666">okapnik</text>
+
+      <!-- Gutter -->
+      <path d="M310,100 Q310,130 340,130 Q370,130 370,100" fill="none" stroke="#4a4a4a" stroke-width="2"/>
+      <text x="340" y="145" text-anchor="middle" font-size="7" fill="#4a4a4a">rynna fi125</text>
+
+      <!-- Water flow arrow -->
+      <path d="M335,85 L335,110" stroke="#0066cc" stroke-width="1.5" marker-end="url(#arrowW)"/>
+      <defs>
+        <marker id="arrowW" markerWidth="6" markerHeight="5" refX="6" refY="2.5" orient="auto">
+          <path d="M0,0 L6,2.5 L0,5 Z" fill="#0066cc"/>
+        </marker>
+      </defs>
+      <text x="345" y="100" font-size="6" fill="#0066cc">woda</text>
+
+      <!-- Dimension: 30-50mm overhang -->
+      <line x1="320" y1="50" x2="320" y2="62" stroke="#cc0000" stroke-width="0.5"/>
+      <line x1="330" y1="50" x2="330" y2="62" stroke="#cc0000" stroke-width="0.5"/>
+      <text x="350" y="58" font-size="6" fill="#cc0000">30-50 mm wystawka</text>
+    </svg>
+  </div>
+
+  <h3>A.4b. Pianka T-35 na froncie (kalenica, P1)</h3>
+
+  <p style="font-size:8pt;">Identyczna zaslepka profilowana jak na okapie, ale montowana na froncie
+  pod obrobka frontowa/kalenicowa (P1). Cel: zapobieganie wdmuchiwaniu sniegu pod blachy od strony frontowej.</p>
+
+  <div class="seal-detail">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 160" width="400" height="160">
+      <text x="200" y="14" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">Przekroj: pianka T-35 na froncie (kalenica)</text>
+
+      <!-- Purlin P1 -->
+      <rect x="80" y="70" width="240" height="12" fill="#888" stroke="#555" stroke-width="1"/>
+      <text x="60" y="80" text-anchor="end" font-size="7" fill="#666">platew P1</text>
+
+      <!-- T-35 profile on top -->
+      <path d="M80,70 L80,55 L110,55 L110,70 L140,70 L140,55 L170,55 L170,70 L200,70 L200,55 L230,55 L230,70 L260,70 L260,55 L290,55 L290,70 L320,70"
+        fill="none" stroke="#4a86c8" stroke-width="2.5"/>
+      <text x="330" y="65" font-size="7" fill="#4a86c8">T-35</text>
+
+      <!-- Foam seal (between T-35 and flashings) -->
+      <path d="M80,70 L80,68 L110,68 L110,70 L140,70 L140,68 L170,68 L170,70 L200,70 L200,68 L230,68 L230,70 L260,70 L260,68 L290,68 L290,70 L320,70"
+        fill="#f5a623" fill-opacity="0.6" stroke="#d4850a" stroke-width="1"/>
+      <text x="330" y="75" font-size="7" fill="#d4850a">pianka T-35</text>
+
+      <!-- Obrobka frontowa (top flashing) -->
+      <path d="M60,45 L340,45 L340,55" fill="none" stroke="#333" stroke-width="2"/>
+      <path d="M60,45 L60,110" fill="none" stroke="#333" stroke-width="2"/>
+      <text x="200" y="40" text-anchor="middle" font-size="7" fill="#333">obrobka frontowa</text>
+
+      <!-- Wall panel T-18 below -->
+      <path d="M60,82 L60,150" fill="none" stroke="#77aadd" stroke-width="2"/>
+      <text x="50" y="130" text-anchor="end" font-size="7" fill="#77aadd">T-18</text>
+
+      <!-- Snow arrow blocked -->
+      <text x="350" y="40" font-size="7" fill="#cc0000">snieg/wiatr</text>
+      <path d="M380,42 L340,55" stroke="#cc0000" stroke-width="1" stroke-dasharray="3,2"/>
+      <text x="348" y="100" font-size="6" fill="#00a000">ZABLOKOWANE</text>
+    </svg>
+  </div>
+
+  <h3>A.4c. Tasma butylowa w zakladach bocznych</h3>
+
+  <div class="danger-box">
+    <div class="danger-icon">OBOWIAZKOWE dla dachu &lt; 7&deg; nachylenia</div>
+    <div class="danger-content">
+      Tasma butylowa 15 mm x ~7070 mm w kazdym z 7 zakladow bocznych = <b>~50 mb tasmy</b>.<br>
+      Pominiecie tasmy butylowej w zakladach przy nachyleniu 1.6&deg; <b>GWARANTUJE</b> przecieki
+      przy deszczu z wiatrem.
+    </div>
+  </div>
+
+  <div class="seal-detail">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 130" width="340" height="125">
+      <text x="175" y="14" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">Przekroj: zaklad boczny z tasma butylowa</text>
+
+      <!-- Purlin -->
+      <rect x="40" y="60" width="270" height="10" fill="#888" stroke="#555" stroke-width="1"/>
+      <text x="30" y="68" text-anchor="end" font-size="7" fill="#666">platew</text>
+
+      <!-- Sheet N (lower, left) -->
+      <rect x="40" y="48" width="160" height="3" fill="#4a86c8" stroke="#3a76b8" stroke-width="0.5"/>
+      <text x="100" y="45" text-anchor="middle" font-size="7" fill="#4a86c8">arkusz N</text>
+
+      <!-- Butyl tape -->
+      <rect x="170" y="47" width="15" height="5" fill="#cc0000" fill-opacity="0.7" stroke="#990000" stroke-width="0.5"/>
+      <text x="210" y="40" font-size="7" fill="#cc0000" font-weight="bold">tasma butylowa 15 mm</text>
+
+      <!-- Sheet N+1 (upper, right, overlaps left) -->
+      <rect x="155" y="44" width="155" height="3" fill="#77aadd" stroke="#5588bb" stroke-width="0.5"/>
+      <text x="260" y="42" text-anchor="middle" font-size="7" fill="#5588bb">arkusz N+1</text>
+
+      <!-- Stitch screw -->
+      <rect x="178" y="30" width="4" height="17" fill="#555"/>
+      <rect x="175" y="28" width="10" height="4" fill="#333" rx="1"/>
+      <text x="195" y="32" font-size="6" fill="#555">wkret zszywkowy 4.8x20</text>
+
+      <!-- Overlap dimension -->
+      <line x1="155" y1="80" x2="200" y2="80" stroke="#666" stroke-width="0.5"/>
+      <line x1="155" y1="77" x2="155" y2="83" stroke="#666" stroke-width="0.5"/>
+      <line x1="200" y1="77" x2="200" y2="83" stroke="#666" stroke-width="0.5"/>
+      <text x="177" y="92" text-anchor="middle" font-size="6" fill="#666">zaklad ~1 fala</text>
+
+      <!-- Water block label -->
+      <text x="175" y="115" text-anchor="middle" font-size="7" fill="#00a000">Butyl blokuje kapilarny wciag wody</text>
+    </svg>
+  </div>
+
+  <div class="tip-box">
+    <b>Podsumowanie uszczelek dachowych:</b><br>
+    Przy nachyleniu 1.6&deg; (&lt; 7&deg;) <b>WSZYSTKIE</b> uszczelnienia sa obowiazkowe:
+    <ul style="margin:2pt 0; padding-left:14pt;">
+      <li>Pianka T-35 na okapie (P7) -- blokada owadow/wody od dolu</li>
+      <li>Pianka T-35 na froncie (P1) -- blokada sniegu/wiatru od przodu</li>
+      <li>Tasma butylowa w 7 zakladach bocznych -- blokada kapilarnego wciagu wody</li>
+    </ul>
+    Koszt uszczelek to ~150 PLN -- koszt naprawy przeciekajacego dachu to wielokrotnosc.
+  </div>
 
   <!-- SEKCJA A.5 SCIANY T-18 -->
   <h3 id="sec-a5">A.5. Blacha scienna T-18</h3>
