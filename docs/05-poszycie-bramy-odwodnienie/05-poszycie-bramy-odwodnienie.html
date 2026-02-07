@@ -2814,11 +2814,276 @@
   <!-- SEKCJA D WENTYLACJA -->
   <h2 id="sec-d">D. Wentylacja grawitacyjna</h2>
 
-  <h3 id="sec-d1">D.1. Rozmieszczenie kratek</h3>
-  <p><i>Sekcja zostanie uzupelniona w planie 05-04.</i></p>
+  <p>
+    Garaz wymaga wentylacji grawitacyjnej: nawiewy nisko na scianach bocznych,
+    wywieway wysoko na scianach szczytowych (frontowej i tylnej).
+    Minimalny przekroj nawiewu: 0.08&nbsp;m&sup2;. Zapewnia ~1.5 wymiany powietrza na godzine.
+  </p>
 
+  <!-- ============================================= -->
+  <!-- D.1. ROZMIESZCZENIE KRATEK                    -->
+  <!-- ============================================= -->
+  <h3 id="sec-d1">D.1. Rozmieszczenie kratek wentylacyjnych</h3>
+
+  <p><b>a) Rzut garazu z lokalizacjami kratek (widok z gory):</b></p>
+
+  <div class="sheet-layout">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 440" font-family="Arial, sans-serif" font-size="9">
+      <title>D.1a -- Rzut garazu z lokalizacjami 4 kratek wentylacyjnych</title>
+
+      <!-- tlo -->
+      <rect x="0" y="0" width="620" height="440" fill="#fff" stroke="none"/>
+
+      <text x="310" y="18" text-anchor="middle" font-size="10" font-weight="bold">RZUT GARAZU -- kratki wentylacyjne (widok z gory)</text>
+
+      <!-- Garaz: 8000x7000mm -> skalujemy ~0.065px/mm -> x: 60..580 (520px = 8000mm), y: 40..395 (355px = 7000mm) -->
+      <rect x="60" y="40" width="520" height="355" fill="#f5f5f5" stroke="#333" stroke-width="1.5"/>
+
+      <!-- wymiary -->
+      <text x="320" y="35" text-anchor="middle" font-size="8" fill="#666">8000 mm</text>
+      <text x="42" y="218" text-anchor="middle" font-size="8" fill="#666" transform="rotate(-90,42,218)">7000 mm</text>
+
+      <!-- sciany -->
+      <text x="320" y="55" text-anchor="middle" font-size="8" fill="#444">FRONT (szczytowa)</text>
+      <text x="320" y="385" text-anchor="middle" font-size="8" fill="#444">TYL (szczytowa)</text>
+      <text x="75" y="218" text-anchor="middle" font-size="8" fill="#444" transform="rotate(-90,75,218)">BOCZNA LEWA</text>
+      <text x="565" y="218" text-anchor="middle" font-size="8" fill="#444" transform="rotate(-90,565,218)">BOCZNA PRAWA</text>
+
+      <defs>
+        <marker id="arrowBlueVent" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+          <path d="M0,0 L8,3 L0,6 Z" fill="#4488cc"/>
+        </marker>
+        <marker id="arrowRedVent" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+          <path d="M0,0 L8,3 L0,6 Z" fill="#cc4444"/>
+        </marker>
+      </defs>
+
+      <!-- KN1 nawiew: boczna lewa, y~1165mm -> ~120px od gory -->
+      <rect x="55" y="96" width="18" height="18" fill="#4488cc" opacity="0.3" stroke="#4488cc" stroke-width="2"/>
+      <text x="47" y="110" text-anchor="end" font-size="8" font-weight="bold" fill="#4488cc">KN1</text>
+      <text x="47" y="120" text-anchor="end" font-size="6" fill="#4488cc">h=150mm</text>
+
+      <!-- KN2 nawiew: boczna prawa, y~1165mm -->
+      <rect x="567" y="96" width="18" height="18" fill="#4488cc" opacity="0.3" stroke="#4488cc" stroke-width="2"/>
+      <text x="593" y="110" text-anchor="start" font-size="8" font-weight="bold" fill="#4488cc">KN2</text>
+      <text x="593" y="120" text-anchor="start" font-size="6" fill="#4488cc">h=150mm</text>
+
+      <!-- KW1 wywiew: frontowa, x~400mm -> ~86px -->
+      <rect x="77" y="35" width="18" height="18" fill="#cc4444" opacity="0.3" stroke="#cc4444" stroke-width="2"/>
+      <text x="86" y="30" text-anchor="middle" font-size="8" font-weight="bold" fill="#cc4444">KW1</text>
+      <text x="86" y="68" text-anchor="middle" font-size="6" fill="#cc4444">h=2350mm</text>
+
+      <!-- KW2 wywiew: tylna, x~2000mm -> ~190px -->
+      <rect x="181" y="382" width="18" height="18" fill="#cc4444" opacity="0.3" stroke="#cc4444" stroke-width="2"/>
+      <text x="190" y="412" text-anchor="middle" font-size="8" font-weight="bold" fill="#cc4444">KW2</text>
+      <text x="190" y="376" text-anchor="middle" font-size="6" fill="#cc4444">h=2150mm</text>
+
+      <!-- Strzalki przeplywu -->
+      <!-- KN1 -> srodek -->
+      <line x1="80" y1="105" x2="260" y2="200" stroke="#4488cc" stroke-width="1.2" stroke-dasharray="5,3" marker-end="url(#arrowBlueVent)"/>
+      <!-- KN2 -> srodek -->
+      <line x1="560" y1="105" x2="380" y2="200" stroke="#4488cc" stroke-width="1.2" stroke-dasharray="5,3" marker-end="url(#arrowBlueVent)"/>
+      <!-- srodek -> KW1 -->
+      <line x1="290" y1="180" x2="90" y2="60" stroke="#cc4444" stroke-width="1.2" stroke-dasharray="5,3" marker-end="url(#arrowRedVent)"/>
+      <!-- srodek -> KW2 -->
+      <line x1="320" y1="250" x2="195" y2="380" stroke="#cc4444" stroke-width="1.2" stroke-dasharray="5,3" marker-end="url(#arrowRedVent)"/>
+
+      <!-- legenda -->
+      <rect x="350" y="400" width="240" height="35" fill="#f8f8ff" stroke="#ccc" stroke-width="0.5" rx="3"/>
+      <rect x="360" y="408" width="12" height="12" fill="#4488cc" opacity="0.3" stroke="#4488cc" stroke-width="1.5"/>
+      <text x="378" y="418" font-size="7" fill="#333">Nawiew (nisko, boczne)</text>
+      <rect x="480" y="408" width="12" height="12" fill="#cc4444" opacity="0.3" stroke="#cc4444" stroke-width="1.5"/>
+      <text x="498" y="418" font-size="7" fill="#333">Wywiew (wysoko, szczyt.)</text>
+    </svg>
+  </div>
+
+  <p><b>b) Elewacja -- przekroj przeplywu powietrza:</b></p>
+
+  <div class="sheet-layout">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 310" font-family="Arial, sans-serif" font-size="9">
+      <title>D.1b -- Elewacja: przekroj przeplywu powietrza przez garaz</title>
+
+      <!-- tlo -->
+      <rect x="0" y="0" width="600" height="310" fill="#fff" stroke="none"/>
+
+      <text x="300" y="16" text-anchor="middle" font-size="10" font-weight="bold">PRZEKROJ -- przeplyw wentylacji grawitacyjnej</text>
+
+      <!-- Przekroj garazu: 7000mm szerokosc, 2600/2400mm wysokosc -->
+      <!-- Skalujemy: x: 80..530 (450px = 7000mm), podloga y=270, front h=2600 -> y=103, tyl h=2400 -> y=116 -->
+
+      <!-- podloga -->
+      <line x1="60" y1="270" x2="550" y2="270" stroke="#333" stroke-width="2"/>
+      <text x="300" y="288" text-anchor="middle" font-size="8" fill="#666">Posadzka (0 mm)</text>
+
+      <!-- sciana frontowa (lewa na rysunku) -->
+      <line x1="80" y1="270" x2="80" y2="103" stroke="#333" stroke-width="2"/>
+      <text x="68" y="100" text-anchor="end" font-size="7" fill="#444">2600</text>
+      <text x="80" y="295" text-anchor="middle" font-size="8" fill="#444">FRONT</text>
+
+      <!-- sciana tylna (prawa) -->
+      <line x1="530" y1="270" x2="530" y2="116" stroke="#333" stroke-width="2"/>
+      <text x="542" y="113" text-anchor="start" font-size="7" fill="#444">2400</text>
+      <text x="530" y="295" text-anchor="middle" font-size="8" fill="#444">TYL</text>
+
+      <!-- dach -->
+      <line x1="80" y1="103" x2="530" y2="116" stroke="#333" stroke-width="2"/>
+      <text x="300" y="98" text-anchor="middle" font-size="7" fill="#884400">spadek 1.6st</text>
+
+      <!-- KN1 nawiew: boczna (schematycznie przy froncie), h=150mm -> y=260 -->
+      <rect x="72" y="256" width="16" height="12" fill="#4488cc" opacity="0.4" stroke="#4488cc" stroke-width="1.5"/>
+      <text x="60" y="264" text-anchor="end" font-size="7" font-weight="bold" fill="#4488cc">KN1</text>
+      <text x="60" y="274" text-anchor="end" font-size="6" fill="#4488cc">h=150</text>
+
+      <!-- KW1 wywiew: frontowa, h=2350mm -> y=270 - (2350/2600)*167 = 270-151 = 119 -->
+      <rect x="72" y="115" width="16" height="12" fill="#cc4444" opacity="0.4" stroke="#cc4444" stroke-width="1.5"/>
+      <text x="60" y="123" text-anchor="end" font-size="7" font-weight="bold" fill="#cc4444">KW1</text>
+      <text x="60" y="133" text-anchor="end" font-size="6" fill="#cc4444">h=2350</text>
+
+      <!-- Roznica wysokosci -->
+      <line x1="100" y1="121" x2="100" y2="262" stroke="#888" stroke-width="0.5" stroke-dasharray="3,2"/>
+      <text x="108" y="195" font-size="8" fill="#555" transform="rotate(-90,108,195)">roznica: 2200 mm</text>
+
+      <!-- Strzalka przeplywu: wlot nisko -> gora -> wylot wysoko -->
+      <!-- powietrze wchodzi przez KN1 -->
+      <path d="M96,260 C150,240 200,190 250,160 S400,130 520,125" fill="none" stroke="#4488cc" stroke-width="1.5" stroke-dasharray="6,3"/>
+      <!-- strzalka na koncu -->
+      <polygon points="520,125 512,119 512,131" fill="#cc4444"/>
+      <text x="300" y="155" text-anchor="middle" font-size="8" fill="#555">Przeplyw: cieple powietrze unosi sie</text>
+      <text x="300" y="167" text-anchor="middle" font-size="7" fill="#555">(efekt kominowy, roznica h = 2200 mm)</text>
+
+      <!-- KW2 wywiew: tylna -->
+      <rect x="522" y="128" width="16" height="12" fill="#cc4444" opacity="0.4" stroke="#cc4444" stroke-width="1.5"/>
+      <text x="550" y="138" text-anchor="start" font-size="7" font-weight="bold" fill="#cc4444">KW2</text>
+      <text x="550" y="148" text-anchor="start" font-size="6" fill="#cc4444">h=2150</text>
+    </svg>
+  </div>
+
+  <p><b>c) Tabela kratek wentylacyjnych:</b></p>
+
+  <table class="bom-table">
+    <thead>
+      <tr>
+        <th>Kratka</th>
+        <th>Typ</th>
+        <th class="wymiar">Wymiar</th>
+        <th>Sciana</th>
+        <th class="num">H od posadzki</th>
+        <th class="num">Przekroj czynny</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><b>KN1</b></td>
+        <td>nawiew</td>
+        <td class="wymiar">200 &times; 200&nbsp;mm</td>
+        <td>boczna lewa</td>
+        <td class="num">150&nbsp;mm</td>
+        <td class="num">0.04&nbsp;m&sup2;</td>
+      </tr>
+      <tr>
+        <td><b>KN2</b></td>
+        <td>nawiew</td>
+        <td class="wymiar">200 &times; 200&nbsp;mm</td>
+        <td>boczna prawa</td>
+        <td class="num">150&nbsp;mm</td>
+        <td class="num">0.04&nbsp;m&sup2;</td>
+      </tr>
+      <tr>
+        <td><b>KW1</b></td>
+        <td>wywiew</td>
+        <td class="wymiar">200 &times; 200&nbsp;mm</td>
+        <td>frontowa</td>
+        <td class="num">2350&nbsp;mm</td>
+        <td class="num">0.04&nbsp;m&sup2;</td>
+      </tr>
+      <tr>
+        <td><b>KW2</b></td>
+        <td>wywiew</td>
+        <td class="wymiar">200 &times; 200&nbsp;mm</td>
+        <td>tylna</td>
+        <td class="num">2150&nbsp;mm</td>
+        <td class="num">0.04&nbsp;m&sup2;</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr class="subtotal">
+        <td colspan="5" style="text-align:right;">Razem nawiew:</td>
+        <td class="num">0.08&nbsp;m&sup2;</td>
+      </tr>
+      <tr class="subtotal">
+        <td colspan="5" style="text-align:right;">Razem wywiew:</td>
+        <td class="num">0.08&nbsp;m&sup2;</td>
+      </tr>
+    </tfoot>
+  </table>
+
+  <!-- ============================================= -->
+  <!-- D.2. MONTAZ KRATEK                            -->
+  <!-- ============================================= -->
   <h3 id="sec-d2">D.2. Montaz kratek nawiewnych i wywiewnych</h3>
-  <p><i>Sekcja zostanie uzupelniona w planie 05-04.</i></p>
+
+  <p><b>Instrukcja montazu kratki wentylacyjnej (powtorz 4&times;):</b></p>
+
+  <div class="install-step">
+    <b>Krok 1.</b> <b>Odmierz lokalizacje</b> kratki na scianie wg tabeli D.1c
+    (KN1/KN2: h&nbsp;=&nbsp;150&nbsp;mm od posadzki; KW1: h&nbsp;=&nbsp;2350&nbsp;mm; KW2: h&nbsp;=&nbsp;2150&nbsp;mm).
+  </div>
+  <div class="install-step">
+    <b>Krok 2.</b> <b>Zaznacz obrys</b> 220&nbsp;&times;&nbsp;220&nbsp;mm (kratka 200&nbsp;mm + 10&nbsp;mm luz na strone).
+    Uzyj poziomnicy i olowka.
+  </div>
+  <div class="install-step">
+    <b>Krok 3.</b> <b>Wywierc otwory startowe</b> &empty;10&nbsp;mm w 4 naroznikach obrysu.
+    Wiertlo do metalu (blacha T-18 + ewentualnie profil za nia).
+  </div>
+  <div class="install-step">
+    <b>Krok 4.</b> <b>Wytnij otwor</b> nozycami do blachy lub szlifierka katowa (tarcza 1&nbsp;mm).
+    Prowadz ciecie miedzy otworami naroznikowymi. <b>REKAWICE OCHRONNE OBOWIAZKOWE.</b>
+  </div>
+  <div class="install-step">
+    <b>Krok 5.</b> <b>Obrobij krawedzie</b> pilnikiem plaskim -- usun zadziory, sladowo fazuj.
+    Pokryj obcieta krawedz farba antykorozyjna (grunt z Phase&nbsp;4).
+  </div>
+  <div class="install-step">
+    <b>Krok 6.</b> <b>Naloz silikon dekarski UV</b> (odporny na UV i wode) na obwodzie kratki
+    -- ciagly walek ~3&nbsp;mm. Nie uzywaj silikonu octanowego (koroduje stal).
+  </div>
+  <div class="install-step">
+    <b>Krok 7.</b> <b>Wloz kratke w otwor</b> i zamocuj 4 wkretami samowiercacymi 4.2&nbsp;&times;&nbsp;13&nbsp;mm
+    (z podkladka EPDM) w naroznikach. Dokrecaj rownomiernie (na krzyz).
+  </div>
+  <div class="install-step">
+    <b>Krok 8.</b> <b>Sprawdz siatke owadoszczelna</b> -- kratka musi miec wbudowana siatke
+    (oczko max 2&nbsp;mm). Jesli nie ma: dotnij siatke stalowa i zamocuj od wewnatrz.
+  </div>
+  <div class="install-step">
+    <b>Krok 9.</b> <b>Powtorz</b> kroki 1-8 dla kazdej z 4 kratek (KN1, KN2, KW1, KW2).
+    Calkowity czas montazu: ~30&nbsp;min/kratke.
+  </div>
+
+  <div class="tip-box">
+    <b>Zasada rozmieszczenia:</b> Nawiewy NISKO na scianach BOCZNYCH, wywieway WYSOKO na scianach SZCZYTOWYCH.
+    NIE montuj nawiewu i wywiewu na tej samej scianie -- przeplyw bedzie zwarty i nieefektywny.
+    Roznica wysokosci 2200&nbsp;mm zapewnia naturalny ciag (efekt kominowy).
+  </div>
+
+  <div class="qc-check">
+    <b>Kontrola jakosci -- test wentylacji:</b><br>
+    Zapal swieczke/zapalniczke przy kratce nawiewnej (KN1 lub KN2).
+    Plomien powinien wychylac sie DO WNETRZA garazu -- potwierdza wlot powietrza.
+    Przy kratce wywiewnej (KW1/KW2) plomien powinien wychylac sie NA ZEWNATRZ.
+    Brak ruchu plomienia = niedroznoscalbo za mala roznica wysokosci.
+  </div>
+
+  <!-- ============================================= -->
+  <!-- STOPKA DOKUMENTU                              -->
+  <!-- ============================================= -->
+  <hr style="margin-top: 20pt; border: none; border-top: 1pt solid #999;"/>
+  <p style="font-size: 7pt; color: #666; text-align: center; margin-top: 4pt;">
+    Dokument opracowany w ramach Projektu Garazu Stalowego 800&times;700&nbsp;cm -- Phase&nbsp;5: Poszycie, Bramy i Odwodnienie.<br>
+    Dane ilosciowe materialow -- patrz Phase&nbsp;3 (Zestawienie materialowe).
+    Konstrukcja stalowa -- patrz Phase&nbsp;4 (Konstrukcja stalowa i antykorozja).
+  </p>
 
 </body>
 </html>
