@@ -5,23 +5,23 @@
 See: .planning/PROJECT.md (updated 2026-02-06)
 
 **Core value:** Dokumentacja na tyle precyzyjna, aby majsterkowicz ze spawarka mogl samodzielnie wybudowac garaz od fundamentu po wykonczenie.
-**Current focus:** Phase 3 -- Zestawienie Materialowe (Phases 1-2 COMPLETE)
+**Current focus:** Phase 3 -- Zestawienie Materialowe (Phases 1-2 COMPLETE) -- PHASE COMPLETE
 
 ## Current Position
 
-Phase: 3 of 8 (Zestawienie Materialowe) -- In progress
-Plan: 4 of 5 in current phase
-Status: In progress
-Last activity: 2026-02-07 -- Completed 03-04-PLAN.md (Sekcja I: instalacje, wyposazenie i wykonczenie)
+Phase: 3 of 8 (Zestawienie Materialowe) -- Phase complete
+Plan: 5 of 5 in current phase
+Status: Phase complete
+Last activity: 2026-02-07 -- Completed 03-05-PLAN.md (Podsumowanie zbiorcze + weryfikacja)
 
-Progress: [████████████░░░░░░░░░░░░░░░░░░░] 39% (12/31)
+Progress: [█████████████░░░░░░░░░░░░░░░░░░] 42% (13/31)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 12
-- Average duration: 5.4 min
-- Total execution time: 65 min
+- Total plans completed: 13
+- Average duration: 5.2 min
+- Total execution time: 67 min
 
 **By Phase:**
 
@@ -29,11 +29,11 @@ Progress: [████████████░░░░░░░░░░░
 |-------|-------|-------|----------|
 | 1. Obliczenia | 3/3 | 13 min | 4.3 min |
 | 2. Rysunki Techniczne | 3/3 | 41 min | 13.7 min |
-| 3. Zestawienie Materialowe | 4/5 | 11 min | 2.8 min |
+| 3. Zestawienie Materialowe | 5/5 | 13 min | 2.6 min |
 
 **Recent Trend:**
-- Last 5 plans: 03-01 (3 min), 03-02 (3 min), 03-03 (2 min), 03-04 (3 min)
-- Trend: HTML BOM tables consistently fast (~2-3 min each)
+- Last 5 plans: 03-01 (3 min), 03-02 (3 min), 03-03 (2 min), 03-04 (3 min), 03-05 (2 min)
+- Trend: Phase 3 complete in 13 min total (5 plans, avg 2.6 min/plan)
 
 *Updated after each plan completion*
 
@@ -79,6 +79,9 @@ Recent decisions affecting current work:
 - [03-04]: Bramy reczne sprezynowe 3000x2200 (4250 zl/szt.) -- kable przygotowawcze pod przyszly naped
 - [03-04]: Instalacja elektryczna: 3x RCD 30mA, B16 (gniazdki/swiatlo), C16 (silowy CEE)
 - [03-04]: Sekcja I razem: ~137 kg, 13 345 PLN orientacyjnie
+- [03-05]: RAZEM materialy: 69 pozycji, ~52 428 kg, 41 396,10 PLN
+- [03-05]: Rezerwa budzetowa 12%: 4 967,53 PLN; razem z rezerwa: 46 363,63 PLN
+- [03-05]: Top 3 kategorie kosztowe: bramy (20,8%), blacha poszyciowa (19,9%), beton/kruszywo (19,8%)
 
 ### Pending Todos
 
@@ -92,6 +95,6 @@ None.
 
 ## Session Continuity
 
-Last session: 2026-02-07 11:24 UTC
-Stopped at: Completed 03-04-PLAN.md (Sekcja I: instalacje, wyposazenie i wykonczenie)
+Last session: 2026-02-07 11:29 UTC
+Stopped at: Completed 03-05-PLAN.md (Podsumowanie zbiorcze + weryfikacja) -- Phase 3 COMPLETE
 Resume file: None
