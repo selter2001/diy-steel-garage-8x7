@@ -1696,17 +1696,302 @@
     </ul>
   </div>
 
-  <!-- SEKCJA A.6 OBROBKI SCIENNE -->
-  <h3 id="sec-a6">A.6. Obrobki scienne</h3>
-  <p><i>Sekcja zostanie uzupelniona w planie 05-02.</i></p>
+  <!-- ============================================= -->
+  <!-- A.6. OBROBKI SCIENNE                          -->
+  <!-- ============================================= -->
+  <h3 id="sec-a6" class="section-break">A.6. Obrobki scienne</h3>
 
-  <!-- SEKCJA A.7 USZCZELNIENIA SCIENNE -->
+  <p>Obrobki scienne zamykaja narozniki budynku i otwory bramowe. Montaz <b>po</b> zamontowaniu blachy T-18 na scianach,
+  ale <b>przed</b> montazem prowadnic bram (obrobki bramowe musza byc pod prowadnicami).</p>
+
+  <!-- A.6a. Narozniki -->
+  <h3>A.6a. Obrobki narozne (4 szt.)</h3>
+
+  <div class="tip-box">
+    <b>BOM Phase 3:</b> 10.5 mb brutto (4 narozniki x ~2500 mm + naddatek).<br>
+    <b>Material:</b> Blacha stalowa powlekana 0.50 mm, profil L-ksztaltny 50+80 mm (noga krotsza na sciane boczna, dluzsza na sciane front/tyl).
+  </div>
+
+  <div class="seal-detail">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 200" width="370" height="195">
+      <!-- Title -->
+      <text x="190" y="15" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">Detal naroznika -- widok z gory (przekroj poziomy)</text>
+
+      <!-- Corner column (RHS profile) -->
+      <rect x="150" y="60" width="40" height="80" fill="#ccc" stroke="#666" stroke-width="1.5"/>
+      <text x="170" y="105" text-anchor="middle" font-size="7" fill="#666">slupek</text>
+
+      <!-- Wall panel left (T-18) -->
+      <rect x="60" y="65" width="90" height="3" fill="#77aadd" stroke="#5588bb" stroke-width="0.5"/>
+      <text x="105" y="60" text-anchor="middle" font-size="7" fill="#5588bb">T-18 (sciana boczna)</text>
+
+      <!-- Wall panel right (T-18) -->
+      <rect x="192" y="65" width="3" height="70" fill="#77aadd" stroke="#5588bb" stroke-width="0.5"/>
+      <text x="215" y="100" font-size="7" fill="#5588bb" transform="rotate(90,215,100)">T-18 (front/tyl)</text>
+
+      <!-- Corner flashing L-profile -->
+      <path d="M60,55 L60,45 L205,45 L205,135 L195,135 L195,55 L60,55" fill="none" stroke="#cc6600" stroke-width="2.5"/>
+      <text x="130" y="40" text-anchor="middle" font-size="7" fill="#cc6600" font-weight="bold">obrobka narozna L</text>
+
+      <!-- Dimension: 50mm leg -->
+      <line x1="60" y1="170" x2="150" y2="170" stroke="#888" stroke-width="0.5"/>
+      <line x1="60" y1="167" x2="60" y2="173" stroke="#888" stroke-width="0.5"/>
+      <line x1="150" y1="167" x2="150" y2="173" stroke="#888" stroke-width="0.5"/>
+      <text x="105" y="183" text-anchor="middle" font-size="7" fill="#888">noga 50 mm</text>
+
+      <!-- Dimension: 80mm leg -->
+      <line x1="250" y1="45" x2="250" y2="135" stroke="#888" stroke-width="0.5"/>
+      <line x1="247" y1="45" x2="253" y2="45" stroke="#888" stroke-width="0.5"/>
+      <line x1="247" y1="135" x2="253" y2="135" stroke="#888" stroke-width="0.5"/>
+      <text x="270" y="95" text-anchor="middle" font-size="7" fill="#888">noga 80 mm</text>
+
+      <!-- Screws -->
+      <circle cx="80" cy="50" r="2.5" fill="#000"/>
+      <circle cx="120" cy="50" r="2.5" fill="#000"/>
+      <circle cx="200" cy="65" r="2.5" fill="#000"/>
+      <circle cx="200" cy="100" r="2.5" fill="#000"/>
+      <text x="300" y="60" font-size="7" fill="#333">wkrety 4.8x35 EPDM</text>
+      <text x="300" y="72" font-size="7" fill="#333">co 300 mm pionowo</text>
+    </svg>
+  </div>
+
+  <p><b>Montaz naroznikow:</b></p>
+  <ul style="font-size:8pt; margin:2pt 0; padding-left:14pt;">
+    <li>4 narozniki budynku (2 x front + 2 x tyl).</li>
+    <li>Dlugosc kazdej obrobki: ~2500 mm (od gruntu do gornej krawedzi sciany).</li>
+    <li>Obrobka naklada sie <b>NA</b> blachy T-18 z obu stron naroznika.</li>
+    <li>Wkrety 4.8x35 EPDM co 300 mm w pionie, w obu nogach profilu L.</li>
+    <li>Uszczelnienie: tasma butylowa pod obrobka na calej dlugosci -- zapobiega przeciekom przy deszczu bocznm.</li>
+    <li>Zaklad pionowy (jesli naroznik z 2 czesci): min. 50 mm, gora na dol.</li>
+  </ul>
+
+  <!-- A.6b. Obrobki przy bramach -->
+  <h3>A.6b. Obrobki przy bramach (2 otwory)</h3>
+
+  <div class="tip-box">
+    <b>BOM Phase 3:</b> 10.9 mb brutto.<br>
+    <b>Na 1 brame:</b> 2 x boczna (2200 mm) + 1 x gorna (3000 mm) = 7400 mm.<br>
+    <b>Na 2 bramy:</b> 2 x 7400 = 14 800 mm netto &rarr; 10.9 mb brutto po odliczeniu wspolnego slupka SC i naddatku.<br>
+    <b>UWAGA:</b> Montaz obrobek bramowych <b>PRZED</b> montazem prowadnic bramy!
+  </div>
+
+  <p><b>Montaz obrobek bramowych:</b></p>
+  <ul style="font-size:8pt; margin:2pt 0; padding-left:14pt;">
+    <li><b>Obrobki boczne (oscieza):</b> profil L 50+30 mm, dlugosc 2200 mm. Noga 50 mm naklada sie na T-18,
+      noga 30 mm wchodzi w otwor bramowy (pod prowadnice bramy).</li>
+    <li><b>Obrobka gorna (nadproze):</b> profil L 50+40 mm, dlugosc 3000 mm. Noga 50 mm na T-18 nad brama (fragment F2/F3),
+      noga 40 mm w dol (zamyka gorny brzeg otworu).</li>
+    <li>Wkrety 4.8x35 EPDM co 300 mm.</li>
+    <li>Uszczelnienie: tasma butylowa pod obrobka na calej dlugosci.</li>
+    <li>Narozniki otworu bramowego (styk boczna-gorna): obrobka gorna naklada sie NA boczne -- woda splywa na dol, nie wnika w styk.</li>
+  </ul>
+
+  <div class="qc-check">
+    <b>QC -- kontrola obrobek sciennych:</b><br>
+    <ul style="margin:2pt 0; padding-left:14pt;">
+      <li>Sprawdz, czy obrobki narozne sa zamontowane na OBIE sciany (nie tylko jedna).</li>
+      <li>Sprawdz, czy obrobki bramowe sa zamontowane PRZED prowadnicami bramy.</li>
+      <li>Sprawdz, czy tasma butylowa jest pod KAZDA obrobka.</li>
+      <li>Sprawdz, czy wkrety sa co max 300 mm -- nadmierna odleglosc = odstawanie od wiatru.</li>
+    </ul>
+  </div>
+
+  <!-- ============================================= -->
+  <!-- A.7. USZCZELNIENIA SCIENNE                    -->
+  <!-- ============================================= -->
   <h3 id="sec-a7">A.7. Uszczelnienia scienne</h3>
-  <p><i>Sekcja zostanie uzupelniona w planie 05-02.</i></p>
 
-  <!-- SEKCJA A.8 PRZEPUSTY -->
-  <h3 id="sec-a8">A.8. Przepusty kablowe</h3>
-  <p><i>Sekcja zostanie uzupelniona w planie 05-02.</i></p>
+  <p>Uszczelnienia scienne zapewniaja szczelnosc poszycia na laczeniach blachy T-18 z konstrukcja, dachem i fundamentem.
+  Trzy typy uszczelek stosowanych na scianach:</p>
+
+  <!-- A.7a. Pianka T-18 -->
+  <h3>A.7a. Pianka uszczelniajaca profilowana T-18</h3>
+
+  <div class="tip-box">
+    <b>Zastosowanie:</b> gorna i dolna krawedz arkuszy T-18 -- zaslepka profilu (negatyw fali T-18).<br>
+    <b>Dlugosc:</b> ~1000 mm na arkusz. Gorna: zamyka profil pod obrobka frontowa/wiatrownica. Dolna: zamyka profil nad fundamentem (owady, gryzonie).
+  </div>
+
+  <div class="seal-detail">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 140" width="390" height="135">
+      <text x="200" y="14" text-anchor="middle" font-size="9" font-weight="bold" fill="#333">Przekroj: pianka T-18 na dolnej krawedzi sciany</text>
+
+      <!-- Foundation/base -->
+      <rect x="50" y="90" width="300" height="20" fill="#bbb" stroke="#888" stroke-width="1"/>
+      <text x="200" y="104" text-anchor="middle" font-size="7" fill="#555">listwa startowa / fundament</text>
+
+      <!-- T-18 profile (vertical, shown as cross-section at bottom) -->
+      <path d="M70,90 L70,50 M90,90 L90,50 M110,90 L110,50 M130,90 L130,50 M150,90 L150,50 M170,90 L170,50 M190,90 L190,50 M210,90 L210,50 M230,90 L230,50 M250,90 L250,50 M270,90 L270,50 M290,90 L290,50 M310,90 L310,50"
+        stroke="#77aadd" stroke-width="2" fill="none"/>
+      <text x="340" y="70" font-size="7" fill="#77aadd">T-18</text>
+
+      <!-- Foam seal at bottom -->
+      <rect x="68" y="85" width="246" height="6" fill="#f5a623" fill-opacity="0.6" stroke="#d4850a" stroke-width="1" rx="2"/>
+      <text x="340" y="92" font-size="7" fill="#d4850a">pianka T-18</text>
+
+      <!-- Arrow: blocks insects -->
+      <text x="200" y="128" text-anchor="middle" font-size="7" fill="#00a000">Blokuje owady, gryzonie, wdmuchiwanie wody</text>
+    </svg>
+  </div>
+
+  <!-- A.7b. Tasma butylowa -->
+  <h3>A.7b. Tasma butylowa na zakladach sciennych</h3>
+
+  <p style="font-size:8pt;">Tasma butylowa 15 mm w zakladach bocznych T-18 (identyczna zasada jak na dachu).
+  Sciany sa mniej narazone na przecieki niz dach (woda splywa w dol, nie stoi), wiec tasma butylowa na scianach jest
+  <b>ZALECANA</b> (nie obowiazkowa jak na dachu), ale zdecydowanie poprawia szczelnosc przy deszczu z wiatrem bocznym.</p>
+
+  <ul style="font-size:8pt; margin:2pt 0; padding-left:14pt;">
+    <li>Sciany boczne: 6 zakladow x ~2500 mm = ~15 mb tasmy per sciana = ~30 mb razem.</li>
+    <li>Sciana tylna: 7 zakladow x ~2400 mm = ~17 mb tasmy.</li>
+    <li>Front: minimalna ilosc zakladow (F1-F4 to male fragmenty) = ~5 mb tasmy.</li>
+    <li><b>Razem:</b> ~52 mb tasmy butylowej na sciany (zalecane).</li>
+  </ul>
+
+  <!-- A.7c. Uszczelnienie dach-sciana -->
+  <h3>A.7c. Uszczelnienie polaczenia dach--sciana (wiatrownica)</h3>
+
+  <p style="font-size:8pt;">Laczenie dachu T-35 ze sciana T-18 uszczelniane jest przez <b>wiatrownice</b> (opisana w A.3b)
+  z dodatkowa warstwa uszczelniajaca:</p>
+
+  <ul style="font-size:8pt; margin:2pt 0; padding-left:14pt;">
+    <li>Wiatrownica zakrywa styk dachu i sciany od zewnatrz.</li>
+    <li>Pod wiatrownice: tasma butylowa na calej dlugosci (2 x 7070 mm = 14.1 mb).</li>
+    <li>Od wewnatrz: pianka uszczelniajaca T-35 na okapie (A.4a) zamyka profil od dolu.</li>
+    <li>Na froncie: obrobka frontowa (A.3c) + pianka T-35 (A.4b) zamyka laczenie od przodu.</li>
+  </ul>
+
+  <div class="qc-check">
+    <b>QC -- kontrola uszczelek sciennych:</b><br>
+    <ul style="margin:2pt 0; padding-left:14pt;">
+      <li>Sprawdz, czy pianka T-18 jest na gornej I dolnej krawedzi KAZDEGO arkusza.</li>
+      <li>Sprawdz, czy tasma butylowa jest w zakladach (zalecana na scianach, obowiazkowa na dachu).</li>
+      <li>Sprawdz, czy wiatrownica pokrywa styk dach-sciana bez przerw.</li>
+      <li>Test wodny: polej woda z weza na sciane boczna (styk z dachem) -- nie powinno przeciekac do wewnatrz.</li>
+    </ul>
+  </div>
+
+  <!-- ============================================= -->
+  <!-- A.8. PRZEPUSTY KABLOWE                        -->
+  <!-- ============================================= -->
+  <h3 id="sec-a8">A.8. Przepusty kablowe PVC fi40</h3>
+
+  <p>Przepusty kablowe przygotowuja przejscia kabli przez sciany garazu -- glownie na potrzeby
+  przyszlych napedow bram i fotokomorek. Wykonywane <b>w trakcie montazu blachy T-18</b> (przed
+  zamontowaniem obrobek).</p>
+
+  <div class="danger-box">
+    <div class="danger-icon">WYKONAJ PRZEPUSTY TERAZ -- nie po montazu obrobek!</div>
+    <div class="danger-content">
+      Wiercenie otworow w blasze po zamontowaniu obrobek i bram jest utrudnione i ryzykowne
+      (uszkodzenie obrobek, prowadnic). Przepusty wykonaj PRZED obrobkami bramowymi.
+    </div>
+  </div>
+
+  <h3>A.8a. Lokalizacja przepustow (5 szt.)</h3>
+
+  <table class="screw-table">
+    <thead>
+      <tr>
+        <th>Nr</th>
+        <th>Lokalizacja</th>
+        <th>Kabel</th>
+        <th>Wysokosc</th>
+        <th>Cel</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>P1</td>
+        <td>Nadproze N1 (brama lewa), sciana frontowa, ~200 mm od S2</td>
+        <td>YDYp 3x1.5 mm&sup2;</td>
+        <td class="num">h = 2300 mm</td>
+        <td>Naped bramy lewej</td>
+      </tr>
+      <tr>
+        <td>P2</td>
+        <td>Nadproze N2 (brama prawa), sciana frontowa, ~200 mm od S3</td>
+        <td>YDYp 3x1.5 mm&sup2;</td>
+        <td class="num">h = 2300 mm</td>
+        <td>Naped bramy prawej</td>
+      </tr>
+      <tr>
+        <td>P3</td>
+        <td>Dolne oscieznica brama lewa, ~100 mm od S2, strona wewnetrzna</td>
+        <td>2x0.75 mm&sup2;</td>
+        <td class="num">h = 200 mm</td>
+        <td>Fotokomorka lewa</td>
+      </tr>
+      <tr>
+        <td>P4</td>
+        <td>Dolne oscieznica brama prawa, ~100 mm od S3, strona wewnetrzna</td>
+        <td>2x0.75 mm&sup2;</td>
+        <td class="num">h = 200 mm</td>
+        <td>Fotokomorka prawa</td>
+      </tr>
+      <tr>
+        <td>P5</td>
+        <td>Sciana tylna, ~200 mm od S10, h=500 mm</td>
+        <td>YDYp 5x2.5 mm&sup2;</td>
+        <td class="num">h = 500 mm</td>
+        <td>Zasilanie z rozdzielni zewn.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3>A.8b. Wykonanie przepustu -- krok po kroku</h3>
+
+  <div class="install-step">
+    <b>Krok 1.</b> Oznacz lokalizacje przepustu na blasze T-18 (wg tabeli powyzej). Uzywaj markera i poziomnicy.
+  </div>
+  <div class="install-step">
+    <b>Krok 2.</b> Wywierc otwor pilotowy fi6 mm wiertlem do metalu (obroty: ~1500 obr/min, chlodzenie olejem).
+  </div>
+  <div class="install-step">
+    <b>Krok 3.</b> Powieksz otwor wiertlem stopniowym (step drill) do <b>fi50 mm</b> -- nadmiar 10 mm na tuleje PVC i uszczelnienie.
+  </div>
+  <div class="install-step">
+    <b>Krok 4.</b> Ogracz krawedzie otworu papierem sciernym P120 -- usun zadziory, zabezpiecz przed korozja spray cynkowym.
+  </div>
+  <div class="install-step">
+    <b>Krok 5.</b> Wloz tuleje PVC fi40 mm (dlugosc: grubosc sciany + 30 mm z kazdej strony, typowo ~100 mm).
+    Tuleja wystaje po obu stronach blachy.
+  </div>
+  <div class="install-step">
+    <b>Krok 6.</b> Uszczelnij tuleje silikonem sanitarnym (bezbarwnym) wokol obu koncoow -- pelna szczelnosc.
+  </div>
+  <div class="install-step">
+    <b>Krok 7.</b> Przeclagnij kabel przez tuleje. Zostaw zapas: <b>2 m</b> dla napedow (YDYp 3x1.5), <b>1 m</b> dla fotokomorek (2x0.75).
+  </div>
+  <div class="install-step">
+    <b>Krok 8.</b> Zamontuj puszke laczeniowa IP44 na koncu kabla od strony zewnetrznej. Zabezpiecz kabel przed wilgocia.
+  </div>
+  <div class="install-step">
+    <b>Krok 9.</b> Oznacz kabel tasmami opisowymi: <b>"NAPED BRAMA L"</b>, <b>"NAPED BRAMA P"</b>, <b>"FOTO L"</b>, <b>"FOTO P"</b>, <b>"ZASILANIE GLOW."</b>
+  </div>
+  <div class="install-step">
+    <b>Krok 10.</b> Zwiaz zapas kabla opaska zaciskowa i zawies na haku/slupie w poblizu przepustu -- kabel nie moze zwisac swobodnie.
+  </div>
+
+  <div class="tip-box">
+    <b>Specyfikacja kabli:</b><br>
+    <ul style="margin:2pt 0; padding-left:14pt;">
+      <li><b>Naped bram:</b> YDYp 3x1.5 mm&sup2; (zasilanie 230V, max 10A). Dlugosc od rozdzielni do nadproza: mierz indywidualnie + 2 m zapasu.</li>
+      <li><b>Fotokomorki:</b> 2x0.75 mm&sup2; (sygnal niskiego napiecia). Dlugosc: od nadproza do dolu oscieza + 1 m zapasu.</li>
+      <li><b>Zasilanie glowne:</b> YDYp 5x2.5 mm&sup2; (3-fazowe z rozdzielni zewnetrznej). Dlugosc: wg trasy + 2 m zapasu.</li>
+    </ul>
+  </div>
+
+  <div class="qc-check">
+    <b>QC -- kontrola przepustow kablowych:</b><br>
+    <ul style="margin:2pt 0; padding-left:14pt;">
+      <li>Sprawdz, czy KAZDY przepust jest uszczelniony silikonem z obu stron.</li>
+      <li>Sprawdz, czy puszki IP44 sa zamontowane na koncach kabli od strony zewnetrznej.</li>
+      <li>Sprawdz, czy kable maja zapas (2 m naped, 1 m foto).</li>
+      <li>Sprawdz, czy kable sa oznaczone tasmami opisowymi.</li>
+      <li>Test wodny: polej woda na przepust od zewnatrz -- nie powinno przeciekac do wewnatrz.</li>
+    </ul>
+  </div>
 
   <!-- ============================================= -->
   <!-- B. BRAMY SEGMENTOWE SPREZYNOWE                -->
