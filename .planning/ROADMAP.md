@@ -86,13 +86,13 @@ Plans:
   3. Parametry spawania MIG/MAG sa podane (napiecie, predkosc drutu, srednica drutu, gaz oslonowy) dla kazdej grubosci scianki
   4. Procedura antykorozyjna opisuje 4 kroki (czyszczenie, grunt, 2x emalia) z grubosciami warstw DFT i czasami schnniecia
   5. Oznaczono ktore elementy malowac PRZED montazem (prefabrykaty) a ktore retuszowac PO montazu (spoiny montazowe)
-**Plans**: TBD
+**Plans**: 4 plans in 4 waves
 
 Plans:
-- [ ] 04-01: Lista ciec i numeracja elementow stalowych
-- [ ] 04-02: Opis prefabrykacji ram sciennych FA1-FA6 z parametrami spawania
-- [ ] 04-03: Prefabrykacja belek dachowych i platew
-- [ ] 04-04: Procedura antykorozyjna -- czyszczenie, gruntowanie, malowanie
+- [ ] 04-01-PLAN.md — Szkielet HTML + tabela parametrow spawania + ramy FA1 i FA2 (Wave 1)
+- [ ] 04-02-PLAN.md — Ramy FA6, FA4, FA5 -- sciana tylna i sciany boczne ze stezeniami X (Wave 2)
+- [ ] 04-03-PLAN.md — Rama bram FA3 + belki dachowe BD1-BD3 + platwie P1-P7 (Wave 3)
+- [ ] 04-04-PLAN.md — Tabela zbiorcza ciec + procedura antykorozyjna + plan malowania (Wave 4)
 
 ### Phase 5: Poszycie, Bramy i Odwodnienie
 **Goal**: Dokumentacja opisuje montaz poszycia, bram i systemu odwodnienia -- czytelnik wie jak zamknac konstrukcje i odprowadzic wode
@@ -176,7 +176,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8
 | 1. Obliczenia Obciazen | 3/3 | Complete | 2026-02-06 |
 | 2. Rysunki Techniczne | 3/3 | Complete | 2026-02-06 |
 | 3. Zestawienie Materialowe | 5/5 | Complete | 2026-02-07 |
-| 4. Konstrukcja Stalowa | 0/4 | Not started | - |
+| 4. Konstrukcja Stalowa | 0/4 | Planned | - |
 | 5. Poszycie i Bramy | 0/4 | Not started | - |
 | 6. Instalacje Elektryczne | 0/4 | Not started | - |
 | 7. Instrukcja Step-by-Step | 0/5 | Not started | - |
@@ -184,4 +184,4 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8
 
 ---
 *Roadmap created: 2026-02-06*
-*Last updated: 2026-02-07 (Phase 3 complete)*
+*Last updated: 2026-02-07 (Phase 4 planned)*
