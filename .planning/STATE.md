@@ -10,18 +10,18 @@ See: .planning/PROJECT.md (updated 2026-02-06)
 ## Current Position
 
 Phase: 3 of 8 (Zestawienie Materialowe) -- In progress
-Plan: 2 of 5 in current phase
+Plan: 3 of 5 in current phase
 Status: In progress
-Last activity: 2026-02-07 -- Completed 03-02-PLAN.md (Sekcja K: konstrukcja stalowa + plan rozkroju)
+Last activity: 2026-02-07 -- Completed 03-03-PLAN.md (Sekcja P: poszycie, obrobki blacharskie, elementy zlaczne)
 
-Progress: [██████████░░░░░░░░░░░░░░░░░░░░░] 32% (10/31)
+Progress: [███████████░░░░░░░░░░░░░░░░░░░░] 35% (11/31)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 10
-- Average duration: 6.0 min
-- Total execution time: 60 min
+- Total plans completed: 11
+- Average duration: 5.6 min
+- Total execution time: 62 min
 
 **By Phase:**
 
@@ -29,11 +29,11 @@ Progress: [██████████░░░░░░░░░░░░░
 |-------|-------|-------|----------|
 | 1. Obliczenia | 3/3 | 13 min | 4.3 min |
 | 2. Rysunki Techniczne | 3/3 | 41 min | 13.7 min |
-| 3. Zestawienie Materialowe | 2/5 | 6 min | 3.0 min |
+| 3. Zestawienie Materialowe | 3/5 | 8 min | 2.7 min |
 
 **Recent Trend:**
-- Last 5 plans: 02-02 (7 min), 02-03 (25 min), 03-01 (3 min), 03-02 (3 min)
-- Trend: HTML BOM tables consistently fast (~3 min each)
+- Last 5 plans: 02-03 (25 min), 03-01 (3 min), 03-02 (3 min), 03-03 (2 min)
+- Trend: HTML BOM tables consistently fast (~2-3 min each)
 
 *Updated after each plan completion*
 
@@ -71,6 +71,10 @@ Recent decisions affecting current work:
 - [03-02]: Sekcja K razem: ~1318 kg stali, 5311 PLN orientacyjnie
 - [03-02]: 47 profili handlowych 6m do zamowienia (FFD cutting plan)
 - [03-02]: Profile >6m (belki dachowe 7m, platwie 8m) wymagaja laczenia z odcinkow 6m
+- [03-03]: T-35 dach: 8 ark. netto (szer. uzyt. 1000mm), 9 brutto (+10%); T-18 sciany: 61.9 m2 netto, 68.1 brutto (+10%)
+- [03-03]: Wkrety EPDM rozdzielone: dachowe 5.5x35 (290 szt.) + scienne 4.8x35 (805 szt.) = 1095 brutto
+- [03-03]: Obrobki blacharskie: okapnik 23.3mb + wiatrownica 14.9mb + narozniki 10.5mb + bramy 10.9mb = 59.6 mb brutto
+- [03-03]: Sekcja P razem: ~581 kg, 10 206 PLN orientacyjnie
 
 ### Pending Todos
 
@@ -84,6 +88,6 @@ None.
 
 ## Session Continuity
 
-Last session: 2026-02-07 11:11 UTC
-Stopped at: Completed 03-02-PLAN.md (Sekcja K: konstrukcja stalowa + plan rozkroju)
+Last session: 2026-02-07 11:15 UTC
+Stopped at: Completed 03-03-PLAN.md (Sekcja P: poszycie, obrobki blacharskie, elementy zlaczne)
 Resume file: None
