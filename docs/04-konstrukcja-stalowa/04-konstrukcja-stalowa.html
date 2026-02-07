@@ -518,7 +518,464 @@
   <!-- ============================================= -->
   <!-- 2. FA1: SCIANA FRONTOWA LEWA (S1 + rygle)     -->
   <!-- ============================================= -->
-  <!-- FA1 i FA2 sa dodawane w Task 2 -->
+  <h2 id="fa1" class="section-break">2. FA1: Sciana frontowa lewa (S1 + rygle)</h2>
+
+  <p>FA1 to pol-rama sciany frontowej lewej. Sklada sie z jednego slupa naroznego S1 oraz trzech rygli
+  poziomych i jednego zastrzalu. Drugi slup (S2) nalezy do ramy bram FA3 -- polaczenie FA1 z FA3
+  nastapi na budowie (patrz Rozdzial 7, Instrukcja montazu, Phase 7).</p>
+
+  <!-- FA1: Tabela numeracji -->
+  <h3>2.1. Numeracja elementow FA1</h3>
+  <table class="naming-table">
+    <thead>
+      <tr><th>ID w ramie</th><th>ID globalne</th><th>Opis</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>FA1-S1</td><td>S1</td><td>Slup narozny frontowy lewy</td></tr>
+      <tr><td>FA1-R1</td><td>&mdash;</td><td>Rygiel dolny (h=800 mm)</td></tr>
+      <tr><td>FA1-R2</td><td>&mdash;</td><td>Rygiel srodkowy (h=1600 mm)</td></tr>
+      <tr><td>FA1-R3</td><td>&mdash;</td><td>Rygiel gorny (h=2400 mm)</td></tr>
+      <tr><td>FA1-Z1</td><td>&mdash;</td><td>Zastrzal narozny ~45&deg;</td></tr>
+    </tbody>
+  </table>
+
+  <!-- FA1: Lista ciec -->
+  <h3>2.2. Lista ciec FA1</h3>
+  <table class="cutting-table">
+    <thead>
+      <tr>
+        <th>Lp.</th>
+        <th>ID</th>
+        <th>Profil</th>
+        <th>Dl. netto [mm]</th>
+        <th>Naddatek [mm]</th>
+        <th>Dl. ciecia [mm]</th>
+        <th>Uwagi</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="num">1</td>
+        <td>FA1-S1</td>
+        <td>SHS 80&times;80&times;3</td>
+        <td class="num">2600</td>
+        <td class="num">0</td>
+        <td class="num">2600</td>
+        <td class="uwagi">Slup narozny h=2600 mm</td>
+      </tr>
+      <tr>
+        <td class="num">2</td>
+        <td>FA1-R1</td>
+        <td>RHS 100&times;50&times;3</td>
+        <td class="num">790</td>
+        <td class="num">0</td>
+        <td class="num">790</td>
+        <td class="uwagi">Swiatlo S1-S2: 870&minus;80/2&minus;80/2 = 790 mm</td>
+      </tr>
+      <tr>
+        <td class="num">3</td>
+        <td>FA1-R2</td>
+        <td>RHS 100&times;50&times;3</td>
+        <td class="num">790</td>
+        <td class="num">0</td>
+        <td class="num">790</td>
+        <td class="uwagi"></td>
+      </tr>
+      <tr>
+        <td class="num">4</td>
+        <td>FA1-R3</td>
+        <td>RHS 100&times;50&times;3</td>
+        <td class="num">790</td>
+        <td class="num">0</td>
+        <td class="num">790</td>
+        <td class="uwagi"></td>
+      </tr>
+      <tr>
+        <td class="num">5</td>
+        <td>FA1-Z1</td>
+        <td>SHS 60&times;60&times;3</td>
+        <td class="num">600</td>
+        <td class="num">0</td>
+        <td class="num">600</td>
+        <td class="uwagi">Zastrzal ~45&deg; w gornym narozu</td>
+      </tr>
+    </tbody>
+  </table>
+  <p style="font-size:7pt; color:#555;">Naddatek = 0 mm: spoiny pachwinowe dostawne (bez szczeliny korzenia). Dl. netto = dl. ciecia.</p>
+
+  <!-- FA1: Szkic SVG -->
+  <h3>2.3. Szkic montazowy FA1</h3>
+  <div class="frame-svg">
+    <svg viewBox="0 0 500 350" xmlns="http://www.w3.org/2000/svg" style="font-family:Arial,sans-serif; font-size:10px;">
+      <!-- Tlo -->
+      <rect x="0" y="0" width="500" height="350" fill="#fff" stroke="none"/>
+
+      <!-- Slup S1 (lewy, gruby) -->
+      <rect x="60" y="20" width="12" height="280" fill="#333" stroke="#000" stroke-width="1"/>
+      <text x="40" y="160" text-anchor="middle" font-size="9" font-weight="bold" transform="rotate(-90,40,160)">FA1-S1 (SHS 80x80x3)</text>
+
+      <!-- Prawa krawedz = polaczenie z FA3 (S2), linia przerywana -->
+      <line x1="320" y1="20" x2="320" y2="300" stroke="#000" stroke-width="1.5" stroke-dasharray="8,4"/>
+      <text x="340" y="160" font-size="8" fill="#666">&rarr; FA3 (S2)</text>
+      <text x="340" y="172" font-size="7" fill="#888">polaczenie na budowie</text>
+
+      <!-- Rygiel R1 (h=800mm -> y=20+(2600-800)/2600*280 = 20+194 = 214) -->
+      <!-- Przeliczenie: 0mm->y=300, 2600mm->y=20. y = 300 - (h/2600)*280 -->
+      <!-- R1 h=800: y = 300 - (800/2600)*280 = 300 - 86.2 = 213.8 -->
+      <rect x="72" y="211" width="248" height="6" fill="#666" stroke="#000" stroke-width="0.5"/>
+      <text x="196" y="226" text-anchor="middle" font-size="8">FA1-R1 (h=800)</text>
+
+      <!-- Rygiel R2 (h=1600): y = 300 - (1600/2600)*280 = 300 - 172.3 = 127.7 -->
+      <rect x="72" y="125" width="248" height="6" fill="#666" stroke="#000" stroke-width="0.5"/>
+      <text x="196" y="140" text-anchor="middle" font-size="8">FA1-R2 (h=1600)</text>
+
+      <!-- Rygiel R3 (h=2400): y = 300 - (2400/2600)*280 = 300 - 258.5 = 41.5 -->
+      <rect x="72" y="39" width="248" height="6" fill="#666" stroke="#000" stroke-width="0.5"/>
+      <text x="196" y="54" text-anchor="middle" font-size="8">FA1-R3 (h=2400)</text>
+
+      <!-- Zastrzal Z1 (gorny naroznik, od slupa gora do R3) -->
+      <line x1="72" y1="44" x2="130" y2="20" stroke="#c00" stroke-width="2"/>
+      <text x="85" y="16" font-size="8" fill="#c00">FA1-Z1</text>
+
+      <!-- Wymiarowanie: szerokosc 790mm -->
+      <line x1="66" y1="310" x2="320" y2="310" stroke="#000" stroke-width="0.5"/>
+      <line x1="66" y1="306" x2="66" y2="314" stroke="#000" stroke-width="0.5"/>
+      <line x1="320" y1="306" x2="320" y2="314" stroke="#000" stroke-width="0.5"/>
+      <text x="193" y="323" text-anchor="middle" font-size="9" font-weight="bold">790 mm</text>
+
+      <!-- Wymiarowanie: wysokosc 2600mm -->
+      <line x1="440" y1="20" x2="440" y2="300" stroke="#000" stroke-width="0.5"/>
+      <line x1="436" y1="20" x2="444" y2="20" stroke="#000" stroke-width="0.5"/>
+      <line x1="436" y1="300" x2="444" y2="300" stroke="#000" stroke-width="0.5"/>
+      <text x="460" y="165" text-anchor="middle" font-size="9" font-weight="bold" transform="rotate(90,460,165)">2600 mm</text>
+
+      <!-- Wymiarowanie: pozycje rygli po lewej -->
+      <line x1="30" y1="300" x2="30" y2="214" stroke="#999" stroke-width="0.3"/>
+      <text x="28" y="260" text-anchor="end" font-size="7" fill="#666">800</text>
+      <line x1="30" y1="214" x2="30" y2="128" stroke="#999" stroke-width="0.3"/>
+      <text x="28" y="174" text-anchor="end" font-size="7" fill="#666">800</text>
+      <line x1="30" y1="128" x2="30" y2="42" stroke="#999" stroke-width="0.3"/>
+      <text x="28" y="88" text-anchor="end" font-size="7" fill="#666">800</text>
+
+      <!-- Stopa slupa (podpora) -->
+      <line x1="50" y1="300" x2="82" y2="300" stroke="#000" stroke-width="2"/>
+      <line x1="50" y1="303" x2="82" y2="303" stroke="#000" stroke-width="0.5"/>
+    </svg>
+  </div>
+
+  <!-- FA1: Lista narzedzi -->
+  <div class="tool-list">
+    <b>Potrzebujesz:</b> katownik magnetyczny 90&deg; (1 szt.), svorki srubowe (2 szt.),
+    poziomica 60 cm, tasma miernicza 5 m, szlifierka katowa z tarcza lamelkowa P60,
+    spawarka MIG z drutem SG2 &empty; 0.8 mm
+  </div>
+
+  <!-- FA1: Instrukcja montazu -->
+  <h3>2.4. Instrukcja montazu FA1</h3>
+
+  <div class="step"><b>Krok 1.</b> Przytnij wszystkie 5 elementow wg listy ciec (Tabela 2.2). Oznacz kazdy element
+  markerem: ID i dlugosci. Sprawdz dlugosci tasma -- tolerancja &plusmn;1 mm.</div>
+
+  <div class="step"><b>Krok 2.</b> Oszlifuj konce profili tarcza lamelkowa P60 -- usun zadziory i zendre walcownicza
+  na 20 mm od kazdego konca (strefa spoiny).</div>
+
+  <div class="qc-check">
+    <b>Kontrola QC-1:</b> Sprawdz dlugosci po cieniu: FA1-S1 = 2600 mm, FA1-R1/R2/R3 = 790 mm, FA1-Z1 = 600 mm.
+    Tolerancja &plusmn;1 mm. Wszystkie konce oczyszczone z zendry.
+  </div>
+
+  <div class="step"><b>Krok 3.</b> Poloz slup FA1-S1 na plaskiej powierzchni (stol spawalniczy lub 2 kozly
+  z profila). Sprawdz prostolinijowosc -- slup musi lezec plasko na calej dlugosci.</div>
+
+  <div class="step"><b>Krok 4.</b> Odmierz na slupie pozycje rygli: 800 mm, 1600 mm, 2400 mm od dolnej krawedzi.
+  Zaznacz linie olowkiem/markerem na obu widocznych bokach slupa.</div>
+
+  <div class="step"><b>Krok 5.</b> Przyloż rygiel FA1-R1 (790 mm) do slupa na wysokosci 800 mm. Os rygla
+  (100 mm) pionowo, os (50 mm) poziomo -- rygiel stoi na "100 mm wysokosci". Ustaw katownikiem
+  magnetycznym kat 90&deg; miedzy slupem a ryglem. Podloż pod wolny koniec rygla podkladke
+  (np. odcinek profila), aby rygiel lezal poziomo.</div>
+
+  <div class="step"><b>Krok 6.</b> Sczepka rygiel FA1-R1 do slupa: 2 punkty sczepne (gora i dol polaczenia),
+  kazdy ~10 mm dlugosci. Parametry sczepki: napiecie i podawanie jak w Tabeli 1.1 (3 mm / CO<sub>2</sub>).</div>
+
+  <div class="tip-box">
+    <b>Wskazowka:</b> Sczepki robia sie na niższych parametrach niż spoina właściwa -- zmniejsz
+    podawanie drutu o 0.5 m/min. Sczepka ma tylko trzymac element w pozycji, nie musi byc pelna spoina.
+  </div>
+
+  <div class="step"><b>Krok 7.</b> Powtorz kroki 5-6 dla rygli FA1-R2 (h=1600 mm) i FA1-R3 (h=2400 mm).
+  Po kazdym ryglu sprawdz katownikiem 90&deg; i zmierz odleglosc miedzy ryglami (powinna byc 800 mm
+  miedzy osiami).</div>
+
+  <div class="qc-check">
+    <b>Kontrola QC-2:</b> Wszystkie 3 rygle sczepione. Sprawdz: (a) katy 90&deg; katownikiem, (b) rozstawy
+    800 mm miedzy osiami rygli, (c) wolne konce rygli leza w jednej linii (przyloż dlugi profil lub
+    sznurek). Jesli cos jest krzywo -- odetnij sczepke szlifierka i powtorz.
+  </div>
+
+  <div class="step"><b>Krok 8.</b> Ustaw zastrzal FA1-Z1 (600 mm) diagonalnie w gornym narozu: jeden koniec
+  przy gorze slupa FA1-S1 (tuż pod ryglem FA1-R3), drugi koniec na ryglu FA1-R3 (~400 mm
+  od slupa). Kat ~45&deg;. Sczep w 2 punktach.</div>
+
+  <div class="step"><b>Krok 9.</b> Sprawdz calosc przed spawaniem wlasciwym: wszystkie wymiary, katy, plaskość.
+  Rama musi lezec plasko -- jesli sie "srubuję", poluz jedna sczepke i skoryguj.</div>
+
+  <div class="step"><b>Krok 10.</b> Spawaj spoiny wlasciwe -- pachwinowe a=3-4 mm (patrz Tabela 1.1, profile 3 mm).
+  Kolejnosc spawania: najpierw rygle (od srodkowego R2, potem R1, potem R3), na koncu zastrzal Z1.
+  Spawaj naprzemiennie: lewa strona rygla, prawa strona rygla -- minimalizujesz odksztalcenia termiczne.</div>
+
+  <div class="tip-box">
+    <b>Wskazowka:</b> Spawaj "od srodka na zewnatrz" -- zaczynaj od rygla srodkowego i idz naprzemiennie
+    w gore/w dol. To zmniejsza napreženia spawalnicze i wypaczenia ramy.
+  </div>
+
+  <div class="step"><b>Krok 11.</b> Po ostygnięciu (~15 min): oczyszcz spoiny -- usun odpryski mlotkiem/dlutkiem
+  i przeszlifuj szlifierka z tarcza lamelkowa P60. Nie usuwaj nadmiernie materialu spoiny.</div>
+
+  <div class="step"><b>Krok 12.</b> Kontrola koncowa: zmierz przekatne ramy (narożnik S1-dol do konca R3-gora
+  i narożnik S1-gora do konca R1-dol). Różnica przekatnych &le; 3 mm = OK.</div>
+
+  <div class="qc-check">
+    <b>Kontrola QC-3 (koncowa FA1):</b>
+    <ul style="margin:2pt 0 0 14pt;">
+      <li>Dlugosci: slup 2600 mm, rygle 790 mm, zastrzal 600 mm (&plusmn;1 mm)</li>
+      <li>Katy slup-rygiel: 90&deg; (&plusmn;1&deg;)</li>
+      <li>Rozstaw rygli: 800 mm miedzy osiami (&plusmn;2 mm)</li>
+      <li>Przekatne: roznica &le; 3 mm</li>
+      <li>Spoiny: brak porow, brak podciec, rownomierna linia wtopienia</li>
+      <li>Wolne konce rygli (strona FA3): w jednej linii, gotowe do polaczenia z S2</li>
+    </ul>
+  </div>
+
+  <!-- ============================================= -->
+  <!-- 3. FA2: SCIANA FRONTOWA PRAWA (S4 + rygle)    -->
+  <!-- ============================================= -->
+  <h2 id="fa2" class="section-break">3. FA2: Sciana frontowa prawa (S4 + rygle)</h2>
+
+  <p>FA2 to lustrzane odbicie FA1 -- pol-rama sciany frontowej prawej. Sklada sie ze slupa naroznego S4
+  oraz trzech rygli i jednego zastrzalu. Drugi slup (S3) nalezy do ramy bram FA3. Polaczenie FA2 z FA3
+  nastapi na budowie (patrz Rozdzial 7, Instrukcja montazu, Phase 7).</p>
+
+  <!-- FA2: Tabela numeracji -->
+  <h3>3.1. Numeracja elementow FA2</h3>
+  <table class="naming-table">
+    <thead>
+      <tr><th>ID w ramie</th><th>ID globalne</th><th>Opis</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>FA2-S4</td><td>S4</td><td>Slup narozny frontowy prawy</td></tr>
+      <tr><td>FA2-R1</td><td>&mdash;</td><td>Rygiel dolny (h=800 mm)</td></tr>
+      <tr><td>FA2-R2</td><td>&mdash;</td><td>Rygiel srodkowy (h=1600 mm)</td></tr>
+      <tr><td>FA2-R3</td><td>&mdash;</td><td>Rygiel gorny (h=2400 mm)</td></tr>
+      <tr><td>FA2-Z2</td><td>&mdash;</td><td>Zastrzal narozny ~45&deg;</td></tr>
+    </tbody>
+  </table>
+
+  <!-- FA2: Lista ciec -->
+  <h3>3.2. Lista ciec FA2</h3>
+  <table class="cutting-table">
+    <thead>
+      <tr>
+        <th>Lp.</th>
+        <th>ID</th>
+        <th>Profil</th>
+        <th>Dl. netto [mm]</th>
+        <th>Naddatek [mm]</th>
+        <th>Dl. ciecia [mm]</th>
+        <th>Uwagi</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="num">1</td>
+        <td>FA2-S4</td>
+        <td>SHS 80&times;80&times;3</td>
+        <td class="num">2600</td>
+        <td class="num">0</td>
+        <td class="num">2600</td>
+        <td class="uwagi">Slup narozny h=2600 mm</td>
+      </tr>
+      <tr>
+        <td class="num">2</td>
+        <td>FA2-R1</td>
+        <td>RHS 100&times;50&times;3</td>
+        <td class="num">790</td>
+        <td class="num">0</td>
+        <td class="num">790</td>
+        <td class="uwagi">Swiatlo S3-S4: 870&minus;80/2&minus;80/2 = 790 mm</td>
+      </tr>
+      <tr>
+        <td class="num">3</td>
+        <td>FA2-R2</td>
+        <td>RHS 100&times;50&times;3</td>
+        <td class="num">790</td>
+        <td class="num">0</td>
+        <td class="num">790</td>
+        <td class="uwagi"></td>
+      </tr>
+      <tr>
+        <td class="num">4</td>
+        <td>FA2-R3</td>
+        <td>RHS 100&times;50&times;3</td>
+        <td class="num">790</td>
+        <td class="num">0</td>
+        <td class="num">790</td>
+        <td class="uwagi"></td>
+      </tr>
+      <tr>
+        <td class="num">5</td>
+        <td>FA2-Z2</td>
+        <td>SHS 60&times;60&times;3</td>
+        <td class="num">600</td>
+        <td class="num">0</td>
+        <td class="num">600</td>
+        <td class="uwagi">Zastrzal ~45&deg; w gornym narozu</td>
+      </tr>
+    </tbody>
+  </table>
+  <p style="font-size:7pt; color:#555;">Naddatek = 0 mm: spoiny pachwinowe dostawne (bez szczeliny korzenia). Dl. netto = dl. ciecia.</p>
+
+  <!-- FA2: Szkic SVG (lustrzane odbicie FA1) -->
+  <h3>3.3. Szkic montazowy FA2</h3>
+  <div class="frame-svg">
+    <svg viewBox="0 0 500 350" xmlns="http://www.w3.org/2000/svg" style="font-family:Arial,sans-serif; font-size:10px;">
+      <!-- Tlo -->
+      <rect x="0" y="0" width="500" height="350" fill="#fff" stroke="none"/>
+
+      <!-- Lewa krawedz = polaczenie z FA3 (S3), linia przerywana -->
+      <line x1="180" y1="20" x2="180" y2="300" stroke="#000" stroke-width="1.5" stroke-dasharray="8,4"/>
+      <text x="140" y="160" font-size="8" fill="#666" text-anchor="end">FA3 (S3) &larr;</text>
+      <text x="140" y="172" font-size="7" fill="#888" text-anchor="end">polaczenie na budowie</text>
+
+      <!-- Slup S4 (prawy, gruby) -->
+      <rect x="428" y="20" width="12" height="280" fill="#333" stroke="#000" stroke-width="1"/>
+      <text x="460" y="160" text-anchor="middle" font-size="9" font-weight="bold" transform="rotate(90,460,160)">FA2-S4 (SHS 80x80x3)</text>
+
+      <!-- Rygiel R1 (h=800): y = 214 -->
+      <rect x="180" y="211" width="248" height="6" fill="#666" stroke="#000" stroke-width="0.5"/>
+      <text x="304" y="226" text-anchor="middle" font-size="8">FA2-R1 (h=800)</text>
+
+      <!-- Rygiel R2 (h=1600): y = 128 -->
+      <rect x="180" y="125" width="248" height="6" fill="#666" stroke="#000" stroke-width="0.5"/>
+      <text x="304" y="140" text-anchor="middle" font-size="8">FA2-R2 (h=1600)</text>
+
+      <!-- Rygiel R3 (h=2400): y = 42 -->
+      <rect x="180" y="39" width="248" height="6" fill="#666" stroke="#000" stroke-width="0.5"/>
+      <text x="304" y="54" text-anchor="middle" font-size="8">FA2-R3 (h=2400)</text>
+
+      <!-- Zastrzal Z2 (gorny naroznik prawy, lustrzane odbicie Z1) -->
+      <line x1="428" y1="44" x2="370" y2="20" stroke="#c00" stroke-width="2"/>
+      <text x="400" y="16" font-size="8" fill="#c00">FA2-Z2</text>
+
+      <!-- Wymiarowanie: szerokosc 790mm -->
+      <line x1="180" y1="310" x2="434" y2="310" stroke="#000" stroke-width="0.5"/>
+      <line x1="180" y1="306" x2="180" y2="314" stroke="#000" stroke-width="0.5"/>
+      <line x1="434" y1="306" x2="434" y2="314" stroke="#000" stroke-width="0.5"/>
+      <text x="307" y="323" text-anchor="middle" font-size="9" font-weight="bold">790 mm</text>
+
+      <!-- Wymiarowanie: wysokosc 2600mm -->
+      <line x1="40" y1="20" x2="40" y2="300" stroke="#000" stroke-width="0.5"/>
+      <line x1="36" y1="20" x2="44" y2="20" stroke="#000" stroke-width="0.5"/>
+      <line x1="36" y1="300" x2="44" y2="300" stroke="#000" stroke-width="0.5"/>
+      <text x="22" y="165" text-anchor="middle" font-size="9" font-weight="bold" transform="rotate(-90,22,165)">2600 mm</text>
+
+      <!-- Wymiarowanie: pozycje rygli po prawej -->
+      <line x1="470" y1="300" x2="470" y2="214" stroke="#999" stroke-width="0.3"/>
+      <text x="480" y="260" font-size="7" fill="#666">800</text>
+      <line x1="470" y1="214" x2="470" y2="128" stroke="#999" stroke-width="0.3"/>
+      <text x="480" y="174" font-size="7" fill="#666">800</text>
+      <line x1="470" y1="128" x2="470" y2="42" stroke="#999" stroke-width="0.3"/>
+      <text x="480" y="88" font-size="7" fill="#666">800</text>
+
+      <!-- Stopa slupa (podpora) -->
+      <line x1="418" y1="300" x2="450" y2="300" stroke="#000" stroke-width="2"/>
+      <line x1="418" y1="303" x2="450" y2="303" stroke="#000" stroke-width="0.5"/>
+    </svg>
+  </div>
+
+  <!-- FA2: Lista narzedzi -->
+  <div class="tool-list">
+    <b>Potrzebujesz:</b> katownik magnetyczny 90&deg; (1 szt.), svorki srubowe (2 szt.),
+    poziomica 60 cm, tasma miernicza 5 m, szlifierka katowa z tarcza lamelkowa P60,
+    spawarka MIG z drutem SG2 &empty; 0.8 mm
+  </div>
+
+  <!-- FA2: Instrukcja montazu -->
+  <h3>3.4. Instrukcja montazu FA2</h3>
+
+  <p style="font-size:8pt; color:#555;"><i>Procedura montazu FA2 jest lustrzanym odbiciem FA1.
+  Ponizej podano pelna instrukcje dla kompletnosci.</i></p>
+
+  <div class="step"><b>Krok 1.</b> Przytnij wszystkie 5 elementow wg listy ciec (Tabela 3.2). Oznacz kazdy element
+  markerem: ID i dlugosc. Sprawdz dlugosci tasma -- tolerancja &plusmn;1 mm.</div>
+
+  <div class="step"><b>Krok 2.</b> Oszlifuj konce profili tarcza lamelkowa P60 -- usun zadziory i zendre walcownicza
+  na 20 mm od kazdego konca (strefa spoiny).</div>
+
+  <div class="qc-check">
+    <b>Kontrola QC-1:</b> Sprawdz dlugosci po cieciu: FA2-S4 = 2600 mm, FA2-R1/R2/R3 = 790 mm, FA2-Z2 = 600 mm.
+    Tolerancja &plusmn;1 mm. Wszystkie konce oczyszczone z zendry.
+  </div>
+
+  <div class="step"><b>Krok 3.</b> Poloz slup FA2-S4 na plaskiej powierzchni (stol spawalniczy lub 2 kozly
+  z profila). Sprawdz prostolinijowosc -- slup musi lezec plasko na calej dlugosci.</div>
+
+  <div class="step"><b>Krok 4.</b> Odmierz na slupie pozycje rygli: 800 mm, 1600 mm, 2400 mm od dolnej krawedzi.
+  Zaznacz linie olowkiem/markerem na obu widocznych bokach slupa.</div>
+
+  <div class="step"><b>Krok 5.</b> Przyloż rygiel FA2-R1 (790 mm) do slupa na wysokosci 800 mm. Rygiel orientacja
+  100 mm pionowo, 50 mm poziomo. Ustaw katownikiem magnetycznym kat 90&deg;.
+  Podloż pod wolny koniec rygla podkladke, aby rygiel lezal poziomo.</div>
+
+  <div class="step"><b>Krok 6.</b> Sczepka rygiel FA2-R1 do slupa: 2 punkty sczepne (gora i dol polaczenia),
+  kazdy ~10 mm dlugosci. Parametry sczepki: patrz Tabela 1.1 (3 mm / CO<sub>2</sub>).</div>
+
+  <div class="tip-box">
+    <b>Wskazowka:</b> Uloż FA2 obok FA1 (po sczepkach) i sprawdz czy sa symetryczne --
+    rygle na tych samych wysokosciach, zastrzaly w lustrzanych naroznikach.
+  </div>
+
+  <div class="step"><b>Krok 7.</b> Powtorz kroki 5-6 dla rygli FA2-R2 (h=1600 mm) i FA2-R3 (h=2400 mm).
+  Po kazdym ryglu sprawdz katownikiem 90&deg; i zmierz rozstawy miedzy osiami rygli (800 mm).</div>
+
+  <div class="qc-check">
+    <b>Kontrola QC-2:</b> Wszystkie 3 rygle sczepione. Sprawdz: (a) katy 90&deg; katownikiem, (b) rozstawy
+    800 mm miedzy osiami rygli, (c) wolne konce rygli leza w jednej linii. Jesli cos jest krzywo --
+    odetnij sczepke szlifierka i powtorz.
+  </div>
+
+  <div class="step"><b>Krok 8.</b> Ustaw zastrzal FA2-Z2 (600 mm) diagonalnie w gornym narozu: jeden koniec
+  przy gorze slupa FA2-S4 (tuż pod ryglem FA2-R3), drugi koniec na ryglu FA2-R3 (~400 mm
+  od slupa). Kat ~45&deg;. Sczep w 2 punktach.</div>
+
+  <div class="step"><b>Krok 9.</b> Sprawdz calosc przed spawaniem wlasciwym: wszystkie wymiary, katy, plaskość.
+  Rama musi lezec plasko bez "srubowania".</div>
+
+  <div class="step"><b>Krok 10.</b> Spawaj spoiny wlasciwe -- pachwinowe a=3-4 mm (patrz Tabela 1.1, profile 3 mm).
+  Kolejnosc spawania: R2 (srodkowy), potem R1, potem R3, na koncu Z2. Spawaj naprzemiennie:
+  lewa strona, prawa strona -- minimalizujesz odksztalcenia.</div>
+
+  <div class="step"><b>Krok 11.</b> Po ostygnięciu (~15 min): oczyszcz spoiny -- usun odpryski i przeszlifuj
+  szlifierka z tarcza lamelkowa P60.</div>
+
+  <div class="step"><b>Krok 12.</b> Kontrola koncowa: zmierz przekatne ramy. Różnica przekatnych &le; 3 mm = OK.</div>
+
+  <div class="qc-check">
+    <b>Kontrola QC-3 (koncowa FA2):</b>
+    <ul style="margin:2pt 0 0 14pt;">
+      <li>Dlugosci: slup 2600 mm, rygle 790 mm, zastrzal 600 mm (&plusmn;1 mm)</li>
+      <li>Katy slup-rygiel: 90&deg; (&plusmn;1&deg;)</li>
+      <li>Rozstaw rygli: 800 mm miedzy osiami (&plusmn;2 mm)</li>
+      <li>Przekatne: roznica &le; 3 mm</li>
+      <li>Spoiny: brak porow, brak podciec, rownomierna linia wtopienia</li>
+      <li>Wolne konce rygli (strona FA3): w jednej linii, gotowe do polaczenia z S3</li>
+      <li><b>Symetria FA1/FA2:</b> uloż obok siebie -- rygle na identycznych wysokosciach</li>
+    </ul>
+  </div>
+
+  <!-- ============================================= -->
+  <!-- POZOSTALE SEKCJE (placeholdery)                -->
+  <!-- ============================================= -->
 
   <!-- FA6: Sciana tylna -->
   <!-- FA6 -->
