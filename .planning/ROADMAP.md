@@ -13,7 +13,7 @@ Dokumentacja wykonawcza garazu stalowego 800x700cm w Jaroszewicach, opracowana w
 Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Obliczenia Obciazen i Dobor Profili** - Uproszczone obliczenia wg PN-EN dla strefy I/I, weryfikacja przekrojow ✅
-- [ ] **Phase 2: Architektura i Rysunki Techniczne** - Rzuty, przekroje, siatka slupow, detale polaczen, kotwienie
+- [x] **Phase 2: Architektura i Rysunki Techniczne** - Rzuty, przekroje, siatka slupow, detale polaczen, kotwienie ✅
 - [ ] **Phase 3: Zestawienie Materialowe** - Kompletna lista zakupow z ilosciami, wagami i cenami orientacyjnymi
 - [ ] **Phase 4: Dokumentacja Konstrukcji Stalowej i Antykorozji** - Opis techniczny prefabrykacji ram, spawania, malowania
 - [ ] **Phase 5: Poszycie, Bramy i Odwodnienie** - Dokumentacja montazu blachy, obrobek, bram, rynien, wentylacji
@@ -53,9 +53,9 @@ Plans:
 **Plans**: 3 plans in 2 waves
 
 Plans:
-- [ ] 02-01-PLAN.md — Rzut fundamentu, siatka slupow, rzut dachu -- 3 rysunki ogolne SVG w skali 1:50 (Wave 1)
-- [ ] 02-02-PLAN.md — Przekroje poprzeczny i podluzny, rama bram -- 3 rysunki SVG w skali 1:25 (Wave 1)
-- [ ] 02-03-PLAN.md — Detale polaczen (kotwienie, zastrzaly, stezenia, nadproza), legenda zbiorcza, glowny dokument rozdzialu (Wave 2)
+- [x] 02-01-PLAN.md — Rzut fundamentu, siatka slupow, rzut dachu -- 3 rysunki ogolne SVG w skali 1:50 (Wave 1)
+- [x] 02-02-PLAN.md — Przekroje poprzeczny i podluzny, rama bram -- 3 rysunki SVG w skali 1:25 (Wave 1)
+- [x] 02-03-PLAN.md — Detale polaczen (kotwienie, zastrzaly, stezenia, nadproza), legenda zbiorcza, glowny dokument rozdzialu (Wave 2)
 
 ### Phase 3: Zestawienie Materialowe
 **Goal**: Dokumentacja zawiera kompletna liste zakupow -- czytelnik jedzie do hurtowni z wydrukowana tabela i kupuje wszystko za jednym razem
@@ -67,14 +67,14 @@ Plans:
   3. Tabela blachy trapezowej podaje ilosc arkuszy dachowych (T-35) i sciennych (T-18) z uwzglednieniem zakladow
   4. Tabela elementow zlacznych podaje ilosc wkretow EPDM, kotew chemicznych, srubow, nakredek
   5. Osobne zestawienia dla: obrobek blacharskich (mb), instalacji elektrycznej (kable, gniazda, rozdzielnia), instalacji odwodnienia (rynna, rury), wyposazenia warsztatu, bram
-**Plans**: TBD
+**Plans**: 5 plans in 5 waves
 
 Plans:
-- [ ] 03-01: Zestawienie stali -- profile, blachy podstaw, stezenia, elementy warsztatu
-- [ ] 03-02: Zestawienie materialow betonowych i fundamentowych
-- [ ] 03-03: Zestawienie poszycia, obrobek, elementow zlacznych
-- [ ] 03-04: Zestawienie bram, wentylacji, odwodnienia, antykorozji
-- [ ] 03-05: Zestawienie instalacji elektrycznej i wyposazenia warsztatu
+- [ ] 03-01-PLAN.md — Szkielet HTML z CSS druku A4 + Sekcja F: Fundament i posadzka (Wave 1)
+- [ ] 03-02-PLAN.md — Sekcja K: Konstrukcja stalowa + plan rozkroju profili FFD (Wave 2)
+- [ ] 03-03-PLAN.md — Sekcja P: Poszycie, obrobki blacharskie, elementy zlaczne (Wave 3)
+- [ ] 03-04-PLAN.md — Sekcja I: Instalacje (bramy, wentylacja, odwodnienie, antykorozja, elektryka, warsztat) (Wave 4)
+- [ ] 03-05-PLAN.md — Podsumowanie zbiorcze, rozklad kosztow, rezerwa budzetowa, weryfikacja (Wave 5)
 
 ### Phase 4: Dokumentacja Konstrukcji Stalowej i Antykorozji
 **Goal**: Dokumentacja opisuje proces prefabrykacji i malowania -- czytelnik wie jak pociac, spawac i pomalowac kazda rame
@@ -174,8 +174,8 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8
 | Phase | Plans Complete | Status | Completed |
 |-------|---------------|--------|-----------|
 | 1. Obliczenia Obciazen | 3/3 | Complete | 2026-02-06 |
-| 2. Rysunki Techniczne | 0/3 | Planned | - |
-| 3. Zestawienie Materialowe | 0/5 | Not started | - |
+| 2. Rysunki Techniczne | 3/3 | Complete | 2026-02-06 |
+| 3. Zestawienie Materialowe | 0/5 | Planned | - |
 | 4. Konstrukcja Stalowa | 0/4 | Not started | - |
 | 5. Poszycie i Bramy | 0/4 | Not started | - |
 | 6. Instalacje Elektryczne | 0/4 | Not started | - |
@@ -184,4 +184,4 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8
 
 ---
 *Roadmap created: 2026-02-06*
-*Last updated: 2026-02-06 (Phase 2 planned)*
+*Last updated: 2026-02-07 (Phase 3 planned)*
