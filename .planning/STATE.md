@@ -10,18 +10,18 @@ See: .planning/PROJECT.md (updated 2026-02-06)
 ## Current Position
 
 Phase: 5 of 8 (Poszycie, Bramy i Odwodnienie)
-Plan: 1 of 4 in current phase
+Plan: 2 of 4 in current phase
 Status: In progress
-Last activity: 2026-02-07 -- Completed 05-01-PLAN.md (szkielet HTML + dach T-35 + obrobki + uszczelnienia)
+Last activity: 2026-02-07 -- Completed 05-02-PLAN.md (sciany T-18, obrobki scienne, uszczelnienia, przepusty kablowe)
 
-Progress: [█████████████████░░░░░░░░░░░░░░] 55% (17/31)
+Progress: [██████████████████░░░░░░░░░░░░░] 58% (18/31)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 17
+- Total plans completed: 18
 - Average duration: 5.6 min
-- Total execution time: 95 min
+- Total execution time: 101 min
 
 **By Phase:**
 
@@ -31,11 +31,11 @@ Progress: [█████████████████░░░░░░
 | 2. Rysunki Techniczne | 3/3 | 41 min | 13.7 min |
 | 3. Zestawienie Materialowe | 5/5 | 13 min | 2.6 min |
 | 4. Konstrukcja Stalowa | 4/4 | 22 min | 5.5 min |
-| 5. Poszycie/Bramy/Odwodnienie | 1/4 | 6 min | 6.0 min |
+| 5. Poszycie/Bramy/Odwodnienie | 2/4 | 12 min | 6.0 min |
 
 **Recent Trend:**
-- Last 5 plans: 03-05 (2 min), 04-01 (6 min), 04-02 (8 min), 04-03 (8 min), 05-01 (6 min)
-- Trend: Phase 5 plan 01 on par with Phase 4 (SVG+HTML heavy)
+- Last 5 plans: 04-01 (6 min), 04-02 (8 min), 04-03 (8 min), 05-01 (6 min), 05-02 (6 min)
+- Trend: Phase 5 consistent at 6 min/plan (SVG+HTML heavy, but efficient)
 
 *Updated after each plan completion*
 
@@ -100,6 +100,10 @@ Recent decisions affecting current work:
 - [05-01]: Wzorzec wkretow dachowych: kazdy grzbiet na P1/P7, co 2. na P2-P6 = 45/arkusz, 360 razem (BOM 290 to minimum)
 - [05-01]: Kierunek ukladania arkuszy E->W (od BD3 do BD1) -- wiatr zachodni slizga sie PO zakladach
 - [05-01]: Wszystkie 3 uszczelnienia OBOWIAZKOWE przy 1.6st: pianka okap, pianka front, butyl zaklady (~50 mb)
+- [05-02]: Sciany boczne: 7 arkuszy T-18 kazda (7000/1000=7 z zakladami), tylna: 8 arkuszy (7920/1000)
+- [05-02]: Tasma butylowa na scianach ZALECANA (nie obowiazkowa) -- sciany mniej narazone niz dach 1.6st
+- [05-02]: Przepusty kablowe PVC fi40 wykonywane PRZED obrobkami bramowymi (sekwencja krytyczna)
+- [05-02]: Kabel zasilania glownego YDYp 5x2.5mm2 (3-fazowe) -- przygotowanie pod silowy CEE C16
 
 ### Pending Todos
 
@@ -113,6 +117,6 @@ None.
 
 ## Session Continuity
 
-Last session: 2026-02-07 16:19 UTC
-Stopped at: Completed 05-01-PLAN.md (szkielet HTML + dach T-35 + obrobki + uszczelnienia)
+Last session: 2026-02-07 16:30 UTC
+Stopped at: Completed 05-02-PLAN.md (sciany T-18, obrobki scienne, uszczelnienia, przepusty kablowe)
 Resume file: None
