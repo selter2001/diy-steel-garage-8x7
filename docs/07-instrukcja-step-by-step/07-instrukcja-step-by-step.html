@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Garaz Stalowy 800x700cm -- Instrukcja Budowy Step-by-Step</title>
+  <style>
+    /* === USTAWIENIA STRONY (DRUK) === */
+    @page {
+      size: A4 portrait;
+      margin: 12mm 10mm 12mm 10mm;
+    }
+
+    /* === PODSTAWY === */
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 9pt;
+      line-height: 1.3;
+      color: #000;
+      margin: 0 auto;
+      padding: 10mm;
+      max-width: 210mm;
+    }
+
+    /* === NAGLOWKI === */
+    h1 {
+      font-size: 14pt;
+      margin-bottom: 2pt;
+      text-align: center;
+    }
+    h2 {
+      font-size: 11pt;
+      margin-top: 12pt;
+      margin-bottom: 4pt;
+      border-bottom: 1pt solid #666;
+    }
+    h3 {
+      font-size: 9pt;
+      margin-top: 8pt;
+      margin-bottom: 2pt;
+    }
+
+    /* === META NAGLOWKA === */
+    .header-meta {
+      text-align: center;
+      font-size: 8pt;
+      color: #444;
+      margin-bottom: 8pt;
+    }
+    .header-note {
+      text-align: center;
+      font-size: 7pt;
+      color: #555;
+      margin-bottom: 10pt;
+    }
+
+    /* === SPIS TRESCI === */
+    .toc {
+      font-size: 8pt;
+      margin-bottom: 10pt;
+    }
+    .toc a {
+      text-decoration: none;
+      color: #000;
+    }
+    .toc a:hover {
+      text-decoration: underline;
+    }
+    .toc ul {
+      list-style: none;
+      padding-left: 0;
+      margin: 2pt 0;
+    }
+    .toc li {
+      margin: 1pt 0;
+    }
+    .toc ul ul {
+      padding-left: 12pt;
+    }
+
+    /* === TABELA BOM (z Phase 3) === */
+    .bom-table {
+      width: 100%;
+      font-size: 8pt;
+      border-collapse: collapse;
+    }
+    .bom-table th {
+      font-size: 7pt;
+      background: #f0f0f0;
+      font-weight: bold;
+      text-align: center;
+      padding: 1pt 2pt;
+      white-space: nowrap;
+      border: 0.5pt solid #333;
+    }
+    .bom-table td {
+      padding: 1pt 3pt;
+      vertical-align: top;
+      border: 0.5pt solid #333;
+    }
+    .bom-table .num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+    .bom-table .uwagi {
+      font-size: 7pt;
+      max-width: 45mm;
+    }
+    .bom-table .nazwa {
+      min-width: 30mm;
+    }
+    .bom-table .wymiar {
+      font-size: 7pt;
+      min-width: 28mm;
+    }
+
+    /* === CHECKBOX === */
+    .chk {
+      font-size: 12pt;
+      text-align: center;
+      width: 14pt;
+      padding: 0;
+    }
+
+    /* === PODSUMOWANIE SEKCJI === */
+    .subtotal {
+      font-weight: bold;
+      background: #e8e8e8;
+    }
+    .subtotal td {
+      border-top: 1.5pt solid #000;
+    }
+
+    /* === SEKCJA BREAK === */
+    .section-break {
+      page-break-before: always;
+      break-before: page;
+    }
+
+    /* === DRUK === */
+    @media print {
+      body {
+        padding: 0;
+        max-width: none;
+      }
+      thead {
+        display: table-header-group;
+      }
+      tr {
+        page-break-inside: avoid;
+        break-inside: avoid;
+      }
+      .no-print {
+        display: none;
+      }
+    }
+
+    /* ============================================= */
+    /* === STYLE WSPOLNE Z PHASE 4/5/6 ============ */
+    /* ============================================= */
+
+    /* --- Lista narzedzi --- */
+    .tool-list {
+      background: #f8f8e0;
+      border-left: 3pt solid #c0a000;
+      padding: 6pt;
+      margin: 6pt 0;
+      font-size: 8pt;
+    }
+
+    /* --- Blok kontroli jakosci --- */
+    .qc-check {
+      background: #e8f8e8;
+      border-left: 3pt solid #00a000;
+      padding: 6pt;
+      margin: 6pt 0;
+      font-size: 8pt;
+    }
+
+    /* --- Blok wskazowek praktycznych --- */
+    .tip-box {
+      background: #e8e8f8;
+      border-left: 3pt solid #0000a0;
+      padding: 6pt;
+      margin: 6pt 0;
+      font-size: 8pt;
+    }
+
+    /* --- Ramka ostrzezenia BHP --- */
+    .danger-box {
+      border: 3pt solid #cc0000;
+      background: #fff0f0;
+      padding: 8pt;
+      margin: 10pt 0;
+      page-break-inside: avoid;
+    }
+    .danger-icon {
+      font-size: 12pt;
+      font-weight: bold;
+      color: #cc0000;
+      text-align: center;
+      margin-bottom: 4pt;
+    }
+    .danger-content {
+      font-size: 9pt;
+    }
+
+    /* --- Numerowany krok montazu (Phase 4-6) --- */
+    .install-step {
+      margin-left: 10pt;
+      padding: 4pt 0;
+      border-bottom: 0.5pt dotted #ccc;
+    }
+    .install-step b {
+      color: #333;
+    }
+
+    /* ============================================= */
+    /* === STYLE SPECYFICZNE DLA PHASE 7 ========== */
+    /* ============================================= */
+
+    /* --- Baner etapu (stage header) --- */
+    .stage-header {
+      background: #333;
+      color: #fff;
+      padding: 8pt 12pt;
+      margin: 12pt 0 8pt 0;
+      font-size: 12pt;
+      font-weight: bold;
+      page-break-before: always;
+      break-before: page;
+    }
+    .stage-header .stage-number {
+      font-size: 18pt;
+      display: inline-block;
+      margin-right: 8pt;
+    }
+
+    /* --- Ramka osi czasu (timeline per stage) --- */
+    .timeline-box {
+      background: #f0f0ff;
+      border: 1pt solid #888;
+      padding: 8pt;
+      margin: 6pt 0;
+      font-size: 8pt;
+    }
+
+    /* --- Ramka materialow na etap --- */
+    .materials-checklist {
+      background: #f8f0e8;
+      border-left: 3pt solid #a06000;
+      padding: 6pt;
+      margin: 6pt 0;
+      font-size: 8pt;
+    }
+
+    /* --- Bramka QC (gate) miedzy etapami --- */
+    .qc-gate {
+      background: #e0f0e0;
+      border: 2pt solid #00a000;
+      padding: 8pt;
+      margin: 10pt 0;
+      page-break-inside: avoid;
+    }
+    .qc-gate b {
+      color: #006000;
+      font-size: 10pt;
+    }
+
+    /* --- Odwolanie do innej fazy --- */
+    .phase-ref {
+      font-size: 7pt;
+      color: #0000a0;
+      font-style: italic;
+    }
+
+    /* --- Numerowany krok budowy (Phase 7) --- */
+    .step {
+      margin-left: 10pt;
+      padding: 4pt 0;
+      border-bottom: 0.5pt dotted #ccc;
+    }
+
+    /* --- Tabela Gantta (os czasu) --- */
+    .gantt-table {
+      width: 100%;
+      font-size: 7pt;
+      border-collapse: collapse;
+      margin: 6pt 0;
+    }
+    .gantt-table th, .gantt-table td {
+      border: 0.5pt solid #999;
+      padding: 2pt 3pt;
+      text-align: center;
+    }
+    .gantt-table th {
+      background: #f0f0f0;
+      font-weight: bold;
+    }
+    .gantt-bar-1 { background: #b0d0ff; }
+    .gantt-bar-2 { background: #ffd0a0; }
+    .gantt-bar-3 { background: #d0ffb0; }
+    .gantt-bar-4 { background: #ffc0c0; }
+    .gantt-bar-5 { background: #e0c0ff; }
+    .gantt-bar-cure { background: #e0e0e0; }
+    .gantt-empty { background: #fff; }
+
+  </style>
+</head>
+<body>
+
+<!-- ============================================================ -->
+<!-- NAGLOWEK                                                      -->
+<!-- ============================================================ -->
+
+<h1>Garaz Stalowy 800&times;700 cm &mdash; Instrukcja Budowy Step-by-Step</h1>
+<div class="header-meta">Faza 7 | Dokumentacja wykonawcza | Garaz stalowy z dachem jednospadowym 1,6&deg;</div>
+<div class="header-note">Dokument jest przewodnikiem chronologicznym. Szczegoly techniczne &mdash; patrz rozdzialy Faz 1&ndash;6.</div>
+
+<!-- ============================================================ -->
+<!-- SPIS TRESCI                                                    -->
+<!-- ============================================================ -->
+
+<div class="toc">
+  <h2>Spis tresci</h2>
+  <ul>
+    <li><a href="#timeline">Os czasu budowy &mdash; przeglad</a></li>
+    <li><b><a href="#etap1">Etap 1: Roboty ziemne, fundament, posadzka betonowa</a></b>
+      <ul>
+        <li><a href="#a0">A.0. Os czasu etapu i wymagania wstepne</a></li>
+        <li><a href="#a1">A.1. Przygotowanie terenu (wytyczenie, korytowanie)</a></li>
+        <li><a href="#a2">A.2. Podbudowa kruszywowa 15&ndash;20 cm + zageszczanie</a></li>
+        <li><a href="#a3">A.3. Szalunek obwodowy + lawa obwodowa 30&times;30 cm</a></li>
+        <li><a href="#a4">A.4. Rury ochronne PVC fi 75 (2&ndash;3 szt.)</a></li>
+        <li><a href="#a5">A.5. Folia PE 0,3 mm + zbrojenie plytowe</a></li>
+        <li><a href="#a6">A.6. Spadek posadzki 1&ndash;1,5%</a></li>
+        <li><a href="#a7">A.7. Betonowanie</a></li>
+        <li><a href="#a8">A.8. Pielegnacja betonu (28 dni) + dylatacja</a></li>
+        <li><a href="#a9">A.9. Checklista QC Etap 1</a></li>
+      </ul>
+    </li>
+    <li><b><a href="#etap2">Etap 2: Prefabrykacja ram stalowych</a></b>
+      <ul>
+        <li><a href="#b0">B.0. Os czasu etapu + praca rownlegla</a></li>
+        <li><a href="#b1">B.1. Organizacja przestrzeni roboczej</a></li>
+        <li><a href="#b2">B.2. Ciecie profili wg listy ciec</a></li>
+        <li><a href="#b3">B.3. Spawanie ram FA1&ndash;FA6</a></li>
+        <li><a href="#b4">B.4. Laczenie belek BD1&ndash;BD3 i platew P1&ndash;P7</a></li>
+        <li><a href="#b5">B.5. Malowanie antykorozyjne prefabrykatow</a></li>
+        <li><a href="#b6">B.6. Checklista QC Etap 2</a></li>
+      </ul>
+    </li>
+    <li><b><a href="#etap3">Etap 3: Montaz konstrukcji (wznoszenie, kotwienie, stezenia)</a></b>
+      <ul>
+        <li><a href="#c0">C.0. Os czasu etapu i wymagania bezpieczenstwa</a></li>
+        <li><a href="#c1">C.1. Wiercenie i osadzanie kotew chemicznych M16</a></li>
+        <li><a href="#c2">C.2. Wznoszenie ramy tylnej FA6</a></li>
+        <li><a href="#c3">C.3. Wznoszenie scian bocznych FA4 i FA5</a></li>
+        <li><a href="#c4">C.4. Wznoszenie ramy bram FA3 + pol-ramy FA1 i FA2</a></li>
+        <li><a href="#c5">C.5. Montaz belek dachowych BD1&ndash;BD3</a></li>
+        <li><a href="#c6">C.6. Montaz platew P1&ndash;P7 i stezen dachowych</a></li>
+        <li><a href="#c7">C.7. Kontrola pionu, poziomu i wymiarow</a></li>
+        <li><a href="#c8">C.8. Retusz antykorozyjny spoin montazowych</a></li>
+        <li><a href="#c9">C.9. Checklista QC Etap 3</a></li>
+      </ul>
+    </li>
+    <li><b><a href="#etap4">Etap 4: Poszycie, bramy, odwodnienie</a></b>
+      <ul>
+        <li><a href="#d0">D.0. Os czasu etapu</a></li>
+        <li><a href="#d1">D.1. Montaz blachy dachowej T-35</a></li>
+        <li><a href="#d2">D.2. Montaz blachy sciennej T-18</a></li>
+        <li><a href="#d3">D.3. Obrobki blacharskie</a></li>
+        <li><a href="#d4">D.4. Uszczelnienia (obowiazkowe przy 1,6&deg;)</a></li>
+        <li><a href="#d5">D.5. Przepusty kablowe PVC fi 40</a></li>
+        <li><a href="#d6">D.6. Montaz bram segmentowych</a></li>
+        <li><a href="#d7">D.7. Odwodnienie: rynna fi 125 + rury spustowe fi 90</a></li>
+        <li><a href="#d8">D.8. Wentylacja grawitacyjna</a></li>
+        <li><a href="#d9">D.9. Checklista QC Etap 4</a></li>
+      </ul>
+    </li>
+    <li><b><a href="#etap5">Etap 5: Instalacje, wyposazenie, odbiory</a></b>
+      <ul>
+        <li><a href="#e0">E.0. Os czasu etapu</a></li>
+        <li><a href="#e1">E.1. Instalacja elektryczna</a></li>
+        <li><a href="#e2">E.2. Uziemienie konstrukcji stalowej</a></li>
+        <li><a href="#e3">E.3. Retusz antykorozyjny koncowy</a></li>
+        <li><a href="#e4">E.4. Wyposazenie warsztatu</a></li>
+        <li><a href="#e5">E.5. Checklista odbioru koncowego</a></li>
+        <li><a href="#e6">E.6. Pomiary i formalnosci</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+<!-- ============================================================ -->
+<!-- OS CZASU BUDOWY -- PRZEGLAD                                    -->
+<!-- ============================================================ -->
+
+<h2 id="timeline">Os czasu budowy &mdash; przeglad</h2>
+
+<p>Ponizszy harmonogram zaklada ekipe 2&ndash;3 osoby (DIY) i obejmuje 22&ndash;33 dni roboczych w ciagu ok. 6&ndash;8 tygodni. Sciezka krytyczna: 28-dniowa pielegnacja betonu (Etap&nbsp;1) &mdash; w tym czasie mozna rownolegle realizowac Etap&nbsp;2 (prefabrykacja ram).</p>
+
+<table class="bom-table" style="margin-bottom:8pt;">
+  <thead>
+    <tr>
+      <th>Etap</th>
+      <th>Zakres</th>
+      <th>Czas pracy</th>
+      <th>Najwczesniejszy start</th>
+      <th>Zalezy od</th>
+      <th>Uwagi</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>1</b></td>
+      <td>Roboty ziemne, fundament, posadzka</td>
+      <td class="num">5&ndash;7 dni + 28 dni pielegnacji</td>
+      <td>Dzien 1</td>
+      <td>&mdash;</td>
+      <td>28 dni pielegnacji = sciezka krytyczna</td>
+    </tr>
+    <tr>
+      <td><b>2</b></td>
+      <td>Prefabrykacja ram stalowych</td>
+      <td class="num">7&ndash;10 dni</td>
+      <td>Dzien 4</td>
+      <td>Plaska powierzchnia robocza (nie swiezy beton)</td>
+      <td>Rownolegle z pielegnacja betonu!</td>
+    </tr>
+    <tr>
+      <td><b>3</b></td>
+      <td>Montaz konstrukcji</td>
+      <td class="num">3&ndash;5 dni</td>
+      <td>Dzien 30</td>
+      <td>Etap 1 (28 dni) + Etap 2 (ramy gotowe)</td>
+      <td>Kotwienie dopiero po dojrzewaniu betonu</td>
+    </tr>
+    <tr>
+      <td><b>4</b></td>
+      <td>Poszycie, bramy, odwodnienie</td>
+      <td class="num">4&ndash;6 dni</td>
+      <td>Po Etapie 3</td>
+      <td>Etap 3 (konstrukcja stoi)</td>
+      <td>Pogoda bez deszczu min. 2 dni</td>
+    </tr>
+    <tr>
+      <td><b>5</b></td>
+      <td>Instalacje, wyposazenie, odbiory</td>
+      <td class="num">3&ndash;5 dni</td>
+      <td>Po Etapie 4</td>
+      <td>Etap 4 (budynek zamkniety)</td>
+      <td>Elektryk do pomiaru koncowego</td>
+    </tr>
+    <tr class="subtotal">
+      <td></td>
+      <td colspan="2"><b>RAZEM: 22&ndash;33 dni roboczych</b></td>
+      <td colspan="3"><b>~6&ndash;8 tygodni (wliczajac 28 dni pielegnacji betonu)</b></td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- Gantt-like visual timeline -->
+<p style="font-size:7pt; margin-bottom:2pt;"><b>Harmonogram wizualny</b> (kazda kolumna = 1 tydzien):</p>
+
+<table class="gantt-table">
+  <thead>
+    <tr>
+      <th style="min-width:60pt;">Etap</th>
+      <th>Tydz. 1</th>
+      <th>Tydz. 2</th>
+      <th>Tydz. 3</th>
+      <th>Tydz. 4</th>
+      <th>Tydz. 5</th>
+      <th>Tydz. 6</th>
+      <th>Tydz. 7</th>
+      <th>Tydz. 8</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align:left;"><b>1.</b> Fundament</td>
+      <td class="gantt-bar-1">PRACA</td>
+      <td class="gantt-bar-cure">pielegnacja</td>
+      <td class="gantt-bar-cure">pielegnacja</td>
+      <td class="gantt-bar-cure">pielegnacja</td>
+      <td class="gantt-bar-cure">28 dni</td>
+      <td class="gantt-empty"></td>
+      <td class="gantt-empty"></td>
+      <td class="gantt-empty"></td>
+    </tr>
+    <tr>
+      <td style="text-align:left;"><b>2.</b> Prefabrykacja</td>
+      <td class="gantt-empty"></td>
+      <td class="gantt-bar-2">PRACA</td>
+      <td class="gantt-bar-2">PRACA</td>
+      <td class="gantt-empty"></td>
+      <td class="gantt-empty"></td>
+      <td class="gantt-empty"></td>
+      <td class="gantt-empty"></td>
+      <td class="gantt-empty"></td>
+    </tr>
+    <tr>
+      <td style="text-align:left;"><b>3.</b> Montaz</td>
+      <td class="gantt-empty"></td>
+      <td class="gantt-empty"></td>
+      <td class="gantt-empty"></td>
+      <td class="gantt-empty"></td>
+      <td class="gantt-bar-3">PRACA</td>
+      <td class="gantt-empty"></td>
+      <td class="gantt-empty"></td>
+      <td class="gantt-empty"></td>
+    </tr>
+    <tr>
+      <td style="text-align:left;"><b>4.</b> Poszycie</td>
+      <td class="gantt-empty"></td>
+      <td class="gantt-empty"></td>
+      <td class="gantt-empty"></td>
+      <td class="gantt-empty"></td>
+      <td class="gantt-empty"></td>
+      <td class="gantt-bar-4">PRACA</td>
+      <td class="gantt-empty"></td>
+      <td class="gantt-empty"></td>
+    </tr>
+    <tr>
+      <td style="text-align:left;"><b>5.</b> Instalacje</td>
+      <td class="gantt-empty"></td>
+      <td class="gantt-empty"></td>
+      <td class="gantt-empty"></td>
+      <td class="gantt-empty"></td>
+      <td class="gantt-empty"></td>
+      <td class="gantt-empty"></td>
+      <td class="gantt-bar-5">PRACA</td>
+      <td class="gantt-bar-5">odbiory</td>
+    </tr>
+  </tbody>
+</table>
+
+<div class="tip-box">
+  <b>Kluczowa wskazowka:</b> Etapy 1 i 2 mozna realizowac rownolegle &mdash; po 3 dniach od betonowania mozesz chodzic po betonie (nie jezdz po nim!), ale prefabrykacje ramy prowadz NA ZEWNATRZ plyty (na koziokach/podkladach). Etap 3 (kotwienie) dopiero po 28 dniach pielegnacji.
+</div>
+
+<!-- ============================================================ -->
+<!-- ETAP 1: ROBOTY ZIEMNE, FUNDAMENT, POSADZKA                    -->
+<!-- ============================================================ -->
+
+<div class="stage-header" id="etap1">
+  <span class="stage-number">1</span>
+  Etap 1: Roboty ziemne, fundament, posadzka betonowa
+</div>
+
+<!-- Etap 1 content will be inserted here by Task 2 -->
+
+<!-- ETAP 2: PLACEHOLDER -->
+<!-- ETAP 3: PLACEHOLDER -->
+<!-- ETAP 4: PLACEHOLDER -->
+<!-- ETAP 5: PLACEHOLDER -->
+
+</body>
+</html>
