@@ -2422,17 +2422,335 @@
     &#9744; Protokol pomiaru uziemienia podpisany przez uprawnionego elektryka
   </div>
 
-  <!-- SEKCJA D ZASILANIE -->
+  <!-- ============================================= -->
+  <!-- D. ZASILANIE Z BUDYNKU MIESZKALNEGO           -->
+  <!-- ============================================= -->
   <h2 id="sec-d" class="section-break">D. Zasilanie z budynku mieszkalnego</h2>
-  <p><em>Sekcja D -- w przygotowaniu (Plan 06-04).</em></p>
-  <h3 id="sec-d1">D.1. Kabel YKY 5x6mm2 -- specyfikacja</h3>
-  <p><em>Placeholder</em></p>
+
+  <p>Garaz zasilany jest kablem ziemnym YKY 5x6mm&sup2; z rozdzielni glownej budynku mieszkalnego.
+  Trasa: rozdzielnia domu &rarr; rowek kablowy 60cm &rarr; przepust w fundamencie garazu &rarr; rozdzielnia garazu.
+  Dlugosc trasy: ~30m (32m z naddatkami na wejscia/wyjscia).</p>
+
+  <!-- D.1. Kabel YKY 5x6mm2 -->
+  <h3 id="sec-d1">D.1. Kabel YKY 5x6mm&sup2; -- specyfikacja</h3>
+
+  <table class="protection-table">
+    <thead>
+      <tr>
+        <th>Parametr</th>
+        <th>Wartosc</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Typ kabla</td><td><strong>YKY 5x6mm&sup2;</strong> (kabel ziemny miedziany)</td></tr>
+      <tr><td>Zyly</td><td>5 zyl: 3x faza (L1, L2, L3) + N + PE</td></tr>
+      <tr><td>Przekroj</td><td>6mm&sup2; Cu na zyle</td></tr>
+      <tr><td>Obciazalnosc pradowa Iz</td><td><strong>44A</strong> (metoda D -- w ziemi, 20&deg;C, piasek)</td></tr>
+      <tr><td>Prad obliczeniowy Ib</td><td>25A (wylacznik glowny 25A w garazu)</td></tr>
+      <tr><td>Zapas: Ib/Iz</td><td>25/44 = 57% -- duzy zapas na przyszlosc</td></tr>
+      <tr><td>Izolacja</td><td>PVC (napiecie znamionowe 0.6/1kV)</td></tr>
+      <tr><td>Oslona</td><td>Peszel karbowany fi50 (ochrona mechaniczna)</td></tr>
+      <tr><td>Dlugosc brutto</td><td>32m (30m trasy + 2x1m naddatek na wejscia)</td></tr>
+      <tr><td>Cena orientacyjna</td><td>~15-20 PLN/m &rarr; 480-640 PLN za 32m</td></tr>
+    </tbody>
+  </table>
+
+  <p><strong>Porownanie typow kabli:</strong></p>
+  <table class="protection-table">
+    <thead>
+      <tr>
+        <th>Kabel</th>
+        <th>Uzycie</th>
+        <th>W ziemi?</th>
+        <th>Uwagi</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>YKY</strong></td>
+        <td>Kabel ziemny</td>
+        <td style="color: green;"><strong>TAK</strong></td>
+        <td>Izolacja PVC 0.6/1kV, odporny na wilgoc i naciski gruntu</td>
+      </tr>
+      <tr>
+        <td>YDY</td>
+        <td>Instalacyjny (mury)</td>
+        <td style="color: #CC8800;">Warunkowo</td>
+        <td>Mozna w peszlu w ziemi, ale izolacja 450/750V -- gorsza ochrona</td>
+      </tr>
+      <tr>
+        <td>YDYp</td>
+        <td>Plaski, tynkowy</td>
+        <td style="color: red;"><strong>NIE</strong></td>
+        <td>ZAKAZ ukladania w ziemi -- brak odpowiedniej izolacji</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p class="norm-ref">Wg PN-HD 60364-5-52:2011 tab. 52.1: kable ukladane bezposrednio w ziemi
+  musza miec izolacje na napiecie znamionowe min. 0.6/1kV. YDYp (450/750V) NIE SPELNIA tego wymogu.
+  YKY jest jedynym poprawnym wyborem dla trasy ziemnej.</p>
+
+  <div class="tip-box">
+    <strong>Dlaczego 5x6mm&sup2; a nie 5x4mm&sup2;?</strong><br>
+    Kabel 5x4mm&sup2; (Iz=32A) formalnie wystarczylby dla wylacznika 25A, ale:<br>
+    (1) Spadek napiecia na 30m: 1.1% (6mm&sup2;) vs 1.6% (4mm&sup2;) -- lepsze parametry.<br>
+    (2) Zapas na przyszlosc -- mozliwosc upgrade wylacznika do 32A bez wymiany kabla.<br>
+    (3) Roznica cenowa: ~100 PLN na 32m (5 PLN/m roznica). Warto.
+  </div>
+
+  <!-- D.2. Przekroj rowka kablowego (SVG) -->
   <h3 id="sec-d2">D.2. Przekroj rowka kablowego</h3>
-  <p><em>Placeholder</em></p>
+
+  <p>Rowek kablowy laczacy rozdzielnie domu z garazem. Glebokosc 60cm, podsypka piaskowa,
+  peszel fi50 z kablem YKY 5x6mm&sup2;, folia ostrzegawcza niebieska na glebokosci 30cm.</p>
+
+  <div class="seal-detail">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 350" width="500" height="350">
+      <title>Przekroj rowka kablowego -- glebokosc 60cm</title>
+
+      <!-- Tlo gruntu -->
+      <rect x="50" y="50" width="400" height="280" fill="#E8D5B7"/>
+
+      <!-- Rowek (wykop) -->
+      <rect x="170" y="50" width="160" height="230" fill="#D4C4A8" stroke="#8B6914" stroke-width="1"/>
+
+      <!-- Poziom gruntu -->
+      <line x1="50" y1="50" x2="450" y2="50" stroke="#333" stroke-width="2"/>
+      <text x="460" y="55" font-family="Arial" font-size="8" fill="#333">Poziom gruntu</text>
+
+      <!-- Trawa / powierzchnia -->
+      <line x1="50" y1="48" x2="170" y2="48" stroke="#4CAF50" stroke-width="3"/>
+      <line x1="330" y1="48" x2="450" y2="48" stroke="#4CAF50" stroke-width="3"/>
+
+      <!-- Warstwa 1: Podsypka piaskowa dolna (10cm) -->
+      <rect x="175" y="235" width="150" height="40" fill="#F5E6C8" stroke="#C9A96E" stroke-width="0.7"/>
+      <text x="250" y="260" font-family="Arial" font-size="7" text-anchor="middle" fill="#8B6914">Podsypka piaskowa 10cm</text>
+
+      <!-- Peszel fi50 z kablem -->
+      <ellipse cx="250" cy="225" rx="20" ry="14" fill="#666" stroke="#333" stroke-width="1.5"/>
+      <ellipse cx="250" cy="225" rx="14" ry="10" fill="#888" stroke="#555" stroke-width="0.5"/>
+      <!-- Kabel wewnatrz peszla -->
+      <circle cx="243" cy="221" r="3" fill="#333" stroke="#000" stroke-width="0.3"/>
+      <circle cx="253" cy="219" r="3" fill="#8B0000" stroke="#000" stroke-width="0.3"/>
+      <circle cx="257" cy="227" r="3" fill="#00008B" stroke="#000" stroke-width="0.3"/>
+      <circle cx="247" cy="230" r="3" fill="#006400" stroke="#000" stroke-width="0.3"/>
+      <circle cx="250" cy="224" r="3" fill="#000" stroke="#000" stroke-width="0.3"/>
+      <text x="290" y="228" font-family="Arial" font-size="7" fill="#333">Peszel fi50</text>
+      <text x="290" y="238" font-family="Arial" font-size="7" fill="#333">+ YKY 5x6mm&sup2;</text>
+
+      <!-- Zasypka piaskowa nad peszlem -->
+      <rect x="175" y="195" width="150" height="25" fill="#F5E6C8" stroke="#C9A96E" stroke-width="0.5"/>
+      <text x="250" y="211" font-family="Arial" font-size="6" text-anchor="middle" fill="#8B6914">zasypka piaskowa</text>
+
+      <!-- Folia ostrzegawcza niebieska na 30cm -->
+      <rect x="175" y="170" width="150" height="4" fill="#1565C0" stroke="#0D47A1" stroke-width="0.5"/>
+      <text x="340" y="176" font-family="Arial" font-size="7" fill="#1565C0">Folia ostrzegawcza</text>
+      <text x="340" y="186" font-family="Arial" font-size="7" fill="#1565C0">(niebieska = elektr.)</text>
+
+      <!-- Zasypka grunt rodzimy -->
+      <rect x="175" y="50" width="150" height="120" fill="#D4C4A8" stroke="none"/>
+      <text x="250" y="120" font-family="Arial" font-size="7" text-anchor="middle" fill="#8B6914">Zasypka gruntem</text>
+      <text x="250" y="130" font-family="Arial" font-size="7" text-anchor="middle" fill="#8B6914">rodzimym</text>
+
+      <!-- Wymiar glebokosc 60cm -->
+      <line x1="140" y1="50" x2="140" y2="275" stroke="#333" stroke-width="0.5"/>
+      <line x1="135" y1="50" x2="145" y2="50" stroke="#333" stroke-width="0.5"/>
+      <line x1="135" y1="275" x2="145" y2="275" stroke="#333" stroke-width="0.5"/>
+      <text x="125" y="165" font-family="Arial" font-size="8" font-weight="bold" text-anchor="end" fill="#333">60cm</text>
+
+      <!-- Wymiar do folii 30cm -->
+      <line x1="120" y1="50" x2="120" y2="172" stroke="#1565C0" stroke-width="0.5"/>
+      <line x1="115" y1="50" x2="125" y2="50" stroke="#1565C0" stroke-width="0.5"/>
+      <line x1="115" y1="172" x2="125" y2="172" stroke="#1565C0" stroke-width="0.5"/>
+      <text x="105" y="115" font-family="Arial" font-size="7" text-anchor="end" fill="#1565C0">30cm</text>
+
+      <!-- Wymiar szerokosc rowka -->
+      <line x1="175" y1="290" x2="325" y2="290" stroke="#333" stroke-width="0.5"/>
+      <line x1="175" y1="285" x2="175" y2="295" stroke="#333" stroke-width="0.5"/>
+      <line x1="325" y1="285" x2="325" y2="295" stroke="#333" stroke-width="0.5"/>
+      <text x="250" y="305" font-family="Arial" font-size="7" text-anchor="middle" fill="#333">~30cm (szer. szpadla)</text>
+
+      <!-- Kolory zyl kabla - legenda -->
+      <text x="50" y="320" font-family="Arial" font-size="6" fill="#333">Zyly kabla YKY 5x6:</text>
+      <circle cx="145" cy="317" r="3" fill="#8B0000"/><text x="152" y="320" font-family="Arial" font-size="6" fill="#333">L1</text>
+      <circle cx="170" cy="317" r="3" fill="#000"/><text x="177" y="320" font-family="Arial" font-size="6" fill="#333">L2</text>
+      <circle cx="195" cy="317" r="3" fill="#00008B"/><text x="202" y="320" font-family="Arial" font-size="6" fill="#333">L3</text>
+      <circle cx="220" cy="317" r="3" fill="#006400"/><text x="227" y="320" font-family="Arial" font-size="6" fill="#333">PE</text>
+      <circle cx="247" cy="317" r="3" fill="#333"/><text x="254" y="320" font-family="Arial" font-size="6" fill="#333">N</text>
+    </svg>
+  </div>
+
+  <p><strong>Instrukcja wykonania rowka kablowego:</strong></p>
+  <div class="install-step"><b>Krok 1.</b> Wyznacz trase rowka od sciany domu do sciany garazu. Unikaj skrzyzowania z innymi instalacjami (woda, gaz). Oznacz trase farbą w sprayu.</div>
+  <div class="install-step"><b>Krok 2.</b> Wykop rowek szpadlem: szerokosc ~30cm (szpadel), glebokosc 60cm. Sciany rowka w miare proste.</div>
+  <div class="install-step"><b>Krok 3.</b> Odloz urobek na falie PE wzdluz rowka (latwiejsza zasypka).</div>
+  <div class="install-step"><b>Krok 4.</b> Wyrownaj dno rowka. Usun kamienie i korzenie. Ubij reczna ubijarka lub stopa.</div>
+  <div class="install-step"><b>Krok 5.</b> Nasypz podsypke piaskowa 10cm. Wyrownaj lata lub deska. Lekko ubij.</div>
+  <div class="install-step"><b>Krok 6.</b> Uloz peszel karbowany fi50 na podsypce. Kabel YKY 5x6mm&sup2; juz powinien byc wciagniety do peszla (latwiejsze przed ulozeniam w rowie).</div>
+  <div class="install-step"><b>Krok 7.</b> Zasypz piaskiem nad peszlem (~5cm pokrycia). Delikatnie ubij.</div>
+  <div class="install-step"><b>Krok 8.</b> Uloz folie ostrzegawcza niebieska na glebokosci ~30cm od powierzchni (srodek rowka). Folia musi wystawac ~10cm po bokach rowka.</div>
+  <div class="install-step"><b>Krok 9.</b> Zasypz rowek gruntem rodzimym warstwami po 15cm, ubijajac kazda warstwe.</div>
+  <div class="install-step"><b>Krok 10.</b> Na koncach rowka (przy domu i garazu) zabezpiecz wejscia/wyjscia peszla przed wodą -- uszczelka lub pianka PU.</div>
+
+  <div class="tip-box">
+    <strong>Wciaganie kabla do peszla:</strong><br>
+    Najlatwiej PRZED ulozeniam peszla w rowie. Rozwin peszel na powierzchni, przywiaż kabel do stalowej
+    tasmy wprowadzajacej (lub mocnego sznurka), wciagnij. Kabel fi50 z YKY 5x6mm&sup2; przechodzi swobodnie
+    (srednica kabla ~18mm vs wewnetrzna peszla ~40mm).
+  </div>
+
+  <!-- D.3. Obliczenie spadku napiecia -->
   <h3 id="sec-d3">D.3. Obliczenie spadku napiecia</h3>
-  <p><em>Placeholder</em></p>
+
+  <p>Spadek napiecia na kablu zasilajacym musi byc mniejszy niz 3% (dopuszczalny dla
+  instalacji odbiorczej wg PN-HD 60364-5-52).</p>
+
+  <div style="background: #f4f4f4; border: 1pt solid #ccc; padding: 8pt; margin: 8pt 0; font-family: 'Courier New', monospace; font-size: 8pt; line-height: 1.5;">
+    <strong>Dane wejsciowe:</strong><br>
+    &bull; Kabel: YKY 5x6mm&sup2; Cu<br>
+    &bull; Dlugosc: L = 30 m (trasa jednokierunkowa)<br>
+    &bull; Prad obliczeniowy: I<sub>b</sub> = 25 A (wylacznik glowny)<br>
+    &bull; Rezystywnosc Cu (70&deg;C): &rho; = 0.0225 &Omega;&middot;mm&sup2;/m<br>
+    &bull; cos&phi; = 0.9 (typowe obciazenie mieszane)<br>
+    &bull; Napiecie znamionowe: U<sub>n</sub> = 400 V (3-fazowe)<br>
+    <br>
+    <strong>Obliczenie rezystancji przewodu:</strong><br>
+    R = &rho; &times; L / S = 0.0225 &times; 30 / 6 = <strong>0.1125 &Omega;</strong><br>
+    <br>
+    <strong>Spadek napiecia (uklad 3-fazowy symetryczny):</strong><br>
+    &Delta;U = &radic;3 &times; I<sub>b</sub> &times; R &times; cos&phi;<br>
+    &Delta;U = 1.732 &times; 25 &times; 0.1125 &times; 0.9<br>
+    &Delta;U = <strong>4.39 V</strong><br>
+    <br>
+    <strong>Spadek procentowy:</strong><br>
+    &Delta;U% = 4.39 / 400 &times; 100% = <strong>1.10%</strong><br>
+    <br>
+    <span style="background: #c8e6c9; padding: 2pt 6pt; font-weight: bold; font-size: 10pt;">
+      &#10004; 1.10% &lt;&lt; 3% -- SPELNIA z duzym zapasem
+    </span>
+  </div>
+
+  <p class="norm-ref">Obliczenie zgodne z PN-HD 60364-5-52:2011, zalacznik G.
+  Reaktancje pominetno (kabel &le;16mm&sup2;, trasa krotka) -- blad &lt;2%, po stronie bezpieczenej.</p>
+
+  <div class="tip-box">
+    <strong>Dla porownania -- gdyby kabel byl 5x4mm&sup2;:</strong><br>
+    R = 0.0225 &times; 30 / 4 = 0.169 &Omega; &rarr; &Delta;U = 1.732 &times; 25 &times; 0.169 &times; 0.9 = 6.58 V = 1.65%<br>
+    Nadal spelnia (&lt;3%), ale zapas mniejszy. Kabel 6mm&sup2; daje wiecej przestrzeni na przyszly upgrade.
+  </div>
+
+  <!-- D.4. Pomiary odbiorcze -- checklista -->
   <h3 id="sec-d4">D.4. Pomiary odbiorcze -- checklista</h3>
-  <p><em>Placeholder</em></p>
+
+  <div class="danger-box">
+    <div class="danger-icon">&#9888; POMIARY ODBIORCZE -- OBOWIAZEK PRAWNY</div>
+    <div class="danger-content">
+      <p><strong>Pomiary odbiorcze musi wykonac osoba z uprawnieniami SEP (Stowarzyszenie Elektrykow Polskich),
+      kategoria E (eksploatacja) lub D (dozor).</strong></p>
+      <ul>
+        <li>Bez protokolu pomiarow: instalacja formalnie NIE ISTNIEJE (brak dokumentu odbioru)</li>
+        <li>Ubezpieczyciel moze odmowic wyplaty odszkodowania w razie pozaru</li>
+        <li>Koszt pomiarow: ~200-400 PLN (za kompletny protokol 6 pomiarow)</li>
+        <li>Elektryk wystawia protokol pomiarow wg wzoru PN-HD 60364-6</li>
+      </ul>
+    </div>
+  </div>
+
+  <p><strong>Tabela pomiarow odbiorczych:</strong></p>
+  <table class="protection-table">
+    <thead>
+      <tr>
+        <th>Nr</th>
+        <th>Pomiar</th>
+        <th>Metoda</th>
+        <th>Wartosc graniczna</th>
+        <th>Wynik</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td><strong>Ciaglosc przewodow ochronnych PE</strong></td>
+        <td>Miernik niskiego napiecia (&lt;50V DC, &ge;200mA)</td>
+        <td>&lt;1&Omega; na polaczenie</td>
+        <td style="text-align:center;">______ &Omega;</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td><strong>Rezystancja izolacji</strong></td>
+        <td>Miernik izolacji 500V DC (megaomomierz)</td>
+        <td>&ge;1M&Omega; (obwody 230/400V)</td>
+        <td style="text-align:center;">______ M&Omega;</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td><strong>Rezystancja uziemienia</strong></td>
+        <td>Miernik uziemienia 3-biegunowy</td>
+        <td>&lt;10&Omega;</td>
+        <td style="text-align:center;">______ &Omega;</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td><strong>Impedancja petli zwarcia</strong></td>
+        <td>Miernik impedancji petli zwarcia</td>
+        <td>Z<sub>s</sub> &times; I<sub>a</sub> &le; U<sub>0</sub> (warunek samoczynnego wylaczania)</td>
+        <td style="text-align:center;">______ &Omega;</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td><strong>Skutecznosc RCD (roznicowki)</strong></td>
+        <td>Tester RCD (symulacja pradu roznicowego)</td>
+        <td>Wylaczenie przy I&Delta;n=30mA w czasie &le;300ms (typ A)</td>
+        <td style="text-align:center;">______ ms</td>
+      </tr>
+      <tr>
+        <td>6</td>
+        <td><strong>Biegunowsc i kolejnosc faz</strong></td>
+        <td>Wskaznik kolejnosci faz + biegunownik</td>
+        <td>L1-L2-L3 zgodna, PE na zaciskach ochronnych</td>
+        <td style="text-align:center;">&#9744; OK</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p class="norm-ref">Pomiary zgodne z PN-HD 60364-6:2016 (sprawdzanie instalacji elektrycznych).
+  Kazdy pomiar dokumentowany w protokole pomiarow odbiorczych z data, podpisem i nr uprawnien SEP.</p>
+
+  <p><strong>Checklista gotowosci instalacji -- PRZED wezwaniem elektryka:</strong></p>
+  <div class="qc-check">
+    <strong>Gotowosci do pomiarow odbiorczych:</strong><br>
+    &#9744; 1. Rozdzielnia kompletna: rozlacznik glowny + 3x RCD + 3x MCB zamontowane i podlaczone<br>
+    &#9744; 2. Kable prowadzone i podlaczone: 3 obwody (oswietlenie, gniazda, CEE) do rozdzielni i punktow<br>
+    &#9744; 3. Uziemienie kompletne: pret fi16 + bednarka 25m + 4 polaczenia + szyna PE<br>
+    &#9744; 4. Gniazda i oprawy zamontowane (nie musza byc czyste, ale podlaczone i zamkniete)<br>
+    &#9744; 5. Kabel zasilajacy YKY 5x6mm&sup2; podlaczony PO STRONIE GARAZU (strone domu podlaczy elektryk)<br>
+    &#9744; 6. Puszki rozgalezne zamkniete (WAGO zacisniete, wieczka nakrecone)<br>
+    &#9744; 7. Opis obwodow na tabliczce w rozdzielni (lub nakleje: "obw. 1 oswietlenie", "obw. 2 gniazda", "obw. 3 CEE")<br>
+    &#9744; 8. Dostep do rozdzielni glownej domu (elektryk musi podlaczyc kabel zasilajacy po stronie domu)
+  </div>
+
+  <div class="tip-box">
+    <strong>Koszt i czas pomiarow:</strong><br>
+    &bull; Pomiary 6-punktowe z protokolem: <strong>200-400 PLN</strong> (region lubelski, 2025/2026)<br>
+    &bull; Czas wizyty: 1-2 godziny (w tym podlaczenie kabla zasilajacego po stronie domu)<br>
+    &bull; Szukaj: "pomiary elektryczne [twoja miejscowosc]" lub pytaj w hurtowni elektrycznej<br>
+    &bull; Przed wizyta wyslij zdjecia rozdzielni i schematu jednokreskowego (sekcja A) -- elektryk przygotuje sie
+  </div>
+
+  <!-- ============================================= -->
+  <!-- STOPKA DOKUMENTU                              -->
+  <!-- ============================================= -->
+  <hr style="margin-top: 20pt; border: none; border-top: 1pt solid #999;">
+  <div style="font-size: 7pt; color: #666; text-align: center; margin-top: 6pt;">
+    <p><strong>Garaz Stalowy 800x700cm -- Instalacje Elektryczne</strong><br>
+    Faza 6 z 8 | Rozdzialy A-D | Luty 2026</p>
+    <p>Dokumentacja komplementarna:<br>
+    Phase 3: Zestawienie materialowe (pozycje I.15-I.27 -- materialy elektryczne)<br>
+    Phase 4: Konstrukcja stalowa (montaz slupow S1, S4, S9, S11 -- punkty uziemienia)<br>
+    Phase 5: Poszycie i bramy (przepusty kablowe PVC fi40 -- przygotowanie tras)</p>
+    <p>PRZED WLACZENIEM INSTALACJI: obowiazkowe pomiary odbiorcze przez uprawnionego elektryka (SEP).</p>
+  </div>
 
 </body>
 </html>
