@@ -122,13 +122,12 @@ Plans:
   3. Opis obwodu warsztatowego wyroznia oprawa liniowa LED 120cm z osobnym wylacznikiem
   4. Schemat uziemienia konstrukcji pokazuje bednarka 30x4mm, punkty polaczenia z rama stalowa i szyne PE w rozdzielni
   5. Specyfikacja kabla zasilajacego z domu (YKY 5x6mm2, peszl, glebokosc 60cm) z dlugoscia trasy
-**Plans**: TBD
+**Plans**: 3 plans in 3 waves
 
 Plans:
-- [ ] 06-01: Schemat jednokreskowy rozdzielni i dobor zabezpieczen
-- [ ] 06-02: Rzut rozmieszczenia gniazd, opraw i tras kablowych
-- [ ] 06-03: Schemat uziemienia i polaczen wyrownawczych konstrukcji stalowej
-- [ ] 06-04: Specyfikacja zasilania z budynku mieszkalnego
+- [ ] 06-01-PLAN.md — Szkielet HTML + CSS + rozdzial A: schemat jednokreskowy rozdzielni, tabela zabezpieczen, uklad modulow DIN (Wave 1)
+- [ ] 06-02-PLAN.md — Rozdzial B: rzut rozmieszczenia gniazd, opraw i tras kablowych 3 obwodow (Wave 2)
+- [ ] 06-03-PLAN.md — Rozdzial C: uziemienie i polaczenia wyrownawcze + rozdzial D: zasilanie z domu i pomiary odbiorcze (Wave 3)
 
 ### Phase 7: Instrukcja Step-by-Step
 **Goal**: Dokumentacja zawiera 5-etapowy przewodnik budowy -- czytelnik przechodzi od pustej dzialki do gotowego garazu w logicznej kolejnosci
@@ -178,10 +177,10 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8
 | 3. Zestawienie Materialowe | 5/5 | Complete | 2026-02-07 |
 | 4. Konstrukcja Stalowa | 4/4 | Complete | 2026-02-07 |
 | 5. Poszycie i Bramy | 4/4 | Complete | 2026-02-07 |
-| 6. Instalacje Elektryczne | 0/4 | Not started | - |
+| 6. Instalacje Elektryczne | 0/3 | Planned | - |
 | 7. Instrukcja Step-by-Step | 0/5 | Not started | - |
 | 8. Ergonomia i Warsztat | 0/3 | Not started | - |
 
 ---
 *Roadmap created: 2026-02-06*
-*Last updated: 2026-02-07 (Phase 5 complete)*
+*Last updated: 2026-02-08 (Phase 6 planned)*
