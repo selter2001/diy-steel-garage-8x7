@@ -5,23 +5,23 @@
 See: .planning/PROJECT.md (updated 2026-02-06)
 
 **Core value:** Dokumentacja na tyle precyzyjna, aby majsterkowicz ze spawarka mogl samodzielnie wybudowac garaz od fundamentu po wykonczenie.
-**Current focus:** Phase 6 -- Poradnik Budowy (Phases 1-5 COMPLETE)
+**Current focus:** Phase 6 -- Instalacje Elektryczne (Phases 1-5 COMPLETE)
 
 ## Current Position
 
-Phase: 5 of 8 (Poszycie, Bramy i Odwodnienie)
-Plan: 4 of 4 in current phase
-Status: Phase complete
-Last activity: 2026-02-07 -- Completed 05-04-PLAN.md (odwodnienie dachu C + wentylacja grawitacyjna D)
+Phase: 6 of 8 (Instalacje Elektryczne)
+Plan: 1 of 3 in current phase
+Status: In progress
+Last activity: 2026-02-08 -- Completed 06-01-PLAN.md (HTML skeleton + chapter A: single-line diagram)
 
-Progress: [████████████████████░░░░░░░░░░░] 65% (20/31)
+Progress: [█████████████████████░░░░░░░░░░] 68% (21/31)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 20
+- Total plans completed: 21
 - Average duration: 5.5 min
-- Total execution time: 110 min
+- Total execution time: 115 min
 
 **By Phase:**
 
@@ -32,10 +32,11 @@ Progress: [████████████████████░░░
 | 3. Zestawienie Materialowe | 5/5 | 13 min | 2.6 min |
 | 4. Konstrukcja Stalowa | 4/4 | 22 min | 5.5 min |
 | 5. Poszycie/Bramy/Odwodnienie | 4/4 | 21 min | 5.3 min |
+| 6. Instalacje Elektryczne | 1/3 | 5 min | 5.0 min |
 
 **Recent Trend:**
-- Last 5 plans: 04-03 (8 min), 05-01 (6 min), 05-02 (6 min), 05-03 (5 min), 05-04 (4 min)
-- Trend: Phase 5 accelerating (6, 6, 5, 4 min) -- PHASE 5 COMPLETE
+- Last 5 plans: 05-02 (6 min), 05-03 (5 min), 05-04 (4 min), 06-01 (5 min)
+- Trend: Stable ~5 min/plan
 
 *Updated after each plan completion*
 
@@ -111,6 +112,11 @@ Recent decisions affecting current work:
 - [05-04]: 14 uchwytow doczolowych co 600mm -- zgodne z BOM Phase 3 sekcja I
 - [05-04]: Kratki wentylacyjne 200x200mm (0.04m2 kazda), razem 0.08m2 nawiew + 0.08m2 wywiew
 - [05-04]: Nawiewy NISKO boczne (h=150mm), wywieway WYSOKO szczytowe (h=2150-2350mm) -- roznica 2200mm efekt kominowy
+- [06-01]: Rozdzielnia 2x12 (24 moduly) zamiast 1x12 -- 3-fazowy CEE wymaga 7 modulow, lacznie 16 zajete
+- [06-01]: Dwa warianty CEE: A (16A/C16/YDY 5x4) domyslny DIY, B (32A/C32/YDY 5x6) ciezki warsztat
+- [06-01]: Typ A RCD obowiazkowy (nie AC) -- PN-HD 60364-4-41 od 2009; DANGER box w dokumentacji
+- [06-01]: RCD3 musi byc 4P dla 3-fazowego CEE; MCB obwodu silowego musi byc 3P
+- [06-01]: Charakterystyka C (nie B) dla MCB obwodu silowego -- tolerancja pradow rozruchowych silnikow
 
 ### Pending Todos
 
@@ -124,6 +130,6 @@ None.
 
 ## Session Continuity
 
-Last session: 2026-02-07 16:50 UTC
-Stopped at: Completed 05-04-PLAN.md (odwodnienie C + wentylacja D) -- PHASE 5 COMPLETE
+Last session: 2026-02-08 10:25 UTC
+Stopped at: Completed 06-01-PLAN.md (HTML skeleton + chapter A: single-line diagram, protection table, DIN layout)
 Resume file: None
