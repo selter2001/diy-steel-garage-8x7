@@ -5,23 +5,23 @@
 See: .planning/PROJECT.md (updated 2026-02-06)
 
 **Core value:** Dokumentacja na tyle precyzyjna, aby majsterkowicz ze spawarka mogl samodzielnie wybudowac garaz od fundamentu po wykonczenie.
-**Current focus:** Phase 7 -- Instrukcja Step-by-Step (Plan 03 complete, 2 remaining)
+**Current focus:** Phase 7 -- Instrukcja Step-by-Step (Plan 04 complete, 1 remaining)
 
 ## Current Position
 
 Phase: 7 of 8 (Instrukcja Step-by-Step)
-Plan: 3 of 5 in current phase
+Plan: 4 of 5 in current phase
 Status: In progress
-Last activity: 2026-02-08 -- Completed 07-03-PLAN.md (Etap 3 montaz konstrukcji)
+Last activity: 2026-02-08 -- Completed 07-04-PLAN.md (Etap 4 poszycie, bramy, odwodnienie)
 
-Progress: [██████████████████████████░░░░░] 84% (26/31)
+Progress: [███████████████████████████░░░░] 87% (27/31)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 26
+- Total plans completed: 27
 - Average duration: 5.4 min
-- Total execution time: 141 min
+- Total execution time: 145 min
 
 **By Phase:**
 
@@ -33,10 +33,10 @@ Progress: [███████████████████████
 | 4. Konstrukcja Stalowa | 4/4 | 22 min | 5.5 min |
 | 5. Poszycie/Bramy/Odwodnienie | 4/4 | 21 min | 5.3 min |
 | 6. Instalacje Elektryczne | 3/3 | 16 min | 5.3 min |
-| 7. Instrukcja Step-by-Step | 3/5 | 15 min | 5.0 min |
+| 7. Instrukcja Step-by-Step | 4/5 | 19 min | 4.8 min |
 
 **Recent Trend:**
-- Last 5 plans: 06-03 (6 min), 07-01 (6 min), 07-02 (4 min), 07-03 (5 min)
+- Last 5 plans: 07-01 (6 min), 07-02 (4 min), 07-03 (5 min), 07-04 (4 min)
 - Trend: Stable ~5 min/plan
 
 *Updated after each plan completion*
@@ -137,6 +137,10 @@ Recent decisions affecting current work:
 - [07-03]: Temporary bracing spec: timber 50x100mm or steel 40x40x2, min 2 per frame, ~45deg, ~3.5m
 - [07-03]: 44 chemical anchors M16 (11 columns x 4 per base plate), drill fi18mm depth 125mm
 - [07-03]: Tolerance table format in C.7 (parameter/nominal/tolerance/method) -- clearer for QC verification
+- [07-04]: 4 danger boxes in Etap 4: sealants 1.6deg, roofwork safety, cable duct sequence, gate springs
+- [07-04]: Cable duct danger box uses SEKWENCJA KRYTYCZNA label (not NIEBEZPIECZENSTWO) -- procedural, not physical danger
+- [07-04]: QC item 11 = rain test (pour water on roof 10 min, 2 people inside with flashlights)
+- [07-04]: Obrobki sequence: okapnik -> wiatrownice -> narozniki -> bramowe (each covers previous edge)
 
 ### Pending Todos
 
@@ -151,5 +155,5 @@ None.
 ## Session Continuity
 
 Last session: 2026-02-08
-Stopped at: Completed 07-03-PLAN.md -- Etap 3 montaz konstrukcji (1798 lines)
+Stopped at: Completed 07-04-PLAN.md -- Etap 4 poszycie, bramy, odwodnienie (2155 lines)
 Resume file: None
