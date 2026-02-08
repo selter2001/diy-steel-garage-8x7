@@ -5,23 +5,23 @@
 See: .planning/PROJECT.md (updated 2026-02-06)
 
 **Core value:** Dokumentacja na tyle precyzyjna, aby majsterkowicz ze spawarka mogl samodzielnie wybudowac garaz od fundamentu po wykonczenie.
-**Current focus:** Phase 6 -- Instalacje Elektryczne (Phases 1-5 COMPLETE)
+**Current focus:** Phase 7 -- Poradnik Budowy Krok po Kroku (Phases 1-6 COMPLETE)
 
 ## Current Position
 
-Phase: 6 of 8 (Instalacje Elektryczne)
-Plan: 2 of 3 in current phase
-Status: In progress
-Last activity: 2026-02-08 -- Completed 06-02-PLAN.md (chapter B: floor plan SVG + circuits + sockets + fixtures + cable table)
+Phase: 6 of 8 (Instalacje Elektryczne) -- COMPLETE
+Plan: 3 of 3 in current phase
+Status: Phase complete
+Last activity: 2026-02-08 -- Completed 06-03-PLAN.md (chapters C+D: grounding, supply cable, finalization -- Phase 6 COMPLETE)
 
-Progress: [██████████████████████░░░░░░░░░] 71% (22/31)
+Progress: [███████████████████████░░░░░░░░] 74% (23/31)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 22
+- Total plans completed: 23
 - Average duration: 5.5 min
-- Total execution time: 120 min
+- Total execution time: 126 min
 
 **By Phase:**
 
@@ -32,10 +32,10 @@ Progress: [██████████████████████░
 | 3. Zestawienie Materialowe | 5/5 | 13 min | 2.6 min |
 | 4. Konstrukcja Stalowa | 4/4 | 22 min | 5.5 min |
 | 5. Poszycie/Bramy/Odwodnienie | 4/4 | 21 min | 5.3 min |
-| 6. Instalacje Elektryczne | 2/3 | 10 min | 5.0 min |
+| 6. Instalacje Elektryczne | 3/3 | 16 min | 5.3 min |
 
 **Recent Trend:**
-- Last 5 plans: 05-03 (5 min), 05-04 (4 min), 06-01 (5 min), 06-02 (5 min)
+- Last 5 plans: 05-04 (4 min), 06-01 (5 min), 06-02 (5 min), 06-03 (6 min)
 - Trend: Stable ~5 min/plan
 
 *Updated after each plan completion*
@@ -121,6 +121,9 @@ Recent decisions affecting current work:
 - [06-02]: G6 gniazdo na 30cm na scianie frontowej (odkurzacz/ladowarka); G1-G5 na 110cm (praca stojaca)
 - [06-02]: L5 oprawa warsztatowa z osobnym wylacznikiem W2 (wg ELEK-06); W1 steruje L1-L4
 - [06-02]: WAGO 221 rekomendowane dla polaczen w puszkach (szybsze, niezawodniejsze niz kostki zaciskowe)
+- [06-03]: Bednarka 30x4mm trasa ~25m via 4 narozniki (P1-S1, P2-S4, P3-S9, P4-S11) + galaz P3->szyna PE
+- [06-03]: Spadek napiecia YKY 5x6mm2 na 30m/25A = 1.10% << 3% (konserwatywnie: rho=0.0225 przy 70C, cos_phi=0.9)
+- [06-03]: System TN-S wyegzekwowany -- zakaz mostka N-PE w rozdzielni garazu (danger-box)
 
 ### Pending Todos
 
@@ -134,6 +137,6 @@ None.
 
 ## Session Continuity
 
-Last session: 2026-02-08 10:37 UTC
-Stopped at: Completed 06-02-PLAN.md (chapter B: floor plan SVG, circuit descriptions, cable length table, installation guide)
+Last session: 2026-02-08 10:47 UTC
+Stopped at: Completed 06-03-PLAN.md -- Phase 6 COMPLETE (chapters C+D: grounding, supply cable, finalization)
 Resume file: None
