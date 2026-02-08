@@ -2149,7 +2149,522 @@
 
   <p style="margin-top:6pt;"><b>Jezeli WSZYSTKIE pozycje zaliczone &rarr; przejdz do Etapu 5 (instalacje, wyposazenie, odbiory).</b></p>
 </div>
-<!-- ETAP 5: PLACEHOLDER -->
+<!-- ============================================================ -->
+<!-- ETAP 5: INSTALACJE, WYPOSAZENIE WARSZTATU, ODBIORY          -->
+<!-- ============================================================ -->
+
+<div class="stage-header" id="etap5">
+  <span class="stage-number">5</span>
+  Etap 5: Instalacje, wyposazenie warsztatu, odbiory
+</div>
+
+<!-- ============================================================ -->
+<!-- E.0. OS CZASU ETAPU                                           -->
+<!-- ============================================================ -->
+
+<h2 id="e0">E.0. Os czasu etapu</h2>
+
+<div class="timeline-box">
+  <b>Czas trwania etapu:</b> 3&ndash;5 dni roboczych (instalacja elektryczna, uziemienie, retusz antykorozyjny, wyposazenie warsztatu, pomiary odbiorcze)<br>
+  <b>Ekipa:</b> 1&ndash;2 osoby (instalacja elektryczna wymaga <b>kwalifikacji SEP</b> lub <b>nadzoru elektryka z uprawnieniami</b>; pomiary odbiorcze MUSI wykonac elektryk z SEP)<br>
+  <b>Wymagania wstepne:</b> (1) Etap 4 QC zaliczona (poszycie zamontowane &mdash; warunek pracy wewnatrz), (2) budynek zamkniety (bramy dzialaja, kratki zamontowane), (3) protokol pomiarow elektrycznych wymaga elektryka z uprawnieniami SEP<br>
+  <b>Mozna rownolegle z:</b> retusz antykorozyjny (E.4) mozna robic rownolegle z instalacja elektryczna (E.1&ndash;E.3)
+</div>
+
+<div class="materials-checklist">
+  <b>Materialy na Etap 5</b> (z <a href="../03-zestawienie-materialowe/03-zestawienie-materialowe.html#sekcja-i">Fazy 3, Sekcja I</a>):
+  <table class="bom-table" style="margin-top:4pt;">
+    <thead>
+      <tr><th>Poz.</th><th>Material</th><th>Ilosc brutto</th><th>Jedn.</th><th>Uwagi</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>I.15</td><td class="nazwa">Kabel YKY 5&times;6 mm&sup2; (zasilanie z domu)</td><td class="num">35</td><td>mb</td><td class="uwagi">W ziemi, peszel, piasek ochronny; ~30 m trasa + zapas</td></tr>
+      <tr><td>I.16</td><td class="nazwa">Rozdzielnia natynkowa 2&times;12 (24 moduly DIN)</td><td class="num">1</td><td>szt.</td><td class="uwagi">IP65, 3-fazowa</td></tr>
+      <tr><td>I.17</td><td class="nazwa">RCD typ A 30 mA (2P + 4P)</td><td class="num">3</td><td>szt.</td><td class="uwagi">RCD1/RCD2 dwubiegunowe, RCD3 czterobiegunowy (CEE)</td></tr>
+      <tr><td>I.18</td><td class="nazwa">Kabel YDYp 3&times;1,5 mm&sup2; (oswietlenie)</td><td class="num">40</td><td>mb</td><td class="uwagi">Obwod 1: 5 opraw LED + 2 wylaczniki</td></tr>
+      <tr><td>I.19</td><td class="nazwa">Kabel YDYp 3&times;2,5 mm&sup2; (gniazda 230V)</td><td class="num">55</td><td>mb</td><td class="uwagi">Obwod 2: 6&times; gniazdo podwojne</td></tr>
+      <tr><td>I.20</td><td class="nazwa">Kabel YDY 5&times;4 mm&sup2; (silowy CEE, wariant A)</td><td class="num">10</td><td>mb</td><td class="uwagi">Wariant B: YDY 5&times;6 mm&sup2; dla 32A</td></tr>
+      <tr><td>I.21</td><td class="nazwa">MCB B16 (oswietlenie, gniazda) + C16/C32 3P (silowy)</td><td class="num">5</td><td>szt.</td><td class="uwagi">Wg schematu Fazy 6, Rozdzial A</td></tr>
+      <tr><td>I.22</td><td class="nazwa">Gniazda podwojne 230V</td><td class="num">6</td><td>szt.</td><td class="uwagi">G1&ndash;G5 na 110 cm, G6 na 30 cm</td></tr>
+      <tr><td>I.23</td><td class="nazwa">Gniazdo CEE 400V 16A (lub 32A)</td><td class="num">1</td><td>szt.</td><td class="uwagi">Czerwone, 5-stykowe</td></tr>
+      <tr><td>I.24</td><td class="nazwa">Oprawy LED (L1&ndash;L5)</td><td class="num">5</td><td>szt.</td><td class="uwagi">Hermetyczne IP65 do garazu</td></tr>
+      <tr><td>I.25</td><td class="nazwa">Wylaczniki (W1, W2)</td><td class="num">2</td><td>szt.</td><td class="uwagi">W1 steruje L1&ndash;L4, W2 steruje L5</td></tr>
+      <tr><td>I.26</td><td class="nazwa">Bednarka stalowa ocynk. 30&times;4 mm</td><td class="num">28</td><td>mb</td><td class="uwagi">Uziemienie: trasa ~25 m + zapas</td></tr>
+      <tr><td>I.27</td><td class="nazwa">Rury kablowe (korytka/peszel)</td><td class="num">~30</td><td>mb</td><td class="uwagi">Trasy wewnetrzne</td></tr>
+      <tr><td>I.28</td><td class="nazwa">Zlaczki WAGO 221</td><td class="num">~40</td><td>szt.</td><td class="uwagi">Polaczenia w puszkach rozgaleźnych</td></tr>
+      <tr><td>I.29</td><td class="nazwa">Puszki rozgaleźne IP44</td><td class="num">~8</td><td>szt.</td><td class="uwagi">Polaczenia obwodow</td></tr>
+    </tbody>
+  </table>
+  <p class="phase-ref">Pelna specyfikacja z cenami i wagami: patrz <a href="../03-zestawienie-materialowe/03-zestawienie-materialowe.html#sekcja-i">Faza 3, Sekcja I (I.15&ndash;I.29)</a>. Razem sekcja I: ~137 kg, ~13 345 PLN orientacyjnie.</p>
+</div>
+
+<!-- ============================================================ -->
+<!-- E.1. INSTALACJA ELEKTRYCZNA (ODWOLANIE DO PHASE 6)            -->
+<!-- ============================================================ -->
+
+<h2 id="e1">E.1. Instalacja elektryczna (odwolanie do Fazy 6)</h2>
+
+<div class="tip-box">
+  <b>UWAGA NA TIMING &mdash; BEDNARKA UZIEMIAJACA:</b> Bednarka 30&times;4 mm musi byc poprowadzona WZDLUZ dolnych rygli ram <b>PRZED zamontowaniem blachy sciennej</b> (Etap 4). Jesli w Etapie 4 nie zamontowales bednarki &mdash; <b>zrob to TERAZ</b>, ale bedzie to wymagalo demontazu fragmentow blachy sciennej w rejonie dolnych rygli. To jest <b>zaleznosc miedzy-etapowa</b> &mdash; idealnie bednarka powinna byc zamontowana w Etapie 3 (po wzniesieniu konstrukcji) lub na poczatku Etapu 4 (przed poszyciem scian). Patrz sekcja <a href="#e2">E.2. Uziemienie</a>.
+</div>
+
+<div class="danger-box">
+  <div class="danger-icon">&#9888; NIEBEZPIECZENSTWO &mdash; PORAZENIE PRADEM 230/400V &mdash; SMIERTELNE</div>
+  <div class="danger-content">
+    <p><strong>Instalacje elektryczna wykonuj BEZ NAPIECIA. Wylacz zasilanie w rozdzielni domu i ZABEZPIECZ przed wlaczeniem (klodka na wylacznik, kartka informacyjna &bdquo;NIE WLACZAC &mdash; PRACE ELEKTRYCZNE&rdquo;).</strong></p>
+    <ul>
+      <li><strong>NIGDY nie pracuj pod napieciem</strong> &mdash; 230V i 400V ZABIJA. Nawet doswiadczeni elektrycy gina od porazenia.</li>
+      <li><strong>Przed dotkniecie przewodow</strong> &mdash; ZAWSZE sprawdz brak napiecia wskaźnikiem fazowym (biegunowka) i miernikiem.</li>
+      <li><strong>Pomiary odbiorcze</strong> (rezystancja izolacji, impedancja petli zwarcia, RCD) <strong>MUSI wykonac elektryk z uprawnieniami SEP.</strong></li>
+    </ul>
+  </div>
+</div>
+
+<div class="step">
+  <b>Krok 1.</b> <b>Rozdzielnia 2&times;12 (24 moduly DIN).</b> Zamontuj rozdzielnie natynkowa IP65 na scianie wewnetrznej garazu (zalecana pozycja: sciana boczna, przy wejsciu). Zainstaluj na szynie DIN:
+  <ul style="margin:2pt 0; padding-left:14pt;">
+    <li><b>Rozlacznik glowny</b> 4P (odcinanie calego zasilania garazu)</li>
+    <li><b>RCD1</b> typ A, 2P, 25A/30mA &mdash; obwod oswietlenia</li>
+    <li><b>RCD2</b> typ A, 2P, 40A/30mA &mdash; obwod gniazd 230V</li>
+    <li><b>RCD3</b> typ A, <b>4P</b>, 40A/30mA &mdash; obwod silowy 3-fazowy CEE</li>
+    <li><b>MCB B10</b> &mdash; obwod 1 (oswietlenie)</li>
+    <li><b>MCB B16</b> &mdash; obwod 2 (gniazda 230V)</li>
+    <li><b>MCB 3P C16</b> (wariant A, 16A) lub <b>MCB 3P C32</b> (wariant B, 32A) &mdash; obwod 3 (silowy CEE)</li>
+  </ul>
+  Schemat polaczen: patrz <a href="../06-instalacje-elektryczne/06-instalacje-elektryczne.html#sec-a">Faza 6, Rozdzial A &mdash; Schemat jednokreskowy rozdzielni</a>. Uklad modulow na szynie DIN: <a href="../06-instalacje-elektryczne/06-instalacje-elektryczne.html#sec-a5">A.5</a>.
+</div>
+
+<div class="tip-box">
+  <b>Typ A RCD obowiazkowy!</b> Norma PN-HD 60364-4-41 (od 2009) wymaga RCD <b>typ A</b> (reaguje na prady roznokierunkowe DC pulsacyjne), a nie typ AC. Typ AC nie wykryje niektorych wyciekow z urzadzen z falownikami (narzedzia akumulatorowe, spawarki inwertorowe). Sprawdz oznaczenie na RCD: symbol &asymp; (typ A), NIE symbol ~ (typ AC).
+</div>
+
+<div class="step">
+  <b>Krok 2.</b> <b>Obwod 1 &mdash; Oswietlenie:</b> Kabel YDYp 3&times;1,5 mm&sup2;, 5 opraw LED hermetycznych IP65 (L1&ndash;L5), 2 wylaczniki (W1 steruje L1&ndash;L4, W2 steruje L5 warsztatowa). Trasy kablowe wg <a href="../06-instalacje-elektryczne/06-instalacje-elektryczne.html#sec-b2">Fazy 6, Rozdzial B.2</a>. Kable prowadz w korytkach/peszlu po konstrukcji stalowej &mdash; NIE luzem.
+</div>
+
+<div class="step">
+  <b>Krok 3.</b> <b>Obwod 2 &mdash; Gniazda 230V:</b> Kabel YDYp 3&times;2,5 mm&sup2;, 6 gniazd podwojnych (G1&ndash;G6). Wysokosc montazu:
+  <ul style="margin:2pt 0; padding-left:14pt;">
+    <li><b>G1&ndash;G5:</b> na wys. <b>110 cm</b> od posadzki (praca stojaca &mdash; wygodny dostep)</li>
+    <li><b>G6:</b> na wys. <b>30 cm</b> (sciana frontowa &mdash; odkurzacz/ladowarka)</li>
+  </ul>
+  Trasy kablowe wg <a href="../06-instalacje-elektryczne/06-instalacje-elektryczne.html#sec-b3">Fazy 6, Rozdzial B.3</a>. Rozmieszczenie gniazd: <a href="../06-instalacje-elektryczne/06-instalacje-elektryczne.html#sec-b1">B.1 (rzut z instalacja)</a>.
+</div>
+
+<div class="step">
+  <b>Krok 4.</b> <b>Obwod 3 &mdash; Silowy CEE 400V:</b>
+  <ul style="margin:2pt 0; padding-left:14pt;">
+    <li><b>Wariant A (domyslny DIY):</b> kabel YDY 5&times;4 mm&sup2;, gniazdo CEE 16A, MCB 3P C16 &mdash; wystarczajacy do spawarki 200A, szlifierki katowej 230 mm, kompresora 3 kW</li>
+    <li><b>Wariant B (ciezki warsztat):</b> kabel YDY 5&times;6 mm&sup2;, gniazdo CEE 32A, MCB 3P C32 &mdash; dla spawarek >250A, tokarek, frezarek</li>
+  </ul>
+  MCB z charakterystyka <b>C</b> (nie B!) &mdash; tolerancja pradow rozruchowych silnikow. Detale: <a href="../06-instalacje-elektryczne/06-instalacje-elektryczne.html#sec-b4">Faza 6, Rozdzial B.4</a>.
+</div>
+
+<div class="step">
+  <b>Krok 5.</b> <b>Polaczenia w puszkach &mdash; zlaczki WAGO 221.</b> Wszystkie polaczenia w puszkach rozgaleźnych wykonuj zlaczkami WAGO serii 221 (0,2&ndash;4 mm&sup2;). Zlaczki WAGO sa szybsze i pewniejsze niz tradycyjne kostki zaciskowe (zacisk sprezynowy, brak luzowania sie z czasem). W kazdej puszce zostaw ~10 cm zapasu przewodu.
+</div>
+
+<p class="phase-ref">Kompletna dokumentacja instalacji elektrycznej (schematy, rzuty, tabele doboru): patrz <a href="../06-instalacje-elektryczne/06-instalacje-elektryczne.html#sec-a">Faza 6, Rozdzial A &mdash; Schemat rozdzielni</a> i <a href="../06-instalacje-elektryczne/06-instalacje-elektryczne.html#sec-b">Rozdzial B &mdash; Rozmieszczenie i trasy kablowe</a>.</p>
+
+<!-- ============================================================ -->
+<!-- E.2. UZIEMIENIE KONSTRUKCJI STALOWEJ                          -->
+<!-- ============================================================ -->
+
+<h2 id="e2">E.2. Uziemienie konstrukcji stalowej</h2>
+
+<div class="step">
+  <b>Krok 6.</b> <b>Bednarka 30&times;4 mm (plaskownik stalowy ocynkowany).</b> Poprowadz bednarke wzdluz dolnych rygli ram, laczac <b>4 narozniki garazu</b>:
+  <ul style="margin:2pt 0; padding-left:14pt;">
+    <li><b>P1</b> &mdash; slup S1 (naroznik frontowy lewy)</li>
+    <li><b>P2</b> &mdash; slup S4 (naroznik frontowy prawy)</li>
+    <li><b>P3</b> &mdash; slup S9 (naroznik tylny lewy)</li>
+    <li><b>P4</b> &mdash; slup S11 (naroznik tylny prawy)</li>
+  </ul>
+  Laczna trasa: <b>~25 m</b>. Lacz bednarke do ramy stalowej <b>srubami M8 z podkladka zebata</b> (min. 2 sruby na naroznik) lub <b>spoinami</b> (spoiny spawane &mdash; pewniejsze, ale wymagaja retuszu antykorozyjnego). Bednarka musi przylegal do konstrukcji na calej dlugosci &mdash; nie moze wisiec luzem.
+</div>
+
+<div class="step">
+  <b>Krok 7.</b> <b>Galaz P3 &rarr; szyna PE w rozdzielni.</b> Od naroznika P3 (slup S9, najblizszy rozdzielni) poprowadz odgalezienie bednarki do <b>szyny PE w rozdzielni garazu</b>. Polaczenie bednarka&ndash;szyna PE: <b>sruba M8 z podkladka zebata</b> (zapewnia kontakt metaliczny przez warstwe cynku). Dlugosc galezi: zalezy od lokalizacji rozdzielni (~2&ndash;4 m).
+</div>
+
+<div class="step">
+  <b>Krok 8.</b> <b>System TN-S &mdash; ZAKAZ mostka N-PE.</b> W rozdzielni garazu NIE WOLNO laczyc przewodu neutralnego (N) z przewodem ochronnym (PE). Uziemienie garazu dziala przez sciezke: <b>bednarka &rarr; szyna PE &rarr; zyla PE kabla YKY 5&times;6 mm&sup2; &rarr; szyna PE rozdzielni domu &rarr; uziemienie budynku</b>. Mostek N-PE jest WYLACZNIE w rozdzielni glownej budynku (punkt rozdzialu PEN).
+</div>
+
+<div class="danger-box">
+  <div class="danger-icon">&#9888; NIEBEZPIECZENSTWO &mdash; MOSTEK N-PE W ROZDZIELNI GARAZU = ZAKAZ!</div>
+  <div class="danger-content">
+    <p><strong>System TN-S wymaga oddzielnych przewodow N i PE na calej trasie od rozdzielni domu do rozdzielni garazu.</strong></p>
+    <ul>
+      <li><strong>ZAKAZ wykonywania mostka N-PE w rozdzielni garazu.</strong> Mostek spowoduje przeplyw pradu wyrownawczego przez bednarke i konstrukcje stalowa garazu.</li>
+      <li><strong>Skutki mostka N-PE:</strong> prad plynacy konstrukcja stalowa = ryzyko <b>porazenia</b> przy dotknieciu garazu + ryzyko <b>pozaru</b> w miejscach polaczen o duzej rezystancji.</li>
+      <li><strong>Prawidlowo:</strong> N i PE sa oddzielne od rozdzielni domu; mostek PEN&rarr;N+PE istnieje TYLKO w rozdzielni glownej budynku.</li>
+    </ul>
+  </div>
+</div>
+
+<p class="phase-ref">Schemat uziemienia, trasa bednarki, polaczenia wyrownawcze: patrz <a href="../06-instalacje-elektryczne/06-instalacje-elektryczne.html#sec-c">Faza 6, Rozdzial C &mdash; Uziemienie i polaczenia wyrownawcze</a>. Szczegoly: <a href="../06-instalacje-elektryczne/06-instalacje-elektryczne.html#sec-c3">C.3 (trasa bednarki)</a>, <a href="../06-instalacje-elektryczne/06-instalacje-elektryczne.html#sec-c5">C.5 (szyna PE)</a>.</p>
+
+<!-- ============================================================ -->
+<!-- E.3. ZASILANIE Z DOMU                                         -->
+<!-- ============================================================ -->
+
+<h2 id="e3">E.3. Zasilanie z domu</h2>
+
+<div class="step">
+  <b>Krok 9.</b> <b>Kabel zasilajacy YKY 5&times;6 mm&sup2; w ziemi.</b> Poloz kabel od rozdzielni domu do rozdzielni garazu:
+  <ul style="margin:2pt 0; padding-left:14pt;">
+    <li><b>Trasa:</b> w ziemi, glebokosc min. <b>60 cm</b> (norma PN-HD 60364-5-52)</li>
+    <li><b>Ochrona:</b> kabel w <b>peszlu ochronnym</b> (rura karbowana fi 40&ndash;50 mm) na calej dlugosci</li>
+    <li><b>Podsypka:</b> piasek ochronny <b>10 cm pod i nad kablem</b> (ochrona przed kamieniami)</li>
+    <li><b>Tasma ostrzegawcza:</b> czerwona &bdquo;UWAGA KABEL ELEKTRYCZNY&rdquo; na gleb. ~30 cm (polowa miedzy kablem a powierzchnia)</li>
+    <li><b>Dlugosc:</b> ~30 m (wg <a href="../06-instalacje-elektryczne/06-instalacje-elektryczne.html#sec-d1">Fazy 6, Rozdzial D.1</a>)</li>
+  </ul>
+</div>
+
+<div class="step">
+  <b>Krok 10.</b> <b>Przejscia przez sciany.</b> Kabel wchodzi do budynku domu i garazu przez <b>przepusty w scianie</b>. Po wprowadzeniu kabla uszczelnij przejscia <b>masa ogniochronna</b> (wymaganie p.poz. &mdash; uszczelnienie musi zachowac klase ognioodpornosci sciany). Uzyj masy silikonowej ogniochronnej lub pianki ogniochronnej.
+</div>
+
+<div class="step">
+  <b>Krok 11.</b> <b>Podlaczenie w rozdzielniach.</b>
+  <ul style="margin:2pt 0; padding-left:14pt;">
+    <li><b>Rozdzielnia domu:</b> podlacz kabel YKY 5&times;6 mm&sup2; pod dedykowany <b>MCB + RCD</b> (lub wylacznik nadmiarowo-roznicopradowy) w rozdzielni domu. Zabezpieczenie nadobciazeniowe musi odpowiadac obciazalnosci kabla.</li>
+    <li><b>Rozdzielnia garazu:</b> podlacz kabel na rozlacznik glowny 4P. Zyla PE &rarr; szyna PE, zyla N &rarr; szyna N. <b>NIE LACZ N z PE</b> (patrz <a href="#e2">E.2, Krok 8</a>).</li>
+  </ul>
+</div>
+
+<div class="tip-box">
+  <b>Spadek napiecia:</b> Na 30 m kabla YKY 5&times;6 mm&sup2; przy obciazeniu 25A spadek napiecia wynosi ~<b>1,1%</b> &mdash; znacznie ponizej dopuszczalnych <b>3%</b> (norma PN-HD 60364-5-52). Kabel jest dobrany z zapasem. Obliczenie: patrz <a href="../06-instalacje-elektryczne/06-instalacje-elektryczne.html#sec-d3">Faza 6, Rozdzial D.3</a>.
+</div>
+
+<p class="phase-ref">Kompletna procedura zasilania z budynku (przekroj rowka kablowego, obliczenia, checklista pomiarow): patrz <a href="../06-instalacje-elektryczne/06-instalacje-elektryczne.html#sec-d">Faza 6, Rozdzial D &mdash; Zasilanie z budynku mieszkalnego</a>.</p>
+
+<!-- ============================================================ -->
+<!-- E.4. RETUSZ ANTYKOROZYJNY KONCOWY                             -->
+<!-- ============================================================ -->
+
+<h2 id="e4">E.4. Retusz antykorozyjny koncowy</h2>
+
+<div class="step">
+  <b>Krok 12.</b> <b>Inspekcja calego garazu.</b> Obejdz garaz wewnatrz i na zewnatrz, oznacz (kreda/tasma malarska) WSZYSTKIE miejsca z uszkodzeniami powloki antykorozyjnej:
+  <ul style="margin:2pt 0; padding-left:14pt;">
+    <li>Zarysowania od montazu blachy (wkrety, drabiny, narzedzia)</li>
+    <li>Odpryski od uderzenia (transport, podnoszenie ram)</li>
+    <li>Spoiny montazowe wykonane w Etapie 3, ktore nie zostaly pomalowane</li>
+    <li>Okolice kotew chemicznych (plytki podstawy slupow)</li>
+    <li>Miejsca polaczen bednarki uziemienowej ze slupami</li>
+    <li>Obrobki blacharskie &mdash; ciete krawedzie</li>
+  </ul>
+</div>
+
+<div class="step">
+  <b>Krok 13.</b> <b>Naprawa powloki &mdash; procedura 3-warstwowa.</b> Dla kazdego oznaczonego miejsca:
+  <ol style="margin:2pt 0; padding-left:18pt;">
+    <li><b>Oczysc</b> &mdash; papier scierny P80&ndash;P120, usun rdze, tluszcz, luźna powloke. Odtlusc acetonem.</li>
+    <li><b>Zagruntuj</b> &mdash; 1 warstwa gruntu antykorozyjnego (np. Hammerite podklad, oksydowany cynk). Schniecie wg karty producenta.</li>
+    <li><b>Pomaluj 2&times; emalia</b> &mdash; kolor zgodny z reszta konstrukcji. Odczekaj miedzy warstwami wg karty.</li>
+  </ol>
+  <b>Cel: 100% pokrycia powierzchni stalowej &mdash; ZERO odslonietej stali.</b> Kazde niepokryte miejsce to poczatek korozji, ktora w warunkach garazu (wilgoc, zmiany temperatury) postepuje szybko.
+</div>
+
+<p class="phase-ref">Pelna procedura antykorozyjna (przygotowanie powierzchni, gruntowanie, malowanie, DFT): patrz <a href="../04-konstrukcja-stalowa/04-konstrukcja-stalowa.html#antykorozja">Faza 4, Rozdzial 11 &mdash; Procedura antykorozyjna</a>. Plan malowania: <a href="../04-konstrukcja-stalowa/04-konstrukcja-stalowa.html#malowanie">Rozdzial 12 &mdash; Plan malowania</a>.</p>
+
+<!-- ============================================================ -->
+<!-- E.5. WYPOSAZENIE WARSZTATU                                    -->
+<!-- ============================================================ -->
+
+<h2 id="e5">E.5. Wyposazenie warsztatu</h2>
+
+<div class="step">
+  <b>Krok 14.</b> <b>Blat roboczy i polka na narzedzia.</b> Zamontuj podstawowe wyposazenie warsztatu:
+  <ul style="margin:2pt 0; padding-left:14pt;">
+    <li><b>Blat roboczy:</b> dlugosc 200&ndash;300 cm, glebokosc 60&ndash;80 cm, wysokosc <b>85&ndash;90 cm</b> (ergonomiczna &mdash; na wysokosci nadgarstkow przy opuszczonych rekach). Material: sklejka 30 mm lub plyta MDF laminowana na ramie stalowej/drewnianej.</li>
+    <li><b>Polka na narzedzia:</b> nad blatem, na wys. 140&ndash;160 cm. Perforowana plyta (peg board) lub listwa magnetyczna na narzedzia reczne.</li>
+    <li><b>Oświetlenie punktowe:</b> oprawa LED L5 (warsztatowa) sterowana wylacznikiem W2 &mdash; powinna byc nad blatem roboczym.</li>
+  </ul>
+</div>
+
+<div class="tip-box">
+  <b>Lokalizacja warsztatu:</b> Strefe warsztatowa zaplanuj po stronie, gdzie sa gniazda <b>G1&ndash;G3</b> (110 cm) &mdash; latwiejszy dostep do pradu dla elektronarzedzi. Gniazdo CEE (400V) powinno byc w zasiegu kabla spawarki (~3&ndash;5 m od strefy roboczej). Szczegolowe wytyczne ergonomiczne: patrz <b>Faza 8 &mdash; Wytyczne Ergonomiczne i Strefa Warsztatowa (w przygotowaniu)</b>.
+</div>
+
+<p class="phase-ref">Faza 8 &mdash; Wytyczne Ergonomiczne i Strefa Warsztatowa (w przygotowaniu). Zawiera: strefy funkcjonalne, komunikacja, oswietlenie stanowiskowe, przechowywanie, BHP w warsztacie.</p>
+
+<!-- ============================================================ -->
+<!-- E.6. POMIARY I FORMALNOSCI                                    -->
+<!-- ============================================================ -->
+
+<h2 id="e6">E.6. Pomiary i formalnosci</h2>
+
+<div class="step">
+  <b>Krok 15.</b> <b>Pomiary odbiorcze instalacji elektrycznej.</b> Zlec pomiary elektrykowi z <b>uprawnieniami SEP</b> (uprawnienia do 1 kV, grupa &bdquo;E&rdquo; lub &bdquo;D&rdquo;). Wymagane pomiary:
+  <table class="bom-table" style="margin-top:4pt;">
+    <thead>
+      <tr><th>Lp.</th><th>Pomiar</th><th>Wymaganie</th><th>Uwagi</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>1</td><td>Rezystancja izolacji</td><td class="num">&gt; 1 M&Omega;</td><td class="uwagi">Kazdy obwod oddzielnie, napieciem probnym 500V DC</td></tr>
+      <tr><td>2</td><td>Impedancja petli zwarcia</td><td class="num">Wg tabel normy</td><td class="uwagi">Zalezy od MCB &mdash; elektryk dobierze probe</td></tr>
+      <tr><td>3</td><td>Skutecznosc RCD</td><td class="num">&lt; 200 ms (30mA)</td><td class="uwagi">Test przyciskiem T + pomiar przyrzadem; typ A</td></tr>
+      <tr><td>4</td><td>Ciaglosc PE</td><td class="num">&lt; 1 &Omega;</td><td class="uwagi">Od kazdego gniazda do szyny PE</td></tr>
+    </tbody>
+  </table>
+  Wynik: <b>protokol pomiarow elektrycznych</b> (dokument z pieczatka elektryka SEP). Zachowaj w dokumentacji garazu.
+</div>
+
+<div class="step">
+  <b>Krok 16.</b> <b>Formalnosci budowlane.</b> Sprawdz wymagania w <b>wydziale architektury urzedu gminy</b>:
+  <ul style="margin:2pt 0; padding-left:14pt;">
+    <li>Garaz <b>56 m&sup2;</b> (8&times;7 m) <b>przekracza 35 m&sup2;</b> &mdash; moze wymagac <b>pozwolenia na budowe</b> (nie tylko zgloszenia). Regulacje zaleza od MPZP, odleglosci od granic dzialki, przeznaczenia terenu.</li>
+    <li>Skontaktuj sie z wydzialem architektury <b>PRZED rozpoczeciem budowy</b> (najlepiej na etapie planowania). Jesli budowa juz trwa &mdash; sprawdz status formalny natychmiast.</li>
+    <li>Wymagane dokumenty moga obejmowac: projekt budowlany, mape do celow projektowych, decyzje o warunkach zabudowy.</li>
+  </ul>
+</div>
+
+<div class="tip-box">
+  <b>Protokol pomiarow elektrycznych</b> jest wymagany przez ubezpieczyciela w razie szkody (pozar, porazenie, przepiecie). Bez protokolu ubezpieczyciel moze odmowic wyplaty odszkodowania. Koszt pomiarow: ~200&ndash;400 PLN. Patrz <a href="../06-instalacje-elektryczne/06-instalacje-elektryczne.html#sec-d4">Faza 6, Rozdzial D.4 &mdash; Checklista pomiarow odbiorczych</a>.
+</div>
+
+<!-- ============================================================ -->
+<!-- E.7. CHECKLISTA ODBIORU KONCOWEGO -- FINAL QC                 -->
+<!-- ============================================================ -->
+
+<h2 id="e7">E.7. Checklista odbioru koncowego garazu &mdash; FINAL QC</h2>
+
+<div class="qc-gate">
+  <b>CHECKLISTA ODBIORU KONCOWEGO &mdash; GARAZ STALOWY 800&times;700 cm</b>
+  <p>Ponizej 27 pozycji obejmujacych WSZYSTKIE 5 etapow budowy. Zaznacz kazda pozycje po sprawdzeniu. Jezeli WSZYSTKIE pozycje sa zaliczone &mdash; garaz jest kompletny i gotowy do uzytkowania.</p>
+
+  <table class="bom-table" style="margin-top:6pt;">
+    <thead>
+      <tr>
+        <th class="chk">&#9744;</th>
+        <th>Lp.</th>
+        <th>Kategoria</th>
+        <th>Kryterium</th>
+        <th>Metoda sprawdzenia</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- FUNDAMENT I POSADZKA (1-4) -->
+      <tr style="background:#f0f0f0;"><td colspan="5"><b>Fundament i posadzka (Etap 1)</b></td></tr>
+      <tr>
+        <td class="chk">&#9744;</td>
+        <td>1</td>
+        <td>Posadzka</td>
+        <td>Posadzka betonowa C20/25 wysezonowana (&gt;28 dni)</td>
+        <td>Data betonowania + 28 dni = data dojrzalosci</td>
+      </tr>
+      <tr>
+        <td class="chk">&#9744;</td>
+        <td>2</td>
+        <td>Posadzka</td>
+        <td>Spadek 1&ndash;1,5% w kierunku bram</td>
+        <td>Poziomnica 2 m + podkladka: na 2 m roznica 2&ndash;3 cm</td>
+      </tr>
+      <tr>
+        <td class="chk">&#9744;</td>
+        <td>3</td>
+        <td>Posadzka</td>
+        <td>Dylatacje naciete co 3&ndash;4 m</td>
+        <td>Wizualnie &mdash; ciecia widoczne, szerokosc 3&ndash;5 mm, glebokosc &frac14; grubosci</td>
+      </tr>
+      <tr>
+        <td class="chk">&#9744;</td>
+        <td>4</td>
+        <td>Posadzka</td>
+        <td>Rury ochronne PVC fi 75 sprawne (2&ndash;3 szt.)</td>
+        <td>Przejscie drutu kontrolnego &mdash; drut przechodzi swobodnie</td>
+      </tr>
+
+      <!-- KONSTRUKCJA STALOWA (5-8) -->
+      <tr style="background:#f0f0f0;"><td colspan="5"><b>Konstrukcja stalowa (Etap 2&ndash;3)</b></td></tr>
+      <tr>
+        <td class="chk">&#9744;</td>
+        <td>5</td>
+        <td>Konstrukcja</td>
+        <td>Pion slupow &plusmn;2 mm / 2600 mm</td>
+        <td>Poziomica 1 m na kazdym slupie, 2 plasz. prostopadle</td>
+      </tr>
+      <tr>
+        <td class="chk">&#9744;</td>
+        <td>6</td>
+        <td>Konstrukcja</td>
+        <td>Przekatne garazu rowne &plusmn;10 mm (10 630 mm)</td>
+        <td>Tasma miernicza: obie przekatne &mdash; roznica &le; 10 mm</td>
+      </tr>
+      <tr>
+        <td class="chk">&#9744;</td>
+        <td>7</td>
+        <td>Konstrukcja</td>
+        <td>Wszystkie spoiny czyste, bez pekniec</td>
+        <td>Wizualnie + latarka: brak por, wklesniec, pekniec</td>
+      </tr>
+      <tr>
+        <td class="chk">&#9744;</td>
+        <td>8</td>
+        <td>Konstrukcja</td>
+        <td>Stezenia dachowe zamontowane (BD1&ndash;BD2, BD2&ndash;BD3)</td>
+        <td>Wizualnie &mdash; 2 pola X-stezen, napiete, polaczenia pewne</td>
+      </tr>
+
+      <!-- POWLOKA ANTYKOROZYJNA (9-10) -->
+      <tr style="background:#f0f0f0;"><td colspan="5"><b>Powloka antykorozyjna (Etap 2&ndash;3, retusz Etap 5)</b></td></tr>
+      <tr>
+        <td class="chk">&#9744;</td>
+        <td>9</td>
+        <td>Antykorozja</td>
+        <td>100% powierzchni stalowej pokryta (zero odslonietej stali)</td>
+        <td>Obejscie calego garazu z latarka &mdash; szukaj blyszczacej stali bez powloki</td>
+      </tr>
+      <tr>
+        <td class="chk">&#9744;</td>
+        <td>10</td>
+        <td>Antykorozja</td>
+        <td>DFT &gt; 100 &micro;m (grunt + 2&times; emalia)</td>
+        <td>Miernik grubosci powloki (opcjonalnie) lub 3 widoczne warstwy</td>
+      </tr>
+
+      <!-- POSZYCIE I SZCZELNOSC (11-13) -->
+      <tr style="background:#f0f0f0;"><td colspan="5"><b>Poszycie i szczelnosc (Etap 4)</b></td></tr>
+      <tr>
+        <td class="chk">&#9744;</td>
+        <td>11</td>
+        <td>Poszycie</td>
+        <td>Dach: 3 uszczelnienia zamontowane (pianka okap, pianka front, butyl zaklady)</td>
+        <td>Wizualnie &mdash; pianka widoczna pod okapnikiem/frontem, tasma w zakladach</td>
+      </tr>
+      <tr>
+        <td class="chk">&#9744;</td>
+        <td>12</td>
+        <td>Poszycie</td>
+        <td>Test deszczowy: brak przeciekow</td>
+        <td>Woda z weza na dach 10 min, 2 osoby wewnatrz z latarkami</td>
+      </tr>
+      <tr>
+        <td class="chk">&#9744;</td>
+        <td>13</td>
+        <td>Poszycie</td>
+        <td>Sciany: wszystkie arkusze zamontowane, wkrety dokrecone</td>
+        <td>Wizualnie &mdash; brak przerw, brak brakujacych wkretow, uszczelki nienaruszone</td>
+      </tr>
+
+      <!-- BRAMY (14-16) -->
+      <tr style="background:#f0f0f0;"><td colspan="5"><b>Bramy (Etap 4)</b></td></tr>
+      <tr>
+        <td class="chk">&#9744;</td>
+        <td>14</td>
+        <td>Bramy</td>
+        <td>Obie bramy dzialaja plynnie (podnoszenie/opuszczanie)</td>
+        <td>Podnieś/opusc kazda brame 3&times; &mdash; plynny ruch, brak szarpan</td>
+      </tr>
+      <tr>
+        <td class="chk">&#9744;</td>
+        <td>15</td>
+        <td>Bramy</td>
+        <td>Sprezyny wyregulowane (brama stoi w polowie)</td>
+        <td>Test rownowagi: brama na 1100 mm &mdash; stoi w miejscu &plusmn;15 cm</td>
+      </tr>
+      <tr>
+        <td class="chk">&#9744;</td>
+        <td>16</td>
+        <td>Bramy</td>
+        <td>Prowadnice pion/poziom OK</td>
+        <td>Poziomica na prowadnicach pionowych i poziomych</td>
+      </tr>
+
+      <!-- ODWODNIENIE I WENTYLACJA (17-19) -->
+      <tr style="background:#f0f0f0;"><td colspan="5"><b>Odwodnienie i wentylacja (Etap 4)</b></td></tr>
+      <tr>
+        <td class="chk">&#9744;</td>
+        <td>17</td>
+        <td>Odwodnienie</td>
+        <td>Rynna fi 125 ze spadkiem, 2 rury spustowe fi 90</td>
+        <td>Polej rynne woda &mdash; woda plynie do obu rur, brak zastoisk</td>
+      </tr>
+      <tr>
+        <td class="chk">&#9744;</td>
+        <td>18</td>
+        <td>Odwodnienie</td>
+        <td>Odprowadzenie wody min. 1 m od fundamentu</td>
+        <td>Mierz odleglosc od rury spustowej do krawedzi fundamentu &ge; 1 m</td>
+      </tr>
+      <tr>
+        <td class="chk">&#9744;</td>
+        <td>19</td>
+        <td>Wentylacja</td>
+        <td>4 kratki wentylacyjne (2 nawiew nisko, 2 wywiew wysoko)</td>
+        <td>Wizualnie + reka przy kratce &mdash; wyczuwalny ciag powietrza</td>
+      </tr>
+
+      <!-- INSTALACJA ELEKTRYCZNA (20-25) -->
+      <tr style="background:#f0f0f0;"><td colspan="5"><b>Instalacja elektryczna (Etap 5)</b></td></tr>
+      <tr>
+        <td class="chk">&#9744;</td>
+        <td>20</td>
+        <td>Elektryka</td>
+        <td>Rozdzielnia 2&times;12 zamontowana, schematy wewnatrz obudowy</td>
+        <td>Otworz rozdzielnie &mdash; schemat jednokreskowy naklejony na wewnetrznej stronie drzwiczek</td>
+      </tr>
+      <tr>
+        <td class="chk">&#9744;</td>
+        <td>21</td>
+        <td>Elektryka</td>
+        <td>3 obwody dzialaja (swiatlo, gniazda 230V, silowy 400V)</td>
+        <td>Wlacz swiatlo, podlacz urzadzenie do gniazda 230V i CEE &mdash; wszystko dziala</td>
+      </tr>
+      <tr>
+        <td class="chk">&#9744;</td>
+        <td>22</td>
+        <td>Elektryka</td>
+        <td>RCD typ A 30 mA &mdash; test przyciskiem T: wylacza w &lt;200 ms</td>
+        <td>Nacisnij przycisk &bdquo;T&rdquo; na kazdym RCD &mdash; musi natychmiast wylaczyc obwod</td>
+      </tr>
+      <tr>
+        <td class="chk">&#9744;</td>
+        <td>23</td>
+        <td>Elektryka</td>
+        <td>Uziemienie bednarki 30&times;4 mm podlaczone do szyny PE</td>
+        <td>Wizualnie &mdash; bednarka ciagla, polaczenia srubowe pewne, galaz do szyny PE</td>
+      </tr>
+      <tr>
+        <td class="chk">&#9744;</td>
+        <td>24</td>
+        <td>Elektryka</td>
+        <td>System TN-S &mdash; brak mostka N-PE w rozdzielni garazu</td>
+        <td>Otworz rozdzielnie &mdash; szyna N i PE sa ODDZIELNE, brak polaczenia miedzy nimi</td>
+      </tr>
+      <tr>
+        <td class="chk">&#9744;</td>
+        <td>25</td>
+        <td>Elektryka</td>
+        <td>Protokol pomiarow elektrycznych od uprawnionego elektryka SEP</td>
+        <td>Dokument papierowy z pieczatka, data, podpis &mdash; zachowaj w dokumentacji</td>
+      </tr>
+
+      <!-- FORMALNOSCI (26-27) -->
+      <tr style="background:#f0f0f0;"><td colspan="5"><b>Formalnosci</b></td></tr>
+      <tr>
+        <td class="chk">&#9744;</td>
+        <td>26</td>
+        <td>Formalnosci</td>
+        <td>Zgloszenie/pozwolenie na budowe &mdash; zalatwione w gminie (jesli wymagane)</td>
+        <td>Decyzja administracyjna lub potwierdzenie zgloszenia w aktach</td>
+      </tr>
+      <tr>
+        <td class="chk">&#9744;</td>
+        <td>27</td>
+        <td>Formalnosci</td>
+        <td>Dokumentacja kompletna: obliczenia (F1), rysunki (F2), BOM (F3), spawanie (F4), poszycie (F5), elektryka (F6), instrukcja (F7)</td>
+        <td>Wszystkie 7 dokumentow wydrukowane/zapisane &mdash; teczka garazu kompletna</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p style="margin-top:10pt; font-size:10pt; text-align:center;"><b>GRATULACJE!</b></p>
+  <p style="text-align:center;">Jezeli wszystkie <b>27 pozycji</b> jest zaznaczonych &mdash; Twoj garaz stalowy 800&times;700 cm jest <b>kompletny i gotowy do uzytkowania</b>.<br>Bezpiecznej eksploatacji!</p>
+</div>
 
 </body>
 </html>
