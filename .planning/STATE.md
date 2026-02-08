@@ -5,23 +5,23 @@
 See: .planning/PROJECT.md (updated 2026-02-06)
 
 **Core value:** Dokumentacja na tyle precyzyjna, aby majsterkowicz ze spawarka mogl samodzielnie wybudowac garaz od fundamentu po wykonczenie.
-**Current focus:** Phase 7 -- Instrukcja Step-by-Step (Plan 04 complete, 1 remaining)
+**Current focus:** Phase 7 COMPLETE -- Instrukcja Step-by-Step (5/5 plans, 2676 lines HTML). Phase 8 not yet started.
 
 ## Current Position
 
-Phase: 7 of 8 (Instrukcja Step-by-Step)
-Plan: 4 of 5 in current phase
-Status: In progress
-Last activity: 2026-02-08 -- Completed 07-04-PLAN.md (Etap 4 poszycie, bramy, odwodnienie)
+Phase: 7 of 8 (Instrukcja Step-by-Step) -- PHASE COMPLETE
+Plan: 5 of 5 in current phase
+Status: Phase complete
+Last activity: 2026-02-08 -- Completed 07-05-PLAN.md (Etap 5 instalacje, odbiory, finalizacja)
 
-Progress: [███████████████████████████░░░░] 87% (27/31)
+Progress: [████████████████████████████░░░] 90% (28/31)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 27
+- Total plans completed: 28
 - Average duration: 5.4 min
-- Total execution time: 145 min
+- Total execution time: 151 min
 
 **By Phase:**
 
@@ -33,10 +33,10 @@ Progress: [███████████████████████
 | 4. Konstrukcja Stalowa | 4/4 | 22 min | 5.5 min |
 | 5. Poszycie/Bramy/Odwodnienie | 4/4 | 21 min | 5.3 min |
 | 6. Instalacje Elektryczne | 3/3 | 16 min | 5.3 min |
-| 7. Instrukcja Step-by-Step | 4/5 | 19 min | 4.8 min |
+| 7. Instrukcja Step-by-Step | 5/5 | 25 min | 5.0 min |
 
 **Recent Trend:**
-- Last 5 plans: 07-01 (6 min), 07-02 (4 min), 07-03 (5 min), 07-04 (4 min)
+- Last 5 plans: 07-01 (6 min), 07-02 (4 min), 07-03 (5 min), 07-04 (4 min), 07-05 (6 min)
 - Trend: Stable ~5 min/plan
 
 *Updated after each plan completion*
@@ -141,6 +141,11 @@ Recent decisions affecting current work:
 - [07-04]: Cable duct danger box uses SEKWENCJA KRYTYCZNA label (not NIEBEZPIECZENSTWO) -- procedural, not physical danger
 - [07-04]: QC item 11 = rain test (pour water on roof 10 min, 2 people inside with flashlights)
 - [07-04]: Obrobki sequence: okapnik -> wiatrownice -> narozniki -> bramowe (each covers previous edge)
+- [07-05]: TOC reorganized: E.3=Zasilanie (was missing), E.7=FINAL QC (was E.5) -- matches actual E.0-E.7 content structure
+- [07-05]: 27-point final acceptance checklist organized by 7 categories across all 5 stages
+- [07-05]: Bednarka timing warning: cross-stage dependency flagged at E.1 start (tip-box)
+- [07-05]: Phase 8 placeholder in E.5 (workshop equipment) -- forward reference
+- [07-05]: Complete Phase 7 document: 2676 lines, 5 stages, 62 cross-references, footer v1.0
 
 ### Pending Todos
 
@@ -155,5 +160,5 @@ None.
 ## Session Continuity
 
 Last session: 2026-02-08
-Stopped at: Completed 07-04-PLAN.md -- Etap 4 poszycie, bramy, odwodnienie (2155 lines)
+Stopped at: Completed 07-05-PLAN.md -- Phase 7 COMPLETE (2676 lines, 5 stages)
 Resume file: None
