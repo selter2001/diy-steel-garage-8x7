@@ -139,14 +139,14 @@ Plans:
   3. Etap 3 (montaz konstrukcji) opisuje kolejnosc wznoszenia (tyl -> boki -> przod -> dach) z tymczasowym stezeniem i kontrola pionu
   4. Etap 4 (poszycie) opisuje montaz blachy dachowej, sciennej, bram, rynien -- z odwolaniem do schematow z Phase 5
   5. Etap 5 (wykonczenie) opisuje instalacje elektryczna, wyposazenie warsztatu i retusz antykorozyjny -- z checklistami odbioru
-**Plans**: TBD
+**Plans**: 5 plans in 5 waves
 
 Plans:
-- [ ] 07-01: Etap 1 -- Roboty ziemne, fundamenty, posadzka betonowa
-- [ ] 07-02: Etap 2 -- Prefabrykacja ram stalowych
-- [ ] 07-03: Etap 3 -- Montaz konstrukcji (wznoszenie, kotwienie, stezenia)
-- [ ] 07-04: Etap 4 -- Poszycie, bramy, odwodnienie
-- [ ] 07-05: Etap 5 -- Instalacje, wyposazenie warsztatu, odbiory
+- [ ] 07-01-PLAN.md -- HTML skeleton + CSS + timeline overview + Etap 1: Roboty ziemne, fundament, posadzka (Wave 1)
+- [ ] 07-02-PLAN.md -- Etap 2: Prefabrykacja ram stalowych (Wave 2)
+- [ ] 07-03-PLAN.md -- Etap 3: Montaz konstrukcji (wznoszenie, kotwienie, stezenia) (Wave 3)
+- [ ] 07-04-PLAN.md -- Etap 4: Poszycie, bramy, odwodnienie (Wave 4)
+- [ ] 07-05-PLAN.md -- Etap 5: Instalacje, wyposazenie warsztatu, odbiory + finalizacja (Wave 5)
 
 ### Phase 8: Wytyczne Ergonomiczne i Strefa Warsztatowa
 **Goal**: Dokumentacja definiuje uklad funkcjonalny garazu -- czytelnik wie gdzie stoja auta, motocykl i warsztat, z zachowaniem ciaglow komunikacyjnych
@@ -178,7 +178,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8
 | 4. Konstrukcja Stalowa | 4/4 | Complete | 2026-02-07 |
 | 5. Poszycie i Bramy | 4/4 | Complete | 2026-02-07 |
 | 6. Instalacje Elektryczne | 0/3 | Planned | - |
-| 7. Instrukcja Step-by-Step | 0/5 | Not started | - |
+| 7. Instrukcja Step-by-Step | 0/5 | Planned | - |
 | 8. Ergonomia i Warsztat | 0/3 | Not started | - |
 
 ---
