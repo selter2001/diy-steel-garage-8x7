@@ -5,14 +5,14 @@
 See: .planning/PROJECT.md (updated 2026-02-06)
 
 **Core value:** Dokumentacja na tyle precyzyjna, aby majsterkowicz ze spawarka mogl samodzielnie wybudowac garaz od fundamentu po wykonczenie.
-**Current focus:** Phase 7 COMPLETE -- Instrukcja Step-by-Step (5/5 plans, 2676 lines HTML). Phase 8 not yet started.
+**Current focus:** Phase 8 -- Wytyczne Ergonomiczne i Strefa Warsztatowa (Phases 1-7 COMPLETE, VERIFIED)
 
 ## Current Position
 
-Phase: 7 of 8 (Instrukcja Step-by-Step) -- PHASE COMPLETE
-Plan: 5 of 5 in current phase
-Status: Phase complete
-Last activity: 2026-02-08 -- Completed 07-05-PLAN.md (Etap 5 instalacje, odbiory, finalizacja)
+Phase: 8 of 8 (Wytyczne Ergonomiczne i Strefa Warsztatowa) -- NOT STARTED
+Plan: 0 of TBD in current phase
+Status: Awaiting planning
+Last activity: 2026-02-08 -- Phase 7 VERIFIED (5/5 must-haves, 8/8 requirements DOKU-04+FUND-01-07)
 
 Progress: [████████████████████████████░░░] 90% (28/31)
 
@@ -160,5 +160,5 @@ None.
 ## Session Continuity
 
 Last session: 2026-02-08
-Stopped at: Completed 07-05-PLAN.md -- Phase 7 COMPLETE (2676 lines, 5 stages)
+Stopped at: Phase 7 VERIFIED and CLOSED -- ready for Phase 8 planning
 Resume file: None

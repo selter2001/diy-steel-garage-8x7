@@ -18,7 +18,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 - [x] **Phase 4: Dokumentacja Konstrukcji Stalowej i Antykorozji** - Opis techniczny prefabrykacji ram, spawania, malowania ✅
 - [x] **Phase 5: Poszycie, Bramy i Odwodnienie** - Dokumentacja montazu blachy, obrobek, bram, rynien, wentylacji ✅
 - [x] **Phase 6: Instalacje Elektryczne** - Schematy 3 obwodow, rozmieszczenie gniazd i opraw, uziemienie ✅
-- [ ] **Phase 7: Instrukcja Step-by-Step** - 5-etapowy przewodnik montazu od fundamentu po wykonczenie
+- [x] **Phase 7: Instrukcja Step-by-Step** - 5-etapowy przewodnik montazu od fundamentu po wykonczenie ✅
 - [ ] **Phase 8: Wytyczne Ergonomiczne i Strefa Warsztatowa** - Uklad funkcjonalny, ciagi komunikacyjne, wyposazenie warsztatu
 
 ## Phase Details
@@ -177,10 +177,10 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8
 | 3. Zestawienie Materialowe | 5/5 | Complete | 2026-02-07 |
 | 4. Konstrukcja Stalowa | 4/4 | Complete | 2026-02-07 |
 | 5. Poszycie i Bramy | 4/4 | Complete | 2026-02-07 |
-| 6. Instalacje Elektryczne | 0/3 | Planned | - |
-| 7. Instrukcja Step-by-Step | 0/5 | Planned | - |
+| 6. Instalacje Elektryczne | 3/3 | Complete | 2026-02-08 |
+| 7. Instrukcja Step-by-Step | 5/5 | Complete | 2026-02-08 |
 | 8. Ergonomia i Warsztat | 0/3 | Not started | - |
 
 ---
 *Roadmap created: 2026-02-06*
-*Last updated: 2026-02-08 (Phase 6 planned)*
+*Last updated: 2026-02-08 (Phase 7 complete, verified)*
