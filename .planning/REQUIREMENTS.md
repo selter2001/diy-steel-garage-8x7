@@ -56,14 +56,14 @@
 
 ### Elektryka (ELEK)
 
-- [ ] **ELEK-01**: Rozdzielnia natynkowa IP65 min. 12 modulow z wylacznikiem glownym B25/C25
-- [ ] **ELEK-02**: 3x RCD 30mA (po jednym na obwod: oswietlenie, gniazda 230V, silowe 400V)
-- [ ] **ELEK-03**: Obwod 1 -- oswietlenie LED: 4x oprawa hermetyczna IP65, przewod YDYp 3x1.5mm2, zabezp. B10
-- [ ] **ELEK-04**: Obwod 2 -- gniazda 230V: 6x gniazdo podwojne IP44, przewod YDYp 3x2.5mm2, zabezp. B16
-- [ ] **ELEK-05**: Obwod 3 -- gniazdo silowe 400V: CEE 16A lub 32A 5P, przewod YDY 5x4/6mm2, zabezp. C16/C32
-- [ ] **ELEK-06**: Oswietlenie warsztatowe: oprawa LED liniowa 120cm 36-48W 4000K CRI>80, osobny wylacznik
-- [ ] **ELEK-07**: Uziemienie konstrukcji: bednarka 30x4mm ocynkowana, podlaczenie do szyny PE w rozdzielni
-- [ ] **ELEK-08**: Kabel zasilajacy z domu do garazu: YKY 5x6mm2 (3-fazowy) w peszlu, min. 60cm w ziemi
+- [x] **ELEK-01**: Rozdzielnia natynkowa IP65 min. 12 modulow z wylacznikiem glownym B25/C25
+- [x] **ELEK-02**: 3x RCD 30mA (po jednym na obwod: oswietlenie, gniazda 230V, silowe 400V)
+- [x] **ELEK-03**: Obwod 1 -- oswietlenie LED: 4x oprawa hermetyczna IP65, przewod YDYp 3x1.5mm2, zabezp. B10
+- [x] **ELEK-04**: Obwod 2 -- gniazda 230V: 6x gniazdo podwojne IP44, przewod YDYp 3x2.5mm2, zabezp. B16
+- [x] **ELEK-05**: Obwod 3 -- gniazdo silowe 400V: CEE 16A lub 32A 5P, przewod YDY 5x4/6mm2, zabezp. C16/C32
+- [x] **ELEK-06**: Oswietlenie warsztatowe: oprawa LED liniowa 120cm 36-48W 4000K CRI>80, osobny wylacznik
+- [x] **ELEK-07**: Uziemienie konstrukcji: bednarka 30x4mm ocynkowana, podlaczenie do szyny PE w rozdzielni
+- [x] **ELEK-08**: Kabel zasilajacy z domu do garazu: YKY 5x6mm2 (3-fazowy) w peszlu, min. 60cm w ziemi
 
 ### Odwodnienie Dachu (ODWO)
 
@@ -165,14 +165,14 @@
 | BRAM-03 | Phase 3 (mat.), Phase 5 (opis) | Pending |
 | WENT-01 | Phase 3 (mat.), Phase 5 (opis) | Pending |
 | WENT-02 | Phase 3 (mat.), Phase 5 (opis) | Pending |
-| ELEK-01 | Phase 6 (schemat) | Pending |
-| ELEK-02 | Phase 6 (schemat) | Pending |
-| ELEK-03 | Phase 6 (schemat) | Pending |
-| ELEK-04 | Phase 6 (schemat) | Pending |
-| ELEK-05 | Phase 6 (schemat) | Pending |
-| ELEK-06 | Phase 6 (schemat) | Pending |
-| ELEK-07 | Phase 6 (schemat) | Pending |
-| ELEK-08 | Phase 6 (schemat) | Pending |
+| ELEK-01 | Phase 6 (schemat) | Complete |
+| ELEK-02 | Phase 6 (schemat) | Complete |
+| ELEK-03 | Phase 6 (schemat) | Complete |
+| ELEK-04 | Phase 6 (schemat) | Complete |
+| ELEK-05 | Phase 6 (schemat) | Complete |
+| ELEK-06 | Phase 6 (schemat) | Complete |
+| ELEK-07 | Phase 6 (schemat) | Complete |
+| ELEK-08 | Phase 6 (schemat) | Complete |
 | ODWO-01 | Phase 3 (mat.), Phase 5 (opis) | Pending |
 | ODWO-02 | Phase 3 (mat.), Phase 5 (opis) | Pending |
 | ODWO-03 | Phase 3 (mat.), Phase 5 (opis) | Pending |

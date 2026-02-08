@@ -17,7 +17,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 - [x] **Phase 3: Zestawienie Materialowe** - Kompletna lista zakupow z ilosciami, wagami i cenami orientacyjnymi ✅
 - [x] **Phase 4: Dokumentacja Konstrukcji Stalowej i Antykorozji** - Opis techniczny prefabrykacji ram, spawania, malowania ✅
 - [x] **Phase 5: Poszycie, Bramy i Odwodnienie** - Dokumentacja montazu blachy, obrobek, bram, rynien, wentylacji ✅
-- [ ] **Phase 6: Instalacje Elektryczne** - Schematy 3 obwodow, rozmieszczenie gniazd i opraw, uziemienie
+- [x] **Phase 6: Instalacje Elektryczne** - Schematy 3 obwodow, rozmieszczenie gniazd i opraw, uziemienie ✅
 - [ ] **Phase 7: Instrukcja Step-by-Step** - 5-etapowy przewodnik montazu od fundamentu po wykonczenie
 - [ ] **Phase 8: Wytyczne Ergonomiczne i Strefa Warsztatowa** - Uklad funkcjonalny, ciagi komunikacyjne, wyposazenie warsztatu
 
@@ -125,9 +125,9 @@ Plans:
 **Plans**: 3 plans in 3 waves
 
 Plans:
-- [ ] 06-01-PLAN.md — Szkielet HTML + CSS + rozdzial A: schemat jednokreskowy rozdzielni, tabela zabezpieczen, uklad modulow DIN (Wave 1)
-- [ ] 06-02-PLAN.md — Rozdzial B: rzut rozmieszczenia gniazd, opraw i tras kablowych 3 obwodow (Wave 2)
-- [ ] 06-03-PLAN.md — Rozdzial C: uziemienie i polaczenia wyrownawcze + rozdzial D: zasilanie z domu i pomiary odbiorcze (Wave 3)
+- [x] 06-01-PLAN.md — Szkielet HTML + CSS + rozdzial A: schemat jednokreskowy rozdzielni, tabela zabezpieczen, uklad modulow DIN (Wave 1)
+- [x] 06-02-PLAN.md — Rozdzial B: rzut rozmieszczenia gniazd, opraw i tras kablowych 3 obwodow (Wave 2)
+- [x] 06-03-PLAN.md — Rozdzial C: uziemienie i polaczenia wyrownawcze + rozdzial D: zasilanie z domu i pomiary odbiorcze (Wave 3)
 
 ### Phase 7: Instrukcja Step-by-Step
 **Goal**: Dokumentacja zawiera 5-etapowy przewodnik budowy -- czytelnik przechodzi od pustej dzialki do gotowego garazu w logicznej kolejnosci
