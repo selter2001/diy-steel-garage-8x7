@@ -1687,13 +1687,262 @@
   <p>Gniazda polaczone w <strong>PETLI</strong> (lasso): RG &rarr; G1 &rarr; G2 &rarr; G3 &rarr; G5 &rarr; G6
   + odgalezienie G1 &rarr; G4.</p>
 
-  <!-- PLACEHOLDERY B.4-B.6 (Task 2) -->
+  <!-- ============================================= -->
+  <!-- B.4. Obwod 3 -- gniazdo silowe CEE 400V       -->
+  <!-- ============================================= -->
   <h3 id="sec-b4">B.4. Obwod 3 -- gniazdo silowe CEE 400V</h3>
-  <p><em>Placeholder</em></p>
+
+  <p><strong>Opis obwodu:</strong></p>
+  <ul>
+    <li><strong>Zabezpieczenie:</strong> C16 3P (wariant A) lub C32 3P (wariant B) za RCD3 (40A/30mA typ A 4P)</li>
+    <li><strong>Kabel:</strong> YDY 5x4mm2 (wariant A) lub YDY 5x6mm2 (wariant B)</li>
+    <li><strong>Gniazdo:</strong> CEE 16A 5P IP44 (wariant A) lub CEE 32A 5P IP44 (wariant B)</li>
+    <li><strong>Prad:</strong> 3-fazowy 400V, max 16A (11kW) lub 32A (22kW)</li>
+  </ul>
+
+  <p><strong>Tabela gniazda CEE:</strong></p>
+  <table class="protection-table">
+    <thead>
+      <tr>
+        <th>Ozn.</th>
+        <th>Sciana</th>
+        <th>X [mm]</th>
+        <th>Y [mm]</th>
+        <th>H [mm]</th>
+        <th>Typ</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>CEE1</strong></td>
+        <td>Tylna</td>
+        <td>2500</td>
+        <td>7000</td>
+        <td>1300</td>
+        <td>CEE 16A lub 32A, 5P (3L+N+PE), IP44</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="variant-box">
+    <p class="variant-label">Wariant A -- CEE 16A (DOMYSLNY)</p>
+    <ul>
+      <li><strong>Kabel:</strong> YDY 5x4mm2 (okragly, 5 zyl), prowadzony w peszlu fi25 po ryglach</li>
+      <li><strong>Zabezpieczenie:</strong> C16 3P + RCD 40A/30mA 4P</li>
+      <li><strong>Dlugosc trasy:</strong> RG &rarr; CEE1 = ~1.5m (trasa wzdluz sciany tylnej)</li>
+      <li><strong>Moc max:</strong> 3 &times; 230V &times; 16A &times; cos0.9 = <strong>9.9 kW</strong></li>
+      <li>Wystarczy dla: spawarki inwertorowej MIG/MAG do 200A (~4kW), kompresora 50L (~2.2kW), wiertarki stolowej</li>
+    </ul>
+  </div>
+
+  <div class="variant-box" style="border-color:#c00;">
+    <p class="variant-label">Wariant B -- CEE 32A (CIEZKI WARSZTAT)</p>
+    <ul>
+      <li><strong>Kabel:</strong> YDY 5x6mm2 (okragly, 5 zyl), prowadzony w peszlu fi32</li>
+      <li><strong>Zabezpieczenie:</strong> C32 3P + RCD 40A/30mA 4P</li>
+      <li><strong>Moc max:</strong> 3 &times; 230V &times; 32A &times; cos0.9 = <strong>19.9 kW</strong></li>
+      <li>Wymagany dla: spawarki MIG/MAG 250A+ (~7kW), kompresora 200L (~4kW), przecinarki plazmowej (~5kW)</li>
+    </ul>
+    <div class="tip-box" style="margin-top:4pt;">
+      <strong>Przy wyborze CEE 32A zmien tez BOM Phase 3:</strong>
+      I.19 kabel z YDY 5x4 na 5x6 (+~50 PLN),
+      I.26 gniazdo z CEE 16A na 32A (+~30 PLN),
+      I.24 MCB z C16 na C32 (+~15 PLN).
+      <strong>Laczna roznica: ~95 PLN.</strong>
+    </div>
+  </div>
+
+  <div class="danger-box">
+    <div class="danger-icon">&#9888; CHARAKTERYSTYKA C OBOWIAZKOWA</div>
+    <div class="danger-content">
+      <p><strong>Charakterystyka C (nie B!) jest OBOWIAZKOWA dla obwodu silowego.</strong></p>
+      <p>Silniki pradu przemiennego (kompresor, spawarka) maja prady rozruchowe 5-10x prad znamionowy.
+      MCB z charakterystyka B zadziala falszywie przy rozruchu -- odcinajac zasilanie w momencie
+      wlaczenia urzadzenia. Charakterystyka C toleruje te impulsy (prog elektromagnetyczny 5-10x In).</p>
+    </div>
+  </div>
+
+  <!-- ============================================= -->
+  <!-- B.5. Tabela dlugosci kabli                    -->
+  <!-- ============================================= -->
   <h3 id="sec-b5">B.5. Tabela dlugosci kabli</h3>
-  <p><em>Placeholder</em></p>
+
+  <p><strong>Tabela zbiorcza dlugosci kabli na obwod:</strong></p>
+  <table class="protection-table">
+    <thead>
+      <tr>
+        <th>Obwod</th>
+        <th>Kabel</th>
+        <th>Trasa</th>
+        <th>Odcinki</th>
+        <th>Netto [m]</th>
+        <th>+15%</th>
+        <th>Brutto [m]</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>1</strong> (oswietl.)</td>
+        <td>YDYp 3x1.5mm2</td>
+        <td>RG&rarr;J1&rarr;W1&rarr;L1-L4 + J1&rarr;W2&rarr;L5</td>
+        <td>RG-J1: 3m, J1-W1: 14m, W1-L1: 3m, L1-L2: 4m, powrot L2-L3: 3.5m, L3-L4: 4m, J1-W2: 0.5m, W2-L5: 1m</td>
+        <td>~33</td>
+        <td>+5</td>
+        <td><strong>~38</strong></td>
+      </tr>
+      <tr>
+        <td><strong>2</strong> (gniazda)</td>
+        <td>YDYp 3x2.5mm2</td>
+        <td>RG&rarr;G1&rarr;G2&rarr;G3&rarr;G5&rarr;G6 + G1&rarr;G4</td>
+        <td>RG-G1: 1m, G1-G2: 2.5m, G2-G3: 2.5m, G3-G5: 7m, G5-G6: 7m, G1-G4: 5.5m, piont: 2.5m</td>
+        <td>~28</td>
+        <td>+4</td>
+        <td><strong>~32</strong></td>
+      </tr>
+      <tr>
+        <td><strong>3</strong> (silowy)</td>
+        <td>YDY 5x4mm2</td>
+        <td>RG&rarr;CEE1</td>
+        <td>RG-CEE1: 1.5m + piont: 1m</td>
+        <td>~2.5</td>
+        <td>+0.5</td>
+        <td><strong>~3</strong></td>
+      </tr>
+      <tr style="background:#f0f8ff;">
+        <td><strong>Zasil.</strong></td>
+        <td>YKY 5x6mm2</td>
+        <td>Dom&rarr;RG</td>
+        <td>Rowek: 25m + wewnatrz garazu: 3m</td>
+        <td>~28</td>
+        <td>+4</td>
+        <td><strong>~32</strong></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p><strong>Weryfikacja krzyzowa z Phase 3 BOM:</strong></p>
+  <table class="protection-table">
+    <thead>
+      <tr>
+        <th>Kabel</th>
+        <th>Phase 3 (I.15-I.19)</th>
+        <th>Phase 6 obliczone</th>
+        <th>Roznica</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>YDYp 3x1.5mm2</td>
+        <td>I.18: 29m brutto</td>
+        <td>38m</td>
+        <td style="color:#c00;">+9m</td>
+        <td style="color:#c00; font-weight:bold;">ZWIEKSZ zamowienie</td>
+      </tr>
+      <tr>
+        <td>YDYp 3x2.5mm2</td>
+        <td>I.17: 35m brutto</td>
+        <td>32m</td>
+        <td style="color:green;">-3m</td>
+        <td style="color:green; font-weight:bold;">OK (BOM ma zapas)</td>
+      </tr>
+      <tr>
+        <td>YDY 5x4mm2</td>
+        <td>I.19: 17m brutto</td>
+        <td>3m</td>
+        <td style="color:green;">-14m</td>
+        <td style="color:green; font-weight:bold;">OK (BOM z duzym zapasem)</td>
+      </tr>
+      <tr>
+        <td>YKY 5x6mm2</td>
+        <td>I.15: 23m brutto</td>
+        <td>32m</td>
+        <td style="color:#c00;">+9m</td>
+        <td style="color:#c00; font-weight:bold;">ZWIEKSZ zamowienie</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="tip-box">
+    <strong>Dlugosci sa ORIENTACYJNE</strong> -- zaleza od dokladnego prowadzenia trasy po ryglach
+    i w korytach kablowych. Przy zakupie DODAJ 15% na zapas i ewentualne pomylki.
+    Lepiej miec 2m za duzo niz 1m za malo.<br><br>
+    <strong>Pozycje do aktualizacji w BOM:</strong>
+    <ul style="margin:2pt 0 0 16pt;">
+      <li>I.18 (YDYp 3x1.5mm2): zwieksz z 29m na <strong>40m</strong></li>
+      <li>I.15 (YKY 5x6mm2): zwieksz z 23m na <strong>35m</strong></li>
+    </ul>
+  </div>
+
+  <!-- ============================================= -->
+  <!-- B.6. Wskazowki montazowe                     -->
+  <!-- ============================================= -->
   <h3 id="sec-b6">B.6. Wskazowki montazowe</h3>
-  <p><em>Placeholder</em></p>
+
+  <p><strong>a) Trasy kablowe -- prowadzenie:</strong></p>
+  <ul>
+    <li><strong>WSZYSTKIE</strong> kable prowadzone PO WEWNETRZNEJ stronie rygli sciennych (nie przez blachy poszyciowe!)</li>
+    <li>W peszlach karbowanych (gietkich) lub korytkach kablowych PVC mocowanych do rygli</li>
+    <li>Peszel: fi16 dla 3x1.5mm2, fi20 dla 3x2.5mm2, fi25 dla 5x4mm2, fi32 dla 5x6mm2</li>
+    <li>Mocowanie peszla: klipsy co 40cm do rygli (wkrety samowiercace 4.2x13mm do profilu stalowego 3mm)</li>
+  </ul>
+
+  <p><strong>b) Trasy kablowe -- zakazy:</strong></p>
+  <ul>
+    <li><strong>NIE</strong> prowadz kabli w przestrzeni miedzy blachami a ryglami (brak wentylacji &rarr; przegrzanie)</li>
+    <li><strong>NIE</strong> wiercic otworow w slupach nosnych (oslabienie przekroju!)</li>
+    <li><strong>NIE</strong> prowadz kabli PO PODLODZE (ryzyko uszkodzenia mechanicznego, zalanie)</li>
+    <li>Kable przechodzace przez sciane: <strong>TYLKO</strong> przez przepusty PVC fi40 (przygotowane w Phase 5)</li>
+  </ul>
+
+  <p><strong>c) Puszki rozdzielcze:</strong></p>
+  <ul>
+    <li>Min. 1 puszka na obwod 1: <strong>J1</strong> na scianie tylnej, h=250cm</li>
+    <li>Min. 1 puszka na obwod 2: <strong>J2</strong> na scianie tylnej, h=240cm, blisko G1</li>
+    <li>Puszki IP44 z dlawnikami kablowymi</li>
+  </ul>
+
+  <div class="qc-check">
+    <strong>Kontrola jakosci -- polaczenia w puszkach:</strong><br>
+    Kazde polaczenie kabli musi byc w puszce -- <strong>NIGDY</strong> lutowac ani skrecac kabli
+    "na wolnym powietrzu". Zlaczki <strong>WAGO 221</strong> (zaciski sprezynowe) = najszybsze
+    i najniezawodniejsze polaczenie. Alternatywa: kostki zaciskowe, ale WAGO sa preferowane.
+  </div>
+
+  <p><strong>d) Mocowanie gniazd i opraw:</strong></p>
+  <ul>
+    <li><strong>Gniazda:</strong> natynkowe IP44, mocowane 2x wkret samowiercacy do puszki natynkowej, puszka do profilu stalowego</li>
+    <li><strong>Oprawy LED:</strong> bezposrednio do platew/rygli 2x wkrety M5 lub klipy fabryczne</li>
+    <li><strong>Wylaczniki:</strong> natynkowe IP44, mocowanie jak gniazda</li>
+  </ul>
+
+  <p><strong>e) Sekwencja montazu:</strong></p>
+  <div class="install-step"><b>Krok 1.</b> Zamontuj rozdzielnie RG na scianie tylnej (4x kolki/wkrety do rygla/slupu)</div>
+  <div class="install-step"><b>Krok 2.</b> Zamontuj koryta kablowe / peszel na trasach obwodow (klipsy co 40cm)</div>
+  <div class="install-step"><b>Krok 3.</b> Wciagnij kable do peszli / poloz w korytach (zaczynaj od najdluzszego obwodu -- obwod 1)</div>
+  <div class="install-step"><b>Krok 4.</b> Zamontuj puszki rozdzielcze J1, J2</div>
+  <div class="install-step"><b>Krok 5.</b> Zamontuj gniazda G1-G6 i CEE1 (nie podlaczaj jeszcze!)</div>
+  <div class="install-step"><b>Krok 6.</b> Zamontuj oprawy L1-L5 (nie podlaczaj jeszcze!)</div>
+  <div class="install-step"><b>Krok 7.</b> Zamontuj wylaczniki W1, W2 (nie podlaczaj jeszcze!)</div>
+  <div class="install-step"><b>Krok 8.</b> Wykonaj WSZYSTKIE polaczenia w puszkach (zlaczki WAGO 221)</div>
+  <div class="install-step"><b>Krok 9.</b> Podlacz gniazda, oprawy i wylaczniki</div>
+  <div class="install-step"><b>Krok 10.</b> Podlacz kable do rozdzielni (<strong>za WYLACZONYM WG!</strong>)</div>
+  <div class="install-step"><b>Krok 11.</b> Sprawdz izolacje i ciaglosc obwodow miernikiem (przed wlaczeniem!)</div>
+
+  <div class="danger-box">
+    <div class="danger-icon">&#9888; KROKI 10-11 -- PODLACZENIE ROZDZIELNI</div>
+    <div class="danger-content">
+      <p><strong>Podlaczenie kabli do rozdzielni (krok 10) i pomiary odbiorcze (krok 11) najlepiej
+      zlecic uprawnionemu elektrykowi.</strong></p>
+      <p>Bledne podlaczenie faz / PE moze spowodowac:</p>
+      <ul>
+        <li>Porazenie pradem (zyly PE i N zamienione &rarr; obudowa pod napieciem)</li>
+        <li>Pozar (zwarcie na szynie, luzne polaczenie &rarr; iskrzenie)</li>
+        <li>Uszkodzenie urzadzen (bledna kolejnosc faz dla silnika 3-fazowego)</li>
+      </ul>
+      <p>Koszt wizyty elektryka: ~200-400 PLN. To inwestycja w bezpieczenstwo.</p>
+    </div>
+  </div>
 
   <!-- SEKCJA C UZIEMIENIE -->
   <h2 id="sec-c" class="section-break">C. Uziemienie i polaczenia wyrownawcze</h2>
