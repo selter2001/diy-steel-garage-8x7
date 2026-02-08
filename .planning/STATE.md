@@ -5,23 +5,23 @@
 See: .planning/PROJECT.md (updated 2026-02-06)
 
 **Core value:** Dokumentacja na tyle precyzyjna, aby majsterkowicz ze spawarka mogl samodzielnie wybudowac garaz od fundamentu po wykonczenie.
-**Current focus:** Phase 7 -- Instrukcja Step-by-Step (Plan 01 complete, 4 remaining)
+**Current focus:** Phase 7 -- Instrukcja Step-by-Step (Plan 02 complete, 3 remaining)
 
 ## Current Position
 
 Phase: 7 of 8 (Instrukcja Step-by-Step)
-Plan: 1 of 5 in current phase
+Plan: 2 of 5 in current phase
 Status: In progress
-Last activity: 2026-02-08 -- Completed 07-01-PLAN.md (HTML skeleton + Etap 1 fundament)
+Last activity: 2026-02-08 -- Completed 07-02-PLAN.md (Etap 2 prefabrykacja ram stalowych)
 
-Progress: [████████████████████████░░░░░░░] 77% (24/31)
+Progress: [█████████████████████████░░░░░░] 81% (25/31)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 24
-- Average duration: 5.5 min
-- Total execution time: 132 min
+- Total plans completed: 25
+- Average duration: 5.4 min
+- Total execution time: 136 min
 
 **By Phase:**
 
@@ -33,11 +33,11 @@ Progress: [███████████████████████
 | 4. Konstrukcja Stalowa | 4/4 | 22 min | 5.5 min |
 | 5. Poszycie/Bramy/Odwodnienie | 4/4 | 21 min | 5.3 min |
 | 6. Instalacje Elektryczne | 3/3 | 16 min | 5.3 min |
-| 7. Instrukcja Step-by-Step | 1/5 | 6 min | 6.0 min |
+| 7. Instrukcja Step-by-Step | 2/5 | 10 min | 5.0 min |
 
 **Recent Trend:**
-- Last 5 plans: 06-01 (5 min), 06-02 (5 min), 06-03 (6 min), 07-01 (6 min)
-- Trend: Stable ~5-6 min/plan
+- Last 5 plans: 06-02 (5 min), 06-03 (6 min), 07-01 (6 min), 07-02 (4 min)
+- Trend: Stable ~5 min/plan
 
 *Updated after each plan completion*
 
@@ -129,6 +129,10 @@ Recent decisions affecting current work:
 - [07-01]: Gantt chart tygodniowy (8 kolumn); materialy w brutto (nie netto) -- zgodne z zamowieniami
 - [07-01]: QC gate Etap 1: przekatna 10630mm (wymiar wewnetrzny 8000x7000), nie 11198mm (obrys 8400x7400)
 - [07-01]: Wzorzec cross-ref: ../XX-name/file.html (relative) + bezposrednie linki do SVG w rysunki/
+- [07-02]: Step numbering restarts per stage (Krok 1-15 in Etap 2, not continuing from Etap 1's 17)
+- [07-02]: TOC updated B.6=weight table, B.7=QC gate (plan had 8 subsections vs TOC's original 7)
+- [07-02]: FA3 ~300kg requires 4 osoby + podnosnik -- critical safety highlight for Etap 3 lifting
+- [07-02]: Materials checklist includes consumables (K.8-K.11) alongside structural steel
 
 ### Pending Todos
 
@@ -143,5 +147,5 @@ None.
 ## Session Continuity
 
 Last session: 2026-02-08
-Stopped at: Completed 07-01-PLAN.md -- HTML skeleton + Etap 1 fundament (893 lines)
+Stopped at: Completed 07-02-PLAN.md -- Etap 2 prefabrykacja ram stalowych (1343 lines)
 Resume file: None
