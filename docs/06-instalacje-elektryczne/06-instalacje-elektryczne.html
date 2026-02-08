@@ -739,5 +739,478 @@
   funkcji (MCB: luk, RCD: toroid). Schemat NIE jest projektem wykonawczym -- sluzy jako wytyczna dla elektryka
   wykonujacego montaz.</p>
 
+  <!-- A.3. Tabela doboru zabezpieczen -->
+  <h3 id="sec-a3">A.3. Tabela doboru zabezpieczen</h3>
+
+  <table class="protection-table">
+    <thead>
+      <tr>
+        <th>Obwod</th>
+        <th>Opis</th>
+        <th>Kabel</th>
+        <th>Iz kabla [A]</th>
+        <th>Zabezp.</th>
+        <th>In [A]</th>
+        <th>RCD</th>
+        <th>Typ RCD</th>
+        <th>Odbiorniki</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>--</td>
+        <td>Zasilanie</td>
+        <td>YKY 5x6mm2</td>
+        <td>44 (met. D)</td>
+        <td>WG B25 3P</td>
+        <td>25</td>
+        <td>--</td>
+        <td>--</td>
+        <td>Calosc garazu</td>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>Oswietlenie LED</td>
+        <td>YDYp 3x1.5mm2</td>
+        <td>15.5 (met. B2)</td>
+        <td>B10</td>
+        <td>10</td>
+        <td>25A/30mA</td>
+        <td>A 2P</td>
+        <td>4x oprawa IP65 36W + 1x LED liniowa 48W = 192W (0.83A)</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Gniazda 230V</td>
+        <td>YDYp 3x2.5mm2</td>
+        <td>21 (met. B2)</td>
+        <td>B16</td>
+        <td>16</td>
+        <td>25A/30mA</td>
+        <td>A 2P</td>
+        <td>6x gniazdo podwojne IP44 230V</td>
+      </tr>
+      <tr style="background:#f0f8ff;">
+        <td>3a</td>
+        <td>Silowy CEE 16A</td>
+        <td>YDY 5x4mm2</td>
+        <td>26 (met. B2)</td>
+        <td>C16 3P</td>
+        <td>16</td>
+        <td>40A/30mA</td>
+        <td>A 4P</td>
+        <td>1x CEE 16A 5P</td>
+      </tr>
+      <tr style="background:#fff0f0;">
+        <td>3b</td>
+        <td>Silowy CEE 32A</td>
+        <td>YDY 5x6mm2</td>
+        <td>34 (met. B2)</td>
+        <td>C32 3P</td>
+        <td>32</td>
+        <td>40A/30mA</td>
+        <td>A 4P</td>
+        <td>1x CEE 32A 5P</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p class="norm-ref">Dobor wg PN-HD 60364-4-43: Ib &le; In &le; Iz (prad obciazenia &le; prad znamionowy
+  zabezpieczenia &le; obciazalnosc dlugotrawala kabla). Metoda instalacji B2 -- kabel wielozylowy w peszlu
+  na scianie (PN-HD 60364-5-52 tab. B.52.2). Metoda D -- kabel w ziemi (kabel zasilajacy YKY).</p>
+
+  <!-- Warianty CEE -->
+  <div class="variant-box">
+    <p class="variant-label">Wariant A -- CEE 16A (domyslny, dla typowego garazu DIY)</p>
+    <ul>
+      <li>Gniazdo: CEE 16A 5P (3L+N+PE)</li>
+      <li>Kabel: YDY 5x4mm2 (Iz = 26A)</li>
+      <li>Zabezpieczenie: C16 3P (3 moduly)</li>
+      <li>RCD: 40A/30mA typ A 4P (4 moduly) + C16 3P (3 moduly) = <strong>7 modulow</strong></li>
+      <li>Wystarczy dla: wiertarki stolowej, malej spawarki inwertorowej do 4kW, kompresora 50L</li>
+    </ul>
+  </div>
+
+  <div class="variant-box">
+    <p class="variant-label">Wariant B -- CEE 32A (ciezki warsztat)</p>
+    <ul>
+      <li>Gniazdo: CEE 32A 5P (3L+N+PE)</li>
+      <li>Kabel: YDY 5x6mm2 (Iz = 34A)</li>
+      <li>Zabezpieczenie: C32 3P (3 moduly)</li>
+      <li>RCD: 40A/30mA typ A 4P (4 moduly) + C32 3P (3 moduly) = <strong>7 modulow</strong></li>
+      <li>Wymagany dla: spawarki MIG/MAG &gt;5kW, kompresora 200L, przecinarki plazmowej</li>
+    </ul>
+    <div class="tip-box" style="margin-top:4pt;">
+      <strong>Uwaga:</strong> Phase 3 BOM (I.26) specyfikuje CEE 16A. Jesli planujesz ciezki sprzet
+      warsztatowy, zamow CEE 32A i zmien kabel na YDY 5x6mm2 -- roznica kosztowa ~100 PLN.
+    </div>
+  </div>
+
+  <!-- Koordynacja RCD/MCB -->
+  <p><strong>Warunek koordynacji RCD/MCB</strong> (In<sub>RCD</sub> &ge; In<sub>MCB</sub>):</p>
+  <table class="protection-table" style="max-width:400px;">
+    <thead>
+      <tr>
+        <th>Element</th>
+        <th>In</th>
+        <th>Warunek</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>RCD1 (25A) &ge; B10 (10A)</td>
+        <td>25A &ge; 10A</td>
+        <td style="color:green; font-weight:bold;">SPELNIA</td>
+      </tr>
+      <tr>
+        <td>RCD2 (25A) &ge; B16 (16A)</td>
+        <td>25A &ge; 16A</td>
+        <td style="color:green; font-weight:bold;">SPELNIA</td>
+      </tr>
+      <tr>
+        <td>RCD3 (40A) &ge; C16 (16A) lub C32 (32A)</td>
+        <td>40A &ge; 16A / 32A</td>
+        <td style="color:green; font-weight:bold;">SPELNIA</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="norm-ref">RCD musi miec In &ge; In zabezpieczenia nadpradowego ZA nim, inaczej RCD ulegnie
+  zniszczeniu przy zwarciu (przeplyw pradu zwarciowego przez styki RCD &gt; ich wytrzymalosc).</p>
+
+  <!-- ============================================= -->
+  <!-- A.4. Opis elementow ochronnych                -->
+  <!-- ============================================= -->
+  <h3 id="sec-a4">A.4. Opis elementow ochronnych</h3>
+
+  <p><strong>a) Wylacznik glowny WG -- B25 3P</strong> (lub C25 3P)</p>
+  <table class="protection-table" style="max-width:500px;">
+    <tbody>
+      <tr><td style="width:120px;"><strong>Parametry</strong></td><td>25A, 3-biegunowy, charakterystyka B (lub C)</td></tr>
+      <tr><td><strong>Funkcja</strong></td><td>Odcinanie zasilania CALEGO garazu jednym ruchem dzwigni</td></tr>
+      <tr><td><strong>Dzialanie</strong></td><td>Termiczne (przeciazenie) + elektromagnetyczne (zwarcie)</td></tr>
+      <tr><td><strong>Kiedy zadziala</strong></td><td>B25: elektromagnetycznie przy 75-125A (zwarcie), termicznie przy &gt;25A przez okres zalezny od przeciazenia</td></tr>
+      <tr><td><strong>Montaz</strong></td><td>Na szynie DIN, 3 moduly</td></tr>
+    </tbody>
+  </table>
+  <p class="norm-ref">C25 jest rownowazny -- roznica w progu elektromagnetycznym: B = 3-5 x In, C = 5-10 x In.
+  C lepszy jesli na garazu jest jednoczesnie duzy silnik indukcyjny (kompressor &gt;2kW).</p>
+
+  <p><strong>b) RCD 1 i RCD 2 -- 25A/30mA typ A 2P</strong></p>
+  <table class="protection-table" style="max-width:500px;">
+    <tbody>
+      <tr><td style="width:120px;"><strong>Parametry</strong></td><td>Prad znamionowy 25A, prad roznicowy 30mA, typ A, 2-biegunowy</td></tr>
+      <tr><td><strong>Funkcja</strong></td><td>Ochrona przeciwporazeniowa -- odlacza obwod gdy prad uplywowy &gt; 30mA</td></tr>
+      <tr><td><strong>Dzialanie</strong></td><td>Porownuje prad w przewodzie fazowym i neutralnym; roznica &gt; 30mA = wytrip</td></tr>
+      <tr><td><strong>Kiedy zadziala</strong></td><td>Uplyw &gt; 30mA (prog wyzwolenia 15-30mA wg normy)</td></tr>
+      <tr><td><strong>Montaz</strong></td><td>Na szynie DIN, 2 moduly kazdy</td></tr>
+      <tr><td><strong>Cena orient.</strong></td><td>80-150 PLN/szt.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="danger-box">
+    <div class="danger-icon">&#9888; TYP A OBOWIAZKOWY</div>
+    <div class="danger-content">
+      <p><strong>TYLKO typ A (lub lepszy: typ F, typ B). Typ AC NIE SPELNIA normy PN-HD 60364-4-41
+      od 2009 roku.</strong></p>
+      <p>Na obudowie RCD typ A ma symbol: polsinusoida + prosta pulsujaca.<br>
+      Typ AC ma TYLKO sinusoide -- NIE kupowac.</p>
+      <p>Dlaczego: Nowoczesne sterowniki LED i elektronarzedzia z regulacja obrotow generuja
+      pulsujacy prad staly. Typ AC NIE wykrywa takiego uplywu -- RCD nie zadziala, porazenie!</p>
+    </div>
+  </div>
+
+  <p><strong>c) RCD 3 -- 40A/30mA typ A 4P</strong></p>
+  <table class="protection-table" style="max-width:500px;">
+    <tbody>
+      <tr><td style="width:120px;"><strong>Parametry</strong></td><td>40A, 30mA, typ A, 4-biegunowy (L1+L2+L3+N)</td></tr>
+      <tr><td><strong>Funkcja</strong></td><td>Ochrona obwodu 3-fazowego CEE</td></tr>
+      <tr><td><strong>Dzialanie</strong></td><td>Monitoruje prad roznicowy na WSZYSTKICH 3 fazach + neutral</td></tr>
+      <tr><td><strong>Montaz</strong></td><td>Na szynie DIN, 4 moduly</td></tr>
+      <tr><td><strong>Cena orient.</strong></td><td>150-250 PLN</td></tr>
+    </tbody>
+  </table>
+  <p class="norm-ref">4P jest OBOWIAZKOWY dla gniazdka 3-fazowego -- monitoruje prad roznicowy
+  na WSZYSTKICH 3 fazach + neutral. RCD 2P na obwodzie 3-fazowym = BRAK ochrony na 2 fazach.</p>
+
+  <p><strong>d) Wylaczniki nadpradowe (MCB) -- B10, B16, C16/C32</strong></p>
+  <table class="protection-table">
+    <thead>
+      <tr>
+        <th>MCB</th>
+        <th>Obwod</th>
+        <th>Chron. kabel</th>
+        <th>Char.</th>
+        <th>Prog elektromag.</th>
+        <th>Bieguny</th>
+        <th>Moduly</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>B10</strong></td>
+        <td>1 (oswietlenie)</td>
+        <td>YDYp 3x1.5mm2 (Iz=15.5A)</td>
+        <td>B</td>
+        <td>30-50A</td>
+        <td>1P</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td><strong>B16</strong></td>
+        <td>2 (gniazda 230V)</td>
+        <td>YDYp 3x2.5mm2 (Iz=21A)</td>
+        <td>B</td>
+        <td>48-80A</td>
+        <td>1P</td>
+        <td>1</td>
+      </tr>
+      <tr>
+        <td><strong>C16 3P</strong></td>
+        <td>3a (CEE 16A)</td>
+        <td>YDY 5x4mm2 (Iz=26A)</td>
+        <td>C</td>
+        <td>80-160A</td>
+        <td>3P</td>
+        <td>3</td>
+      </tr>
+      <tr>
+        <td><strong>C32 3P</strong></td>
+        <td>3b (CEE 32A)</td>
+        <td>YDY 5x6mm2 (Iz=34A)</td>
+        <td>C</td>
+        <td>160-320A</td>
+        <td>3P</td>
+        <td>3</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>Charakterystyka <strong>B</strong> -- dla obwodow oswietleniowych i gniazdowych (brak duzych pradow rozruchowych).</p>
+  <p>Charakterystyka <strong>C</strong> -- dla obwodu silowego ze wzgledu na prady rozruchowe silnikow
+  (kompressor, spawarka). C toleruje krotkotrwale impulsy 5-10 x In bez wyzwolenia.</p>
+
+  <div class="danger-box" style="border-color:#cc6600; background:#fff8f0;">
+    <div class="danger-icon" style="color:#cc6600;">&#9888; UWAGA -- MCB OBWODU SILOWEGO</div>
+    <div class="danger-content">
+      <p>MCB obwodu silowego <strong>MUSI byc 3-biegunowy (3P)</strong> -- odcina WSZYSTKIE 3 fazy
+      jednoczesnie. MCB 1-biegunowy na obwodzie 3-fazowym = 2 fazy pod napieciem po wyzwoleniu = ZAGROZENIE.</p>
+    </div>
+  </div>
+
+  <!-- ============================================= -->
+  <!-- A.5. Uklad modulow na szynie DIN              -->
+  <!-- ============================================= -->
+  <h3 id="sec-a5">A.5. Uklad modulow na szynie DIN</h3>
+
+  <p>Widok frontalny rozdzielni natynkowej 2x12 (24 moduly) z otwartymi drzwiczkami:</p>
+
+  <div class="module-layout">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 320" width="700" height="320">
+      <!-- Obudowa rozdzielni -->
+      <rect x="30" y="15" width="640" height="270" fill="#fafafa" stroke="#000" stroke-width="1.5" rx="4"/>
+      <text x="350" y="12" font-family="Arial" font-size="9" fill="#333" text-anchor="middle" font-weight="bold">
+        Rozdzielnia natynkowa IP65 -- 2x12 (24 moduly)
+      </text>
+
+      <!-- SZYNA DIN GORNA -->
+      <text x="45" y="38" font-family="Arial" font-size="7" fill="#666">Szyna DIN gorna:</text>
+      <line x1="45" y1="42" x2="655" y2="42" stroke="#888" stroke-width="2"/>
+
+      <!-- Moduly 1-3: WG B25 3P (zielony) -->
+      <rect x="50" y="48" width="35" height="60" fill="#c8e6c9" stroke="#333" stroke-width="0.7" rx="2"/>
+      <rect x="90" y="48" width="35" height="60" fill="#c8e6c9" stroke="#333" stroke-width="0.7" rx="2"/>
+      <rect x="130" y="48" width="35" height="60" fill="#c8e6c9" stroke="#333" stroke-width="0.7" rx="2"/>
+      <text x="107" y="72" font-family="Arial" font-size="7" fill="#000" text-anchor="middle" font-weight="bold">WG</text>
+      <text x="107" y="82" font-family="Arial" font-size="6" fill="#000" text-anchor="middle">B25 3P</text>
+      <text x="67" y="115" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">1</text>
+      <text x="107" y="115" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">2</text>
+      <text x="147" y="115" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">3</text>
+
+      <!-- Moduly 4-5: RCD1 25A/30mA (zolty) -->
+      <rect x="175" y="48" width="35" height="60" fill="#fff9c4" stroke="#333" stroke-width="0.7" rx="2"/>
+      <rect x="215" y="48" width="35" height="60" fill="#fff9c4" stroke="#333" stroke-width="0.7" rx="2"/>
+      <text x="212" y="72" font-family="Arial" font-size="7" fill="#000" text-anchor="middle" font-weight="bold">RCD1</text>
+      <text x="212" y="82" font-family="Arial" font-size="5.5" fill="#000" text-anchor="middle">25A/30mA</text>
+      <text x="192" y="115" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">4</text>
+      <text x="232" y="115" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">5</text>
+
+      <!-- Modul 6: B10 (niebieski) -->
+      <rect x="260" y="48" width="35" height="60" fill="#bbdefb" stroke="#333" stroke-width="0.7" rx="2"/>
+      <text x="277" y="72" font-family="Arial" font-size="7" fill="#000" text-anchor="middle" font-weight="bold">B10</text>
+      <text x="277" y="82" font-family="Arial" font-size="6" fill="#000" text-anchor="middle">1P</text>
+      <text x="277" y="115" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">6</text>
+
+      <!-- Moduly 7-8: RCD2 25A/30mA (zolty) -->
+      <rect x="305" y="48" width="35" height="60" fill="#fff9c4" stroke="#333" stroke-width="0.7" rx="2"/>
+      <rect x="345" y="48" width="35" height="60" fill="#fff9c4" stroke="#333" stroke-width="0.7" rx="2"/>
+      <text x="337" y="72" font-family="Arial" font-size="7" fill="#000" text-anchor="middle" font-weight="bold">RCD2</text>
+      <text x="337" y="82" font-family="Arial" font-size="5.5" fill="#000" text-anchor="middle">25A/30mA</text>
+      <text x="322" y="115" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">7</text>
+      <text x="362" y="115" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">8</text>
+
+      <!-- Modul 9: B16 (zielony jasny) -->
+      <rect x="390" y="48" width="35" height="60" fill="#c8e6c9" stroke="#333" stroke-width="0.7" rx="2"/>
+      <text x="407" y="72" font-family="Arial" font-size="7" fill="#000" text-anchor="middle" font-weight="bold">B16</text>
+      <text x="407" y="82" font-family="Arial" font-size="6" fill="#000" text-anchor="middle">1P</text>
+      <text x="407" y="115" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">9</text>
+
+      <!-- Moduly 10-12: wolne (szare) -->
+      <rect x="435" y="48" width="35" height="60" fill="#f0f0f0" stroke="#ccc" stroke-width="0.5" rx="2"/>
+      <rect x="475" y="48" width="35" height="60" fill="#f0f0f0" stroke="#ccc" stroke-width="0.5" rx="2"/>
+      <rect x="515" y="48" width="35" height="60" fill="#f0f0f0" stroke="#ccc" stroke-width="0.5" rx="2"/>
+      <text x="452" y="78" font-family="Arial" font-size="6" fill="#aaa" text-anchor="middle">wolne</text>
+      <text x="492" y="78" font-family="Arial" font-size="6" fill="#aaa" text-anchor="middle">wolne</text>
+      <text x="532" y="78" font-family="Arial" font-size="6" fill="#aaa" text-anchor="middle">wolne</text>
+      <text x="452" y="115" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">10</text>
+      <text x="492" y="115" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">11</text>
+      <text x="532" y="115" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">12</text>
+
+      <!-- SZYNA DIN DOLNA -->
+      <text x="45" y="138" font-family="Arial" font-size="7" fill="#666">Szyna DIN dolna:</text>
+      <line x1="45" y1="142" x2="655" y2="142" stroke="#888" stroke-width="2"/>
+
+      <!-- Moduly 1-4: RCD3 40A/30mA 4P (czerwony jasny) -->
+      <rect x="50" y="148" width="35" height="60" fill="#ffcdd2" stroke="#333" stroke-width="0.7" rx="2"/>
+      <rect x="90" y="148" width="35" height="60" fill="#ffcdd2" stroke="#333" stroke-width="0.7" rx="2"/>
+      <rect x="130" y="148" width="35" height="60" fill="#ffcdd2" stroke="#333" stroke-width="0.7" rx="2"/>
+      <rect x="170" y="148" width="35" height="60" fill="#ffcdd2" stroke="#333" stroke-width="0.7" rx="2"/>
+      <text x="127" y="172" font-family="Arial" font-size="7" fill="#000" text-anchor="middle" font-weight="bold">RCD3</text>
+      <text x="127" y="182" font-family="Arial" font-size="5.5" fill="#000" text-anchor="middle">40A/30mA 4P</text>
+      <text x="67" y="215" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">1</text>
+      <text x="107" y="215" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">2</text>
+      <text x="147" y="215" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">3</text>
+      <text x="187" y="215" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">4</text>
+
+      <!-- Moduly 5-7: C16 3P (czerwony) -->
+      <rect x="215" y="148" width="35" height="60" fill="#ef9a9a" stroke="#333" stroke-width="0.7" rx="2"/>
+      <rect x="255" y="148" width="35" height="60" fill="#ef9a9a" stroke="#333" stroke-width="0.7" rx="2"/>
+      <rect x="295" y="148" width="35" height="60" fill="#ef9a9a" stroke="#333" stroke-width="0.7" rx="2"/>
+      <text x="272" y="172" font-family="Arial" font-size="7" fill="#000" text-anchor="middle" font-weight="bold">C16 3P</text>
+      <text x="272" y="182" font-family="Arial" font-size="5.5" fill="#000" text-anchor="middle">(lub C32 3P)</text>
+      <text x="232" y="215" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">5</text>
+      <text x="272" y="215" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">6</text>
+      <text x="312" y="215" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">7</text>
+
+      <!-- Moduly 8-12: wolne (szare) -->
+      <rect x="340" y="148" width="35" height="60" fill="#f0f0f0" stroke="#ccc" stroke-width="0.5" rx="2"/>
+      <rect x="380" y="148" width="35" height="60" fill="#f0f0f0" stroke="#ccc" stroke-width="0.5" rx="2"/>
+      <rect x="420" y="148" width="35" height="60" fill="#f0f0f0" stroke="#ccc" stroke-width="0.5" rx="2"/>
+      <rect x="460" y="148" width="35" height="60" fill="#f0f0f0" stroke="#ccc" stroke-width="0.5" rx="2"/>
+      <rect x="500" y="148" width="35" height="60" fill="#f0f0f0" stroke="#ccc" stroke-width="0.5" rx="2"/>
+      <text x="357" y="178" font-family="Arial" font-size="6" fill="#aaa" text-anchor="middle">wolne</text>
+      <text x="397" y="178" font-family="Arial" font-size="6" fill="#aaa" text-anchor="middle">wolne</text>
+      <text x="437" y="178" font-family="Arial" font-size="6" fill="#aaa" text-anchor="middle">wolne</text>
+      <text x="477" y="178" font-family="Arial" font-size="6" fill="#aaa" text-anchor="middle">wolne</text>
+      <text x="517" y="178" font-family="Arial" font-size="6" fill="#aaa" text-anchor="middle">wolne</text>
+      <text x="357" y="215" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">8</text>
+      <text x="397" y="215" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">9</text>
+      <text x="437" y="215" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">10</text>
+      <text x="477" y="215" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">11</text>
+      <text x="517" y="215" font-family="Arial" font-size="5" fill="#888" text-anchor="middle">12</text>
+
+      <!-- LEGENDA -->
+      <text x="50" y="240" font-family="Arial" font-size="7" fill="#333" font-weight="bold">Legenda:</text>
+      <rect x="50" y="246" width="14" height="10" fill="#c8e6c9" stroke="#333" stroke-width="0.5"/>
+      <text x="68" y="254" font-family="Arial" font-size="6" fill="#333">Wylacznik glowny / MCB obwodu 2</text>
+      <rect x="220" y="246" width="14" height="10" fill="#fff9c4" stroke="#333" stroke-width="0.5"/>
+      <text x="238" y="254" font-family="Arial" font-size="6" fill="#333">RCD (roznicowki)</text>
+      <rect x="350" y="246" width="14" height="10" fill="#bbdefb" stroke="#333" stroke-width="0.5"/>
+      <text x="368" y="254" font-family="Arial" font-size="6" fill="#333">Obwod 1 (oswietlenie)</text>
+      <rect x="50" y="260" width="14" height="10" fill="#ffcdd2" stroke="#333" stroke-width="0.5"/>
+      <text x="68" y="268" font-family="Arial" font-size="6" fill="#333">RCD3 obwod 3 (silowy)</text>
+      <rect x="220" y="260" width="14" height="10" fill="#ef9a9a" stroke="#333" stroke-width="0.5"/>
+      <text x="238" y="268" font-family="Arial" font-size="6" fill="#333">MCB obwodu 3 (silowy)</text>
+      <rect x="350" y="260" width="14" height="10" fill="#f0f0f0" stroke="#ccc" stroke-width="0.5"/>
+      <text x="368" y="268" font-family="Arial" font-size="6" fill="#333">Wolne moduly</text>
+    </svg>
+  </div>
+
+  <!-- Tabela zestawienia modulow -->
+  <table class="protection-table">
+    <thead>
+      <tr>
+        <th>Element</th>
+        <th>Szyna</th>
+        <th>Pozycje</th>
+        <th>Ilosc modulow</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>WG B25 3P</td><td>Gorna</td><td>1-3</td><td>3</td></tr>
+      <tr><td>RCD1 25A/30mA 2P</td><td>Gorna</td><td>4-5</td><td>2</td></tr>
+      <tr><td>B10 1P</td><td>Gorna</td><td>6</td><td>1</td></tr>
+      <tr><td>RCD2 25A/30mA 2P</td><td>Gorna</td><td>7-8</td><td>2</td></tr>
+      <tr><td>B16 1P</td><td>Gorna</td><td>9</td><td>1</td></tr>
+      <tr><td style="color:#aaa;">Wolne</td><td>Gorna</td><td>10-12</td><td style="color:#aaa;">3</td></tr>
+      <tr><td>RCD3 40A/30mA 4P</td><td>Dolna</td><td>1-4</td><td>4</td></tr>
+      <tr><td>C16 3P (lub C32 3P)</td><td>Dolna</td><td>5-7</td><td>3</td></tr>
+      <tr><td style="color:#aaa;">Wolne</td><td>Dolna</td><td>8-12</td><td style="color:#aaa;">5</td></tr>
+      <tr class="subtotal">
+        <td colspan="3">RAZEM zajete</td>
+        <td><strong>16 z 24</strong></td>
+      </tr>
+      <tr>
+        <td colspan="3" style="color:#aaa;">Wolne sloty (rezerwowe)</td>
+        <td style="color:#aaa;">8 z 24</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p class="norm-ref">Rozdzielnia 2x12 (24 moduly ogolne) daje 8 wolnych slotow -- zapas na przyszla
+  rozbudowe (np. obwod napedu bramy, obwod grzewczy, dodatkowy obwod gniazdowy).</p>
+
+  <div class="tip-box">
+    <strong>Alternatywa 1-fazowa:</strong> Jesli CEE jest 1-fazowy 32A (2P RCD + C32 1P = 3 mod.),
+    calosc ZMIESCI SIE na 1 szynie 12-modulowej. Ale rozdzielnia 2x12 kosztuje ~30-50 PLN wiecej
+    i daje zapas na przyszlosc.
+  </div>
+
+  <!-- ============================================= -->
+  <!-- PLACEHOLDERY NA ROZDZIALY B, C, D             -->
+  <!-- ============================================= -->
+
+  <!-- SEKCJA B ROZMIESZCZENIE -->
+  <h2 id="sec-b" class="section-break">B. Rozmieszczenie gniazd, opraw i tras kablowych</h2>
+  <p><em>Sekcja B -- w przygotowaniu (Plan 06-02).</em></p>
+  <h3 id="sec-b1">B.1. Rzut garazu z instalacja elektryczna</h3>
+  <p><em>Placeholder</em></p>
+  <h3 id="sec-b2">B.2. Obwod 1 -- oswietlenie LED</h3>
+  <p><em>Placeholder</em></p>
+  <h3 id="sec-b3">B.3. Obwod 2 -- gniazda 230V</h3>
+  <p><em>Placeholder</em></p>
+  <h3 id="sec-b4">B.4. Obwod 3 -- gniazdo silowe CEE 400V</h3>
+  <p><em>Placeholder</em></p>
+  <h3 id="sec-b5">B.5. Tabela dlugosci kabli</h3>
+  <p><em>Placeholder</em></p>
+  <h3 id="sec-b6">B.6. Wskazowki montazowe</h3>
+  <p><em>Placeholder</em></p>
+
+  <!-- SEKCJA C UZIEMIENIE -->
+  <h2 id="sec-c" class="section-break">C. Uziemienie i polaczenia wyrownawcze</h2>
+  <p><em>Sekcja C -- w przygotowaniu (Plan 06-03).</em></p>
+  <h3 id="sec-c1">C.1. Schemat uziemienia</h3>
+  <p><em>Placeholder</em></p>
+  <h3 id="sec-c2">C.2. Pret uziemiajacy</h3>
+  <p><em>Placeholder</em></p>
+  <h3 id="sec-c3">C.3. Bednarka 30x4mm -- trasa i polaczenia</h3>
+  <p><em>Placeholder</em></p>
+  <h3 id="sec-c4">C.4. Polaczenia z rama stalowa</h3>
+  <p><em>Placeholder</em></p>
+  <h3 id="sec-c5">C.5. Szyna PE w rozdzielni</h3>
+  <p><em>Placeholder</em></p>
+  <h3 id="sec-c6">C.6. Weryfikacja rezystancji uziemienia</h3>
+  <p><em>Placeholder</em></p>
+
+  <!-- SEKCJA D ZASILANIE -->
+  <h2 id="sec-d" class="section-break">D. Zasilanie z budynku mieszkalnego</h2>
+  <p><em>Sekcja D -- w przygotowaniu (Plan 06-04).</em></p>
+  <h3 id="sec-d1">D.1. Kabel YKY 5x6mm2 -- specyfikacja</h3>
+  <p><em>Placeholder</em></p>
+  <h3 id="sec-d2">D.2. Przekroj rowka kablowego</h3>
+  <p><em>Placeholder</em></p>
+  <h3 id="sec-d3">D.3. Obliczenie spadku napiecia</h3>
+  <p><em>Placeholder</em></p>
+  <h3 id="sec-d4">D.4. Pomiary odbiorcze -- checklista</h3>
+  <p><em>Placeholder</em></p>
+
 </body>
 </html>
