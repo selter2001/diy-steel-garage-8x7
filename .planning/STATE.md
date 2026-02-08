@@ -10,18 +10,18 @@ See: .planning/PROJECT.md (updated 2026-02-06)
 ## Current Position
 
 Phase: 6 of 8 (Instalacje Elektryczne)
-Plan: 1 of 3 in current phase
+Plan: 2 of 3 in current phase
 Status: In progress
-Last activity: 2026-02-08 -- Completed 06-01-PLAN.md (HTML skeleton + chapter A: single-line diagram)
+Last activity: 2026-02-08 -- Completed 06-02-PLAN.md (chapter B: floor plan SVG + circuits + sockets + fixtures + cable table)
 
-Progress: [█████████████████████░░░░░░░░░░] 68% (21/31)
+Progress: [██████████████████████░░░░░░░░░] 71% (22/31)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 21
+- Total plans completed: 22
 - Average duration: 5.5 min
-- Total execution time: 115 min
+- Total execution time: 120 min
 
 **By Phase:**
 
@@ -32,10 +32,10 @@ Progress: [█████████████████████░░
 | 3. Zestawienie Materialowe | 5/5 | 13 min | 2.6 min |
 | 4. Konstrukcja Stalowa | 4/4 | 22 min | 5.5 min |
 | 5. Poszycie/Bramy/Odwodnienie | 4/4 | 21 min | 5.3 min |
-| 6. Instalacje Elektryczne | 1/3 | 5 min | 5.0 min |
+| 6. Instalacje Elektryczne | 2/3 | 10 min | 5.0 min |
 
 **Recent Trend:**
-- Last 5 plans: 05-02 (6 min), 05-03 (5 min), 05-04 (4 min), 06-01 (5 min)
+- Last 5 plans: 05-03 (5 min), 05-04 (4 min), 06-01 (5 min), 06-02 (5 min)
 - Trend: Stable ~5 min/plan
 
 *Updated after each plan completion*
@@ -117,6 +117,10 @@ Recent decisions affecting current work:
 - [06-01]: Typ A RCD obowiazkowy (nie AC) -- PN-HD 60364-4-41 od 2009; DANGER box w dokumentacji
 - [06-01]: RCD3 musi byc 4P dla 3-fazowego CEE; MCB obwodu silowego musi byc 3P
 - [06-01]: Charakterystyka C (nie B) dla MCB obwodu silowego -- tolerancja pradow rozruchowych silnikow
+- [06-02]: Cable lengths recalculated: YDYp 3x1.5 needs 38m (BOM I.18 had 29m), YKY 5x6 needs 32m (BOM I.15 had 23m) -- BOM update recommended
+- [06-02]: G6 gniazdo na 30cm na scianie frontowej (odkurzacz/ladowarka); G1-G5 na 110cm (praca stojaca)
+- [06-02]: L5 oprawa warsztatowa z osobnym wylacznikiem W2 (wg ELEK-06); W1 steruje L1-L4
+- [06-02]: WAGO 221 rekomendowane dla polaczen w puszkach (szybsze, niezawodniejsze niz kostki zaciskowe)
 
 ### Pending Todos
 
@@ -130,6 +134,6 @@ None.
 
 ## Session Continuity
 
-Last session: 2026-02-08 10:25 UTC
-Stopped at: Completed 06-01-PLAN.md (HTML skeleton + chapter A: single-line diagram, protection table, DIN layout)
+Last session: 2026-02-08 10:37 UTC
+Stopped at: Completed 06-02-PLAN.md (chapter B: floor plan SVG, circuit descriptions, cable length table, installation guide)
 Resume file: None
