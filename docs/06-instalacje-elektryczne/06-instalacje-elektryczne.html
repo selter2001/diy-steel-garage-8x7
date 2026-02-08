@@ -1944,21 +1944,483 @@
     </div>
   </div>
 
-  <!-- SEKCJA C UZIEMIENIE -->
+  <!-- ============================================= -->
+  <!-- C. UZIEMIENIE I POLACZENIA WYROWNAWCZE        -->
+  <!-- ============================================= -->
   <h2 id="sec-c" class="section-break">C. Uziemienie i polaczenia wyrownawcze</h2>
-  <p><em>Sekcja C -- w przygotowaniu (Plan 06-03).</em></p>
+
+  <div class="danger-box">
+    <div class="danger-icon">&#9888; GARAZ STALOWY BEZ UZIEMIENIA = ZAGROZENIE ZYCIA</div>
+    <div class="danger-content">
+      <p><strong>Cala konstrukcja (slupy, rygle, platwie, blacha) jest przewodzaca. W razie uszkodzenia
+      izolacji kabla lub urzadzenia, dotkniecie DOWOLNEGO elementu stalowego moze spowodowac
+      smiertelne porazenie pradem. Uziemienie NIE JEST opcjonalne.</strong></p>
+      <ul>
+        <li>Rezystancja uziemienia musi byc &lt;10&Omega; (norma PN-HD 60364-5-54)</li>
+        <li>Bednarka 30x4mm (120mm&sup2;) laczy pret uziemiajacy z 4 punktami na ramie stalowej</li>
+        <li>Szyna PE w rozdzielni zbiera przewody ochronne ze WSZYSTKICH obwodow</li>
+        <li>Bez sprawnego uziemienia: RCD (roznicowka) NIE ZADZIALALA prawidlowo</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- C.1. Schemat uziemienia -->
   <h3 id="sec-c1">C.1. Schemat uziemienia</h3>
-  <p><em>Placeholder</em></p>
+
+  <p>Ponizszy schemat przedstawia trase bednarki 30x4mm laczacej pret uziemiajacy z 4 punktami
+  polaczenia na ramie stalowej garazu oraz z szyna PE w rozdzielni.</p>
+
+  <div class="sheet-layout">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" width="700" height="500">
+      <title>Schemat uziemienia garazu -- rzut z gory i elewacja boczna</title>
+
+      <!-- === RZUT Z GORY (gorna polowa) === -->
+      <text x="350" y="18" font-family="Arial" font-size="11" font-weight="bold" text-anchor="middle" fill="#333">Rzut z gory -- trasa bednarki 30x4mm</text>
+
+      <!-- Obrys garazu -->
+      <rect x="50" y="30" width="600" height="210" fill="none" stroke="#333" stroke-width="1.5"/>
+
+      <!-- Slupy narozne (4 punkty polaczenia) -->
+      <rect x="44" y="24" width="12" height="12" fill="#666" stroke="#000" stroke-width="0.7"/>
+      <text x="50" y="56" font-family="Arial" font-size="7" text-anchor="middle" fill="#333">S1</text>
+      <rect x="644" y="24" width="12" height="12" fill="#666" stroke="#000" stroke-width="0.7"/>
+      <text x="650" y="56" font-family="Arial" font-size="7" text-anchor="middle" fill="#333">S4</text>
+      <rect x="44" y="224" width="12" height="12" fill="#666" stroke="#000" stroke-width="0.7"/>
+      <text x="50" y="254" font-family="Arial" font-size="7" text-anchor="middle" fill="#333">S9</text>
+      <rect x="644" y="224" width="12" height="12" fill="#666" stroke="#000" stroke-width="0.7"/>
+      <text x="650" y="254" font-family="Arial" font-size="7" text-anchor="middle" fill="#333">S11</text>
+
+      <!-- Punkty polaczenia P1-P4 (pomaranczowe kola) -->
+      <circle cx="50" cy="30" r="6" fill="#FF9800" stroke="#E65100" stroke-width="1.5"/>
+      <text x="26" y="34" font-family="Arial" font-size="7" font-weight="bold" fill="#E65100">P1</text>
+      <circle cx="650" cy="30" r="6" fill="#FF9800" stroke="#E65100" stroke-width="1.5"/>
+      <text x="664" y="34" font-family="Arial" font-size="7" font-weight="bold" fill="#E65100">P2</text>
+      <circle cx="50" cy="236" r="6" fill="#FF9800" stroke="#E65100" stroke-width="1.5"/>
+      <text x="26" y="240" font-family="Arial" font-size="7" font-weight="bold" fill="#E65100">P3</text>
+      <circle cx="650" cy="236" r="6" fill="#FF9800" stroke="#E65100" stroke-width="1.5"/>
+      <text x="664" y="240" font-family="Arial" font-size="7" font-weight="bold" fill="#E65100">P4</text>
+
+      <!-- Trasa bednarki (pomaranczowa, gruba) -->
+      <!-- Odcinek 1: Pret uziemiajacy -> P3 (S9) -->
+      <line x1="50" y1="280" x2="50" y2="242" stroke="#FF9800" stroke-width="3" stroke-dasharray="8,3"/>
+      <text x="30" y="268" font-family="Arial" font-size="6" fill="#E65100" transform="rotate(-90,30,268)">z preta</text>
+
+      <!-- Odcinek 2: P3 (S9) -> P1 (S1) wzdluz sciany lewej -->
+      <line x1="50" y1="236" x2="50" y2="30" stroke="#FF9800" stroke-width="3"/>
+      <text x="34" y="133" font-family="Arial" font-size="6" fill="#E65100" transform="rotate(-90,34,133)">7000mm</text>
+
+      <!-- Odcinek 3: P1 (S1) -> P2 (S4) wzdluz sciany frontowej -->
+      <line x1="50" y1="30" x2="650" y2="30" stroke="#FF9800" stroke-width="3"/>
+      <text x="350" y="24" font-family="Arial" font-size="6" fill="#E65100" text-anchor="middle">7920mm</text>
+
+      <!-- Odcinek 4: P2 (S4) -> P4 (S11) wzdluz sciany prawej -->
+      <line x1="650" y1="30" x2="650" y2="236" stroke="#FF9800" stroke-width="3"/>
+      <text x="666" y="133" font-family="Arial" font-size="6" fill="#E65100" transform="rotate(90,666,133)">7000mm</text>
+
+      <!-- Odcinek 5: P3 (S9) -> Szyna PE w rozdzielni -->
+      <line x1="50" y1="236" x2="120" y2="236" stroke="#FF9800" stroke-width="3" stroke-dasharray="4,2"/>
+      <rect x="115" y="228" width="30" height="16" fill="#FFF3E0" stroke="#E65100" stroke-width="0.7" rx="2"/>
+      <text x="130" y="239" font-family="Arial" font-size="5" text-anchor="middle" fill="#E65100">PE</text>
+
+      <!-- Rozdzielnia (symboliczna) -->
+      <rect x="100" y="218" width="60" height="12" fill="#E3F2FD" stroke="#1565C0" stroke-width="0.7" rx="2"/>
+      <text x="130" y="227" font-family="Arial" font-size="5" text-anchor="middle" fill="#1565C0">Rozdzielnia</text>
+
+      <!-- Legenda bednarka -->
+      <line x1="440" y1="260" x2="480" y2="260" stroke="#FF9800" stroke-width="3"/>
+      <text x="486" y="263" font-family="Arial" font-size="7" fill="#333">Bednarka 30x4mm (ciagla)</text>
+      <line x1="440" y1="275" x2="480" y2="275" stroke="#FF9800" stroke-width="3" stroke-dasharray="8,3"/>
+      <text x="486" y="278" font-family="Arial" font-size="7" fill="#333">Bednarka (w gruncie / w scianie)</text>
+      <circle cx="460" cy="290" r="5" fill="#FF9800" stroke="#E65100" stroke-width="1"/>
+      <text x="486" y="293" font-family="Arial" font-size="7" fill="#333">Punkt polaczenia bednarka-slup</text>
+
+      <!-- Wymiary garazu -->
+      <text x="350" y="148" font-family="Arial" font-size="8" text-anchor="middle" fill="#999">800 x 700 cm</text>
+
+      <!-- === ELEWACJA BOCZNA (dolna polowa) === -->
+      <text x="350" y="330" font-family="Arial" font-size="11" font-weight="bold" text-anchor="middle" fill="#333">Elewacja boczna -- pret uziemiajacy</text>
+
+      <!-- Grunt -->
+      <rect x="50" y="400" width="600" height="90" fill="#E8D5B7" stroke="none"/>
+      <line x1="50" y1="400" x2="650" y2="400" stroke="#8B6914" stroke-width="1.5"/>
+      <text x="640" y="415" font-family="Arial" font-size="7" text-anchor="end" fill="#8B6914">Poziom gruntu</text>
+
+      <!-- Sciana garazu (przekroj) -->
+      <rect x="200" y="345" width="300" height="55" fill="none" stroke="#333" stroke-width="1.5"/>
+      <text x="350" y="378" font-family="Arial" font-size="8" text-anchor="middle" fill="#666">Sciana tylna garazu (y=7000)</text>
+
+      <!-- Stopa fundamentowa -->
+      <rect x="170" y="395" width="60" height="20" fill="#CCC" stroke="#666" stroke-width="0.7"/>
+      <text x="200" y="408" font-family="Arial" font-size="5" text-anchor="middle" fill="#333">stopa</text>
+
+      <!-- Pret uziemiajacy fi16 w gruncie -->
+      <line x1="100" y1="400" x2="100" y2="490" stroke="#4CAF50" stroke-width="4"/>
+      <text x="112" y="445" font-family="Arial" font-size="7" fill="#2E7D32">Pret fi16</text>
+      <text x="112" y="455" font-family="Arial" font-size="7" fill="#2E7D32">L=3000mm</text>
+      <text x="112" y="465" font-family="Arial" font-size="7" fill="#2E7D32">ocynk.</text>
+
+      <!-- Wymiar 3m -->
+      <line x1="85" y1="400" x2="85" y2="490" stroke="#2E7D32" stroke-width="0.5"/>
+      <line x1="80" y1="400" x2="90" y2="400" stroke="#2E7D32" stroke-width="0.5"/>
+      <line x1="80" y1="490" x2="90" y2="490" stroke="#2E7D32" stroke-width="0.5"/>
+      <text x="78" y="448" font-family="Arial" font-size="6" text-anchor="end" fill="#2E7D32">3m</text>
+
+      <!-- Odleglosc 1m od sciany -->
+      <line x1="100" y1="395" x2="200" y2="395" stroke="#999" stroke-width="0.5" stroke-dasharray="2,1"/>
+      <text x="150" y="392" font-family="Arial" font-size="6" text-anchor="middle" fill="#666">&ge;1000mm</text>
+
+      <!-- Bednarka od preta do sciany -->
+      <line x1="100" y1="400" x2="200" y2="400" stroke="#FF9800" stroke-width="3" stroke-dasharray="8,3"/>
+      <text x="150" y="412" font-family="Arial" font-size="6" text-anchor="middle" fill="#E65100">bednarka w gruncie</text>
+
+      <!-- Bednarka wchodzi w gore po scianie do P3 -->
+      <line x1="200" y1="400" x2="200" y2="345" stroke="#FF9800" stroke-width="3"/>
+      <circle cx="200" cy="345" r="5" fill="#FF9800" stroke="#E65100" stroke-width="1"/>
+      <text x="215" y="360" font-family="Arial" font-size="6" fill="#E65100">P3 (S9)</text>
+
+      <!-- Glebokosc min 60cm -->
+      <text x="350" y="430" font-family="Arial" font-size="7" text-anchor="middle" fill="#8B6914">Grunt rodzimy (glina/piasek)</text>
+    </svg>
+  </div>
+
+  <p class="norm-ref">Schemat zgodny z PN-HD 60364-5-54:2011 (uziemienia i przewody ochronne).
+  Rezystancja uziemienia &lt;10&Omega; wymagana dla systemu TN-S z RCD 30mA.</p>
+
+  <!-- C.2. Pret uziemiajacy -->
   <h3 id="sec-c2">C.2. Pret uziemiajacy</h3>
-  <p><em>Placeholder</em></p>
+
+  <table class="protection-table">
+    <thead>
+      <tr>
+        <th>Parametr</th>
+        <th>Wartosc</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Typ</td><td>Pret stalowy okragly, ocynkowany ogniowo</td></tr>
+      <tr><td>Srednica</td><td>&phi;16mm (min. &phi;16 wg PN-HD 60364-5-54 tab. 54.1)</td></tr>
+      <tr><td>Dlugosc</td><td>3000mm (3m) -- min. 2500mm w gruncie</td></tr>
+      <tr><td>Material</td><td>Stal St3S ocynkowana ogniowo (min. 70&mu;m cynku)</td></tr>
+      <tr><td>Rezystancja docelowa</td><td>&lt;10&Omega; (mierzona miernikiem uziemienia)</td></tr>
+      <tr><td>Lokalizacja</td><td>1m za sciana tylna (y=7000), x~400mm -- poza obrysem fundamentu</td></tr>
+      <tr><td>Zakup</td><td>Sklep elektryczny / hurtownia -- szukaj "uziom prętowy fi16 3m"</td></tr>
+    </tbody>
+  </table>
+
+  <p><strong>Instrukcja wbijania preta uziemiajacego:</strong></p>
+  <div class="install-step"><b>Krok 1.</b> Wyznacz miejsce: 1m za sciana tylna (y=8000mm), x~400mm. Sprawdz, ze nie ma instalacji podziemnych (woda, gaz, kanalizacja).</div>
+  <div class="install-step"><b>Krok 2.</b> Wykop dolek startowy 30x30cm, glebokosc ~30cm. Odloz ziemie na folia.</div>
+  <div class="install-step"><b>Krok 3.</b> Ustaw pret pionowo. Na gorny koniec naloz nakladke ochronna (tworzywo lub drewno) -- chroni gwint przed odksztalceniem.</div>
+  <div class="install-step"><b>Krok 4.</b> Wbijaj mlotkiem 3-5 kg lub mlotem udarowym (SDS-max + adapter do pretow uziemiajacych). Uderzenia rownomierne, pionowo.</div>
+  <div class="install-step"><b>Krok 5.</b> Wbij do glebokosci, az gorny koniec wystaje ~15-20cm nad dnem dolka (~30cm ponizej poziomu gruntu).</div>
+  <div class="install-step"><b>Krok 6.</b> Zmierz rezystancje miernikiem uziemienia (3-biegunowy). Cel: &lt;10&Omega;. W glinie zazwyczaj 5-15&Omega;, w piasku moze byc 20-50&Omega;.</div>
+  <div class="install-step"><b>Krok 7.</b> Jesli &gt;10&Omega;: dolej wody do dolka i zmierz ponownie po 15 min. Jesli nadal &gt;10&Omega;: patrz sekcja C.6 (dodatkowy pret).</div>
+
+  <div class="tip-box">
+    <strong>Brak miernika uziemienia?</strong><br>
+    Mierniki uziemienia sa drogie (500-2000 PLN). Rozwiazania:<br>
+    (1) Zlec pomiar elektrykowi (~150-200 PLN za wizyte).<br>
+    (2) Wypozycz miernik w hurtowni elektrycznej.<br>
+    (3) Metoda zastępcza: miernikiem petli zwarcia (elektryk zmierzy przy odbiorze).
+  </div>
+
+  <!-- C.3. Bednarka 30x4mm -->
   <h3 id="sec-c3">C.3. Bednarka 30x4mm -- trasa i polaczenia</h3>
-  <p><em>Placeholder</em></p>
+
+  <p>Bednarka stalowa ocynkowana 30x4mm (przekroj 120mm&sup2;, wymagane min. 90mm&sup2; wg PN-HD 60364-5-54)
+  laczy pret uziemiajacy z 4 naroznikami konstrukcji i szyna PE w rozdzielni.</p>
+
+  <table class="protection-table">
+    <thead>
+      <tr>
+        <th>Odcinek</th>
+        <th>Od</th>
+        <th>Do</th>
+        <th>Dlugosc</th>
+        <th>Prowadzenie</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>Pret uziemiajacy</td>
+        <td>P3 (S9)</td>
+        <td>~1500mm</td>
+        <td>W gruncie (gleb. 30cm), wejscie przez stope S9</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>P3 (S9)</td>
+        <td>P1 (S1)</td>
+        <td>~7000mm</td>
+        <td>Po stopach slupow, h=10cm nad posadzka (sciana lewa)</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>P1 (S1)</td>
+        <td>P2 (S4)</td>
+        <td>~7920mm</td>
+        <td>Po stopach slupow, h=10cm nad posadzka (sciana frontowa)</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>P2 (S4)</td>
+        <td>P4 (S11)</td>
+        <td>~7000mm</td>
+        <td>Po stopach slupow, h=10cm nad posadzka (sciana prawa)</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>P3 (S9)</td>
+        <td>Szyna PE</td>
+        <td>~1500mm</td>
+        <td>Pionowo po scianie do rozdzielni (x~1000mm)</td>
+      </tr>
+      <tr class="subtotal">
+        <td colspan="3"><strong>RAZEM</strong></td>
+        <td><strong>~24 920mm</strong></td>
+        <td><strong>&asymp;25m (zamow 27m z naddatkiem)</strong></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="tip-box">
+    <strong>Prowadzenie bednarki h=10cm:</strong><br>
+    Bednarka biegnie po wewnetrznej stronie stopy slupa, na wysokosci ~10cm nad posadzka.
+    Mocowana obejmami stalowymi co ~600mm (sruby M6 do blachy / nitonakretki w slupie).
+    Nie prowadzic PO posadzce (ryzyko uszkodzenia mechanicznego) ani zbyt wysoko (utrudniony dostep do polaczen).
+  </div>
+
+  <p class="norm-ref">Bednarka 30x4mm FeZn wg PN-EN 10058. Przekroj 120mm&sup2; &gt; 90mm&sup2; wymaganych
+  przez PN-HD 60364-5-54 tab. 54.1 dla polaczen wyrownawczych.</p>
+
+  <!-- C.4. Polaczenia z rama stalowa (SVG detal) -->
   <h3 id="sec-c4">C.4. Polaczenia z rama stalowa</h3>
-  <p><em>Placeholder</em></p>
+
+  <p>Kazde polaczenie bednarka-slup wykonywane jest za pomoca zacisku srubowego M10 z podkladka zebata.
+  Polaczenie musi byc trwale, pewne i odporne na korozje.</p>
+
+  <div class="seal-detail">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+      <title>Detal polaczenia bednarka-slup SHS 80x80</title>
+
+      <!-- Profil SHS 80x80 (przekroj) -->
+      <rect x="140" y="40" width="120" height="120" fill="#E0E0E0" stroke="#333" stroke-width="2" rx="4"/>
+      <rect x="146" y="46" width="108" height="108" fill="#F5F5F5" stroke="#333" stroke-width="0.7" rx="2"/>
+      <text x="200" y="105" font-family="Arial" font-size="9" text-anchor="middle" fill="#666">SHS 80x80x4</text>
+      <text x="200" y="116" font-family="Arial" font-size="7" text-anchor="middle" fill="#999">(slup narozny)</text>
+
+      <!-- Wymiar profilu -->
+      <line x1="140" y1="170" x2="260" y2="170" stroke="#666" stroke-width="0.5"/>
+      <line x1="140" y1="165" x2="140" y2="175" stroke="#666" stroke-width="0.5"/>
+      <line x1="260" y1="165" x2="260" y2="175" stroke="#666" stroke-width="0.5"/>
+      <text x="200" y="180" font-family="Arial" font-size="7" text-anchor="middle" fill="#666">80mm</text>
+
+      <!-- Bednarka 30x4mm (widok z boku, przylozna do sciany profilu) -->
+      <rect x="260" y="80" width="80" height="4" fill="#FF9800" stroke="#E65100" stroke-width="0.7"/>
+      <text x="300" y="76" font-family="Arial" font-size="7" text-anchor="middle" fill="#E65100">Bednarka 30x4mm</text>
+
+      <!-- Bednarka wymiar -->
+      <line x1="260" y1="92" x2="340" y2="92" stroke="#E65100" stroke-width="0.5"/>
+      <line x1="260" y1="88" x2="260" y2="96" stroke="#E65100" stroke-width="0.5"/>
+      <line x1="340" y1="88" x2="340" y2="96" stroke="#E65100" stroke-width="0.5"/>
+      <text x="300" y="101" font-family="Arial" font-size="6" text-anchor="middle" fill="#E65100">80mm (przyleganie)</text>
+
+      <!-- Sruba M10 (widok z boku) -->
+      <line x1="280" y1="40" x2="280" y2="84" stroke="#333" stroke-width="2"/>
+      <rect x="273" y="35" width="14" height="6" fill="#999" stroke="#333" stroke-width="0.7"/>
+      <text x="270" y="32" font-family="Arial" font-size="7" text-anchor="end" fill="#333">M10x40</text>
+
+      <!-- Podkladka zebata (nad bednarka) -->
+      <ellipse cx="280" cy="78" rx="10" ry="3" fill="#FFD54F" stroke="#F9A825" stroke-width="0.7"/>
+      <text x="310" y="72" font-family="Arial" font-size="6" fill="#F9A825">podkladka zebata</text>
+
+      <!-- Nakretka M10 (pod spodem profilu) -->
+      <rect x="274" y="154" width="12" height="8" fill="#999" stroke="#333" stroke-width="0.7"/>
+      <text x="270" y="168" font-family="Arial" font-size="7" text-anchor="end" fill="#333">nakretka M10</text>
+
+      <!-- Podkladka plaska (pod nakretka) -->
+      <ellipse cx="280" cy="153" rx="9" ry="2" fill="#CCC" stroke="#999" stroke-width="0.5"/>
+
+      <!-- Strzalka momentu -->
+      <path d="M 300,40 A 15,15 0 0,1 300,18" fill="none" stroke="#1565C0" stroke-width="1" marker-end="url(#arrow-blue)"/>
+      <text x="322" y="30" font-family="Arial" font-size="7" font-weight="bold" fill="#1565C0">20 Nm</text>
+
+      <!-- Strzalka defs -->
+      <defs>
+        <marker id="arrow-blue" markerWidth="6" markerHeight="4" refX="5" refY="2" orient="auto">
+          <polygon points="0,0 6,2 0,4" fill="#1565C0"/>
+        </marker>
+      </defs>
+
+      <!-- Notatki montazowe -->
+      <text x="200" y="210" font-family="Arial" font-size="8" text-anchor="middle" fill="#333" font-weight="bold">Sekwencja montazu:</text>
+      <text x="200" y="222" font-family="Arial" font-size="7" text-anchor="middle" fill="#555">1. Otwor fi12 w sciance profilu SHS</text>
+      <text x="200" y="233" font-family="Arial" font-size="7" text-anchor="middle" fill="#555">2. Sruba M10x40 od zewnatrz przez profil</text>
+      <text x="200" y="244" font-family="Arial" font-size="7" text-anchor="middle" fill="#555">3. Podkladka zebata + bednarka + podkl. plaska + nakretka</text>
+      <text x="200" y="255" font-family="Arial" font-size="7" text-anchor="middle" fill="#555">4. Dokrecic do 20Nm -- podkladka zebata wgryza sie w cynk</text>
+
+      <!-- Uwaga antykorozyjna -->
+      <rect x="50" y="268" width="300" height="22" fill="#FFF3E0" stroke="#FF9800" stroke-width="0.5" rx="2"/>
+      <text x="200" y="282" font-family="Arial" font-size="6" text-anchor="middle" fill="#E65100">Po montazu: zamalowac polaczenie farba cynkowa w sprayu (cold galvanizing)</text>
+    </svg>
+  </div>
+
+  <p><strong>Instrukcja montazu polaczenia bednarka-slup:</strong></p>
+  <div class="install-step"><b>Krok 1.</b> Oznacz miejsce otworu na slupie SHS 80x80: h=10cm nad posadzka, na srodku sciany wewnetrznej.</div>
+  <div class="install-step"><b>Krok 2.</b> Wywierc otwor fi12mm (wiertlo do metalu HSS). Uzyj srodkownicy. Usun zadziory pilnikiem.</div>
+  <div class="install-step"><b>Krok 3.</b> Oczysz powierzchnie kontaktowa bednkarki i slupa papierem sciernym P80 (usun cynk/rdze na styku ~3cm).</div>
+  <div class="install-step"><b>Krok 4.</b> Przeloz srube M10x40 ocynkowana od strony zewnetrznej slupa (leb na zewnatrz).</div>
+  <div class="install-step"><b>Krok 5.</b> Od wewnatrz naloz: podkladka zebata fi20 (zebami do bednkarki) &rarr; bednarka &rarr; podkladka plaska fi20 &rarr; nakretka M10.</div>
+  <div class="install-step"><b>Krok 6.</b> Dokrecic kluczem dynamometrycznym do 20 Nm. Podkladka zebata musi wgrysc sie w powierzchnie bednarki (kontakt metaliczny).</div>
+  <div class="install-step"><b>Krok 7.</b> Sprawdz: bednarka nie obraca sie przy szarpnieciu recznym. Polaczenie pewne.</div>
+  <div class="install-step"><b>Krok 8.</b> Zamaluj polaczenie farba cynkowa w sprayu (2 warstwy). Chroni przed korozja galwaniczna.</div>
+
+  <p><strong>Tabela 4 punktow polaczenia:</strong></p>
+  <table class="protection-table">
+    <thead>
+      <tr>
+        <th>Punkt</th>
+        <th>Slup</th>
+        <th>Pozycja (x, y)</th>
+        <th>Sciana</th>
+        <th>Uwagi</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>P1</strong></td>
+        <td>S1</td>
+        <td>(40, 0)</td>
+        <td>Frontowa / Lewa</td>
+        <td>Naroznik lewy frontowy</td>
+      </tr>
+      <tr>
+        <td><strong>P2</strong></td>
+        <td>S4</td>
+        <td>(7960, 0)</td>
+        <td>Frontowa / Prawa</td>
+        <td>Naroznik prawy frontowy</td>
+      </tr>
+      <tr>
+        <td><strong>P3</strong></td>
+        <td>S9</td>
+        <td>(40, 7000)</td>
+        <td>Tylna / Lewa</td>
+        <td>Naroznik lewy tylny -- najblizej preta i rozdzielni</td>
+      </tr>
+      <tr>
+        <td><strong>P4</strong></td>
+        <td>S11</td>
+        <td>(7960, 7000)</td>
+        <td>Tylna / Prawa</td>
+        <td>Naroznik prawy tylny</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="qc-check">
+    <strong>Kontrola jakosci polaczen:</strong><br>
+    &#9744; Kazde polaczenie dokrecone do 20 Nm (klucz dynamometryczny)<br>
+    &#9744; Podkladka zebata wgryziona w bednkarke (widoczne odciski zebow)<br>
+    &#9744; Bednarka nie obraca sie przy szarpnieciu recznym<br>
+    &#9744; Polaczenia zamalowane farba cynkowa (2 warstwy, suche w dotyku)
+  </div>
+
+  <!-- C.5. Szyna PE w rozdzielni -->
   <h3 id="sec-c5">C.5. Szyna PE w rozdzielni</h3>
-  <p><em>Placeholder</em></p>
+
+  <p>Szyna PE (ochronna) w rozdzielni zbiera wszystkie przewody ochronne (zolto-zielone) z obwodow
+  oraz bednkarke uziemiajaca. W systemie TN-S szyna PE jest <strong>ODDZIELONA</strong> od szyny N (neutralnej).</p>
+
+  <div class="danger-box">
+    <div class="danger-icon">&#9888; SYSTEM TN-S -- SZYNA PE ODDZIELNA OD N</div>
+    <div class="danger-content">
+      <p><strong>W garazu stosujemy system TN-S (oddzielne przewody N i PE). NIE WOLNO laczyc
+      szyny PE z szyna N w rozdzielni garazu.</strong></p>
+      <p>Polaczenie N-PE (mostek) istnieje TYLKO w rozdzielni glownej budynku mieszkalnego (punkt rozdzialu TN-C na TN-S).
+      Ponowne polaczenie N-PE w garazu spowoduje, ze prad roboczy plynie przewodem PE &rarr; obudowy urzadzen pod napieciem.</p>
+    </div>
+  </div>
+
+  <p><strong>Polaczenia na szynie PE:</strong></p>
+  <table class="protection-table">
+    <thead>
+      <tr>
+        <th>Nr</th>
+        <th>Przewod</th>
+        <th>Zrodlo</th>
+        <th>Przekroj</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>1</td><td>PE z kabla zasilajacego</td><td>Kabel YKY 5x6mm&sup2; z domu</td><td>6mm&sup2; Cu</td></tr>
+      <tr><td>2</td><td>PE obwodu oswietlenia</td><td>Kabel YDYp 3x1.5mm&sup2;</td><td>1.5mm&sup2; Cu</td></tr>
+      <tr><td>3</td><td>PE obwodu gniazd 230V</td><td>Kabel YDYp 3x2.5mm&sup2;</td><td>2.5mm&sup2; Cu</td></tr>
+      <tr><td>4</td><td>PE obwodu CEE 400V</td><td>Kabel YDY 5x4mm&sup2;</td><td>4mm&sup2; Cu</td></tr>
+      <tr><td>5</td><td>Bednarka uziemiajaca</td><td>Bednarka 30x4mm FeZn</td><td>120mm&sup2; FeZn</td></tr>
+    </tbody>
+  </table>
+
+  <div class="tip-box">
+    <strong>Podlaczenie bednarki do szyny PE:</strong><br>
+    Bednarka stalowa (FeZn) do szyny miedzianej PE -- polaczenie bimetaliczne.
+    Uzyj zacisku uniwersalnego PE (typ szyna-plaskokwnik) lub konca kablowego Cu z bednarka polaczonej
+    zaciskiem srubowym. Unikaj bezposredniego styku Cu-Fe bez zacisku -- korozja galwaniczna!
+  </div>
+
+  <!-- C.6. Weryfikacja rezystancji uziemienia -->
   <h3 id="sec-c6">C.6. Weryfikacja rezystancji uziemienia</h3>
-  <p><em>Placeholder</em></p>
+
+  <p>Po zamontowaniu calego ukladu uziemienia (pret + bednarka + polaczenia) zmierz rezystancje uziemienia.
+  Wartosc musi wynosic <strong>&lt;10&Omega;</strong>.</p>
+
+  <table class="protection-table">
+    <thead>
+      <tr>
+        <th>Wynik pomiaru</th>
+        <th>Ocena</th>
+        <th>Dzialanie</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>&lt;5&Omega;</td>
+        <td style="color: green;"><strong>Bardzo dobrze</strong></td>
+        <td>Brak dzialan. Zanotuj wartosc w protokole.</td>
+      </tr>
+      <tr>
+        <td>5-10&Omega;</td>
+        <td style="color: green;"><strong>Dobrze (SPELNIA)</strong></td>
+        <td>Wartosc dopuszczalna. Zanotuj w protokole.</td>
+      </tr>
+      <tr>
+        <td>10-20&Omega;</td>
+        <td style="color: #CC8800;"><strong>Nie spelnia</strong></td>
+        <td>Wbij drugi pret fi16 w odleglosci 3m od pierwszego. Polacz bednarka. Zmierz ponownie.</td>
+      </tr>
+      <tr>
+        <td>&gt;20&Omega;</td>
+        <td style="color: red;"><strong>Zdecydowanie za duzo</strong></td>
+        <td>Grunt suchy/piaszczysty. Zastosuj uziom poziomy (bednarka 10-20m w rowie 60cm) lub chemiczna poprawa gruntu (Bentonit).</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="install-step"><b>Procedura przy R&gt;10&Omega;:</b></div>
+  <div class="install-step"><b>Krok 1.</b> Dolej 20l wody w okolice preta. Odczekaj 15 min. Zmierz ponownie.</div>
+  <div class="install-step"><b>Krok 2.</b> Jesli nadal &gt;10&Omega;: wbij drugi pret fi16 w odleglosci 3m od pierwszego (rownolegle). Polacz oba prety bednarka.</div>
+  <div class="install-step"><b>Krok 3.</b> Jesli dwa prety nadal &gt;10&Omega;: uziom poziomy -- wykop row 60cm gleboki, 10-20m dlugosci, uloz bednkarke, zasypz. Lub: skonsultuj z elektrykiem -- mozliwa potrzeba uziemienia fundamentowego.</div>
+
+  <div class="qc-check">
+    <strong>Kontrola jakosci uziemienia -- PRZED wlaczeniem instalacji:</strong><br>
+    &#9744; Rezystancja uziemienia zmierzona: ______ &Omega; (wymagane &lt;10&Omega;)<br>
+    &#9744; Ciaglosc bednarki potwierdzona miernikiem (rezystancja obwodu &lt;1&Omega;)<br>
+    &#9744; 4 polaczenia bednarka-slup dokrecone (20 Nm) i zamalowane<br>
+    &#9744; Bednarka podlaczona do szyny PE w rozdzielni<br>
+    &#9744; Szyna PE ODDZIELONA od szyny N (brak mostka N-PE w garazu)<br>
+    &#9744; Protokol pomiaru uziemienia podpisany przez uprawnionego elektryka
+  </div>
 
   <!-- SEKCJA D ZASILANIE -->
   <h2 id="sec-d" class="section-break">D. Zasilanie z budynku mieszkalnego</h2>
