@@ -5,23 +5,23 @@
 See: .planning/PROJECT.md (updated 2026-02-06)
 
 **Core value:** Dokumentacja na tyle precyzyjna, aby majsterkowicz ze spawarka mogl samodzielnie wybudowac garaz od fundamentu po wykonczenie.
-**Current focus:** Phase 7 -- Instrukcja Step-by-Step (Phases 1-6 COMPLETE, VERIFIED)
+**Current focus:** Phase 7 -- Instrukcja Step-by-Step (Plan 01 complete, 4 remaining)
 
 ## Current Position
 
-Phase: 7 of 8 (Instrukcja Step-by-Step) -- NOT STARTED
-Plan: 0 of TBD in current phase
-Status: Awaiting planning
-Last activity: 2026-02-08 -- Phase 6 VERIFIED (5/5 must-haves, 8/8 ELEK requirements)
+Phase: 7 of 8 (Instrukcja Step-by-Step)
+Plan: 1 of 5 in current phase
+Status: In progress
+Last activity: 2026-02-08 -- Completed 07-01-PLAN.md (HTML skeleton + Etap 1 fundament)
 
-Progress: [███████████████████████░░░░░░░░] 74% (23/31)
+Progress: [████████████████████████░░░░░░░] 77% (24/31)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 23
+- Total plans completed: 24
 - Average duration: 5.5 min
-- Total execution time: 126 min
+- Total execution time: 132 min
 
 **By Phase:**
 
@@ -33,10 +33,11 @@ Progress: [███████████████████████
 | 4. Konstrukcja Stalowa | 4/4 | 22 min | 5.5 min |
 | 5. Poszycie/Bramy/Odwodnienie | 4/4 | 21 min | 5.3 min |
 | 6. Instalacje Elektryczne | 3/3 | 16 min | 5.3 min |
+| 7. Instrukcja Step-by-Step | 1/5 | 6 min | 6.0 min |
 
 **Recent Trend:**
-- Last 5 plans: 05-04 (4 min), 06-01 (5 min), 06-02 (5 min), 06-03 (6 min)
-- Trend: Stable ~5 min/plan
+- Last 5 plans: 06-01 (5 min), 06-02 (5 min), 06-03 (6 min), 07-01 (6 min)
+- Trend: Stable ~5-6 min/plan
 
 *Updated after each plan completion*
 
@@ -124,6 +125,10 @@ Recent decisions affecting current work:
 - [06-03]: Bednarka 30x4mm trasa ~25m via 4 narozniki (P1-S1, P2-S4, P3-S9, P4-S11) + galaz P3->szyna PE
 - [06-03]: Spadek napiecia YKY 5x6mm2 na 30m/25A = 1.10% << 3% (konserwatywnie: rho=0.0225 przy 70C, cos_phi=0.9)
 - [06-03]: System TN-S wyegzekwowany -- zakaz mostka N-PE w rozdzielni garazu (danger-box)
+- [07-01]: 3 danger boxes w Etap 1: oparzenia chem. betonem, rury PVC przed betonowaniem, zakaz kotwienia <28 dni
+- [07-01]: Gantt chart tygodniowy (8 kolumn); materialy w brutto (nie netto) -- zgodne z zamowieniami
+- [07-01]: QC gate Etap 1: przekatna 10630mm (wymiar wewnetrzny 8000x7000), nie 11198mm (obrys 8400x7400)
+- [07-01]: Wzorzec cross-ref: ../XX-name/file.html (relative) + bezposrednie linki do SVG w rysunki/
 
 ### Pending Todos
 
@@ -138,5 +143,5 @@ None.
 ## Session Continuity
 
 Last session: 2026-02-08
-Stopped at: Phase 6 VERIFIED and CLOSED -- ready for Phase 7 planning
+Stopped at: Completed 07-01-PLAN.md -- HTML skeleton + Etap 1 fundament (893 lines)
 Resume file: None
