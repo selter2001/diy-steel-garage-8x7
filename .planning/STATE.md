@@ -5,23 +5,23 @@
 See: .planning/PROJECT.md (updated 2026-02-06)
 
 **Core value:** Dokumentacja na tyle precyzyjna, aby majsterkowicz ze spawarka mogl samodzielnie wybudowac garaz od fundamentu po wykonczenie.
-**Current focus:** Phase 7 -- Instrukcja Step-by-Step (Plan 02 complete, 3 remaining)
+**Current focus:** Phase 7 -- Instrukcja Step-by-Step (Plan 03 complete, 2 remaining)
 
 ## Current Position
 
 Phase: 7 of 8 (Instrukcja Step-by-Step)
-Plan: 2 of 5 in current phase
+Plan: 3 of 5 in current phase
 Status: In progress
-Last activity: 2026-02-08 -- Completed 07-02-PLAN.md (Etap 2 prefabrykacja ram stalowych)
+Last activity: 2026-02-08 -- Completed 07-03-PLAN.md (Etap 3 montaz konstrukcji)
 
-Progress: [█████████████████████████░░░░░░] 81% (25/31)
+Progress: [██████████████████████████░░░░░] 84% (26/31)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 25
+- Total plans completed: 26
 - Average duration: 5.4 min
-- Total execution time: 136 min
+- Total execution time: 141 min
 
 **By Phase:**
 
@@ -33,10 +33,10 @@ Progress: [███████████████████████
 | 4. Konstrukcja Stalowa | 4/4 | 22 min | 5.5 min |
 | 5. Poszycie/Bramy/Odwodnienie | 4/4 | 21 min | 5.3 min |
 | 6. Instalacje Elektryczne | 3/3 | 16 min | 5.3 min |
-| 7. Instrukcja Step-by-Step | 2/5 | 10 min | 5.0 min |
+| 7. Instrukcja Step-by-Step | 3/5 | 15 min | 5.0 min |
 
 **Recent Trend:**
-- Last 5 plans: 06-02 (5 min), 06-03 (6 min), 07-01 (6 min), 07-02 (4 min)
+- Last 5 plans: 06-03 (6 min), 07-01 (6 min), 07-02 (4 min), 07-03 (5 min)
 - Trend: Stable ~5 min/plan
 
 *Updated after each plan completion*
@@ -133,6 +133,10 @@ Recent decisions affecting current work:
 - [07-02]: TOC updated B.6=weight table, B.7=QC gate (plan had 8 subsections vs TOC's original 7)
 - [07-02]: FA3 ~300kg requires 4 osoby + podnosnik -- critical safety highlight for Etap 3 lifting
 - [07-02]: Materials checklist includes consumables (K.8-K.11) alongside structural steel
+- [07-03]: Erection sequence: FA6 (rear) -> FA4/FA5 (sides) -> FA3/FA1/FA2 (front) -> BD1-BD3 -> P1-P7
+- [07-03]: Temporary bracing spec: timber 50x100mm or steel 40x40x2, min 2 per frame, ~45deg, ~3.5m
+- [07-03]: 44 chemical anchors M16 (11 columns x 4 per base plate), drill fi18mm depth 125mm
+- [07-03]: Tolerance table format in C.7 (parameter/nominal/tolerance/method) -- clearer for QC verification
 
 ### Pending Todos
 
@@ -147,5 +151,5 @@ None.
 ## Session Continuity
 
 Last session: 2026-02-08
-Stopped at: Completed 07-02-PLAN.md -- Etap 2 prefabrykacja ram stalowych (1343 lines)
+Stopped at: Completed 07-03-PLAN.md -- Etap 3 montaz konstrukcji (1798 lines)
 Resume file: None
