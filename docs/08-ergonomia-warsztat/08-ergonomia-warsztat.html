@@ -294,19 +294,495 @@
   <!-- ============================================================ -->
   <h2 id="sec-a">A. Rzut funkcjonalny garazu</h2>
 
-  <p><em>Sekcja A zostanie wypelniona w Task 2 -- rzut funkcjonalny SVG inline + opis tekstowy stref.</em></p>
+  <p>Ponizszy rzut funkcjonalny przedstawia uklad wewnetrzny garazu 800x700cm z podzialem na strefy:
+  parkowanie 2 aut i motocykla, strefa warsztatowa, ciagi komunikacyjne oraz lokalizacje odbojnikow ochronnych.
+  Uklad wspolrzednych zgodny z Phase 2 (poczatek: naroznik przedni lewy plyty fundamentowej).
+  Wymiary wewnetrzne clear: 7840mm (szerokosc) x 6920mm (glebokosc).</p>
 
+  <!-- ============================================================ -->
+  <!-- SVG R08-01: RZUT FUNKCJONALNY GARAZU                         -->
+  <!-- Uklad wspolrzednych: mm, poczatek = front-left slab corner   -->
+  <!-- viewBox z marginesami na linie wymiarowe                     -->
+  <!-- ============================================================ -->
+  <div class="svg-container">
+  <svg xmlns="http://www.w3.org/2000/svg"
+       viewBox="-800 -800 9800 8800"
+       width="640" height="572"
+       font-family="Arial, Helvetica, sans-serif" font-size="140">
+    <title>R08-01 Rzut funkcjonalny garazu</title>
+
+    <defs>
+      <marker id="dim-arrow" viewBox="0 0 10 6" refX="10" refY="3"
+              markerWidth="8" markerHeight="5" orient="auto-start-reverse">
+        <path d="M0,0 L10,3 L0,6 Z" fill="#333"/>
+      </marker>
+    </defs>
+
+    <!-- ======================================================== -->
+    <!-- 1. OBRYS PLYTY FUNDAMENTOWEJ 8000x7000mm                 -->
+    <!-- ======================================================== -->
+    <rect x="0" y="0" width="8000" height="7000"
+          fill="#f5f5f0" stroke="#333" stroke-width="20"/>
+
+    <!-- Sciany (gruba linia na 3 scianach: lewa, prawa, tylna) -->
+    <!-- Front: przerwany przez 2 otwory bramowe -->
+    <!-- Lewa sciana -->
+    <line x1="0" y1="0" x2="0" y2="7000" stroke="#333" stroke-width="24"/>
+    <!-- Prawa sciana -->
+    <line x1="8000" y1="0" x2="8000" y2="7000" stroke="#333" stroke-width="24"/>
+    <!-- Tylna sciana -->
+    <line x1="0" y1="7000" x2="8000" y2="7000" stroke="#333" stroke-width="24"/>
+    <!-- Front: odcinki miedzy otworami -->
+    <line x1="0" y1="0" x2="950" y2="0" stroke="#333" stroke-width="24"/>
+    <line x1="3950" y1="0" x2="4050" y2="0" stroke="#333" stroke-width="24"/>
+    <line x1="7050" y1="0" x2="8000" y2="0" stroke="#333" stroke-width="24"/>
+
+    <!-- ======================================================== -->
+    <!-- 2. OTWORY BRAM (linia przerywana na progu)               -->
+    <!-- ======================================================== -->
+    <line x1="950" y1="0" x2="3950" y2="0" stroke="#666" stroke-width="8" stroke-dasharray="60,30"/>
+    <text x="2450" y="-100" text-anchor="middle" font-size="120" fill="#666">BRAMA LEWA 3000mm</text>
+    <line x1="4050" y1="0" x2="7050" y2="0" stroke="#666" stroke-width="8" stroke-dasharray="60,30"/>
+    <text x="5550" y="-100" text-anchor="middle" font-size="120" fill="#666">BRAMA PRAWA 3000mm</text>
+
+    <!-- ======================================================== -->
+    <!-- 3. SLUPY S1-S11 + SC (kwadraty w dokladnych pozycjach)   -->
+    <!-- ======================================================== -->
+    <!-- S1: x=40, y=0, SHS 80x80 -> rect at (0,−40) width=80 height=80 centered on (40,0) -->
+    <rect x="0" y="-40" width="80" height="80" fill="#555" stroke="#333" stroke-width="4"/>
+    <text x="40" y="-80" text-anchor="middle" font-size="110" font-weight="bold" fill="#333">S1</text>
+
+    <!-- S2: x=910, y=0, SHS 80x80 -->
+    <rect x="870" y="-40" width="80" height="80" fill="#555" stroke="#333" stroke-width="4"/>
+    <text x="910" y="-80" text-anchor="middle" font-size="110" font-weight="bold" fill="#333">S2</text>
+
+    <!-- SC: x=4000, y=0, RHS 100x100 -->
+    <rect x="3950" y="-50" width="100" height="100" fill="#444" stroke="#333" stroke-width="5"/>
+    <text x="4000" y="-90" text-anchor="middle" font-size="120" font-weight="bold" fill="#b00">SC</text>
+
+    <!-- S3: x=7090, y=0, SHS 80x80 -->
+    <rect x="7050" y="-40" width="80" height="80" fill="#555" stroke="#333" stroke-width="4"/>
+    <text x="7090" y="-80" text-anchor="middle" font-size="110" font-weight="bold" fill="#333">S3</text>
+
+    <!-- S4: x=7960, y=0, SHS 80x80 -->
+    <rect x="7920" y="-40" width="80" height="80" fill="#555" stroke="#333" stroke-width="4"/>
+    <text x="7960" y="-80" text-anchor="middle" font-size="110" font-weight="bold" fill="#333">S4</text>
+
+    <!-- S5: x=40, y=2330, SHS 80x80 -->
+    <rect x="0" y="2290" width="80" height="80" fill="#555" stroke="#333" stroke-width="4"/>
+    <text x="-60" y="2345" text-anchor="end" font-size="110" font-weight="bold" fill="#333">S5</text>
+
+    <!-- S6: x=40, y=4670, SHS 80x80 -->
+    <rect x="0" y="4630" width="80" height="80" fill="#555" stroke="#333" stroke-width="4"/>
+    <text x="-60" y="4685" text-anchor="end" font-size="110" font-weight="bold" fill="#333">S6</text>
+
+    <!-- S7: x=7960, y=2330, SHS 80x80 -->
+    <rect x="7920" y="2290" width="80" height="80" fill="#555" stroke="#333" stroke-width="4"/>
+    <text x="8060" y="2345" text-anchor="start" font-size="110" font-weight="bold" fill="#333">S7</text>
+
+    <!-- S8: x=7960, y=4670, SHS 80x80 -->
+    <rect x="7920" y="4630" width="80" height="80" fill="#555" stroke="#333" stroke-width="4"/>
+    <text x="8060" y="4685" text-anchor="start" font-size="110" font-weight="bold" fill="#333">S8</text>
+
+    <!-- S9: x=40, y=7000, SHS 80x80 -->
+    <rect x="0" y="6960" width="80" height="80" fill="#555" stroke="#333" stroke-width="4"/>
+    <text x="40" y="7150" text-anchor="middle" font-size="110" font-weight="bold" fill="#333">S9</text>
+
+    <!-- S10: x=4000, y=7000, SHS 80x80 -->
+    <rect x="3960" y="6960" width="80" height="80" fill="#555" stroke="#333" stroke-width="4"/>
+    <text x="4000" y="7150" text-anchor="middle" font-size="110" font-weight="bold" fill="#333">S10</text>
+
+    <!-- S11: x=7960, y=7000, SHS 80x80 -->
+    <rect x="7920" y="6960" width="80" height="80" fill="#555" stroke="#333" stroke-width="4"/>
+    <text x="7960" y="7150" text-anchor="middle" font-size="110" font-weight="bold" fill="#333">S11</text>
+
+    <!-- ======================================================== -->
+    <!-- 4. LINIA OCIEPLENIA 110mm (przerywana czerwona)          -->
+    <!--    3 sciany: lewa, prawa, tylna; front bez ocieplenia    -->
+    <!-- ======================================================== -->
+    <!-- Lewa sciana: x=0+110=110, od y=40 do y=6890 -->
+    <line x1="110" y1="40" x2="110" y2="6890" class="insulation-line"/>
+    <!-- Prawa sciana: x=8000-110=7890, od y=40 do y=6890 -->
+    <line x1="7890" y1="40" x2="7890" y2="6890" class="insulation-line"/>
+    <!-- Tylna sciana: y=7000-110=6890, od x=110 do x=7890 -->
+    <line x1="110" y1="6890" x2="7890" y2="6890" class="insulation-line"/>
+    <!-- Etykieta -->
+    <text x="4000" y="6830" text-anchor="middle" font-size="100" fill="#cc0000">po ociepleniu 100mm (strata 110mm/sciane)</text>
+
+    <!-- ======================================================== -->
+    <!-- 10. CIAGI KOMUNIKACYJNE (zielone, rysowane PRZED autami) -->
+    <!-- ======================================================== -->
+    <!-- A1: warsztat -- x=80 do x=780, y=40 do y=2530 -->
+    <rect x="80" y="40" width="700" height="2490" class="zone-aisle"/>
+    <text x="430" y="1300" text-anchor="middle" font-size="130" fill="#228822"
+          transform="rotate(-90,430,1300)">A1: 700mm</text>
+
+    <!-- A2: miedzy autami -- x=2580 do x=4650, y=40 do y=5000 -->
+    <rect x="2580" y="40" width="2070" height="4960" class="zone-aisle"/>
+    <text x="3615" y="2600" text-anchor="middle" font-size="140" fill="#228822">A2</text>
+    <text x="3615" y="2800" text-anchor="middle" font-size="120" fill="#228822">~2070mm</text>
+
+    <!-- A3: prawa sciana -- x=6550 do x=7920, y=40 do y=6960 -->
+    <rect x="6550" y="40" width="1370" height="6920" class="zone-aisle"/>
+    <text x="7235" y="3500" text-anchor="middle" font-size="130" fill="#228822"
+          transform="rotate(-90,7235,3500)">A3: 1370mm</text>
+
+    <!-- ======================================================== -->
+    <!-- 5. STREFA PARKOWANIA -- KOMPAKT (lewa zatoka)            -->
+    <!-- x=780 do x=2580, y=300 do y=5000, 1800x4700mm           -->
+    <!-- ======================================================== -->
+    <rect x="780" y="300" width="1800" height="4700" class="zone-parking"/>
+    <text x="1680" y="2500" text-anchor="middle" font-size="160" font-weight="bold" fill="#336699">KOMPAKT</text>
+    <text x="1680" y="2700" text-anchor="middle" font-size="120" fill="#336699">1800 x 4700</text>
+    <!-- Ikona uproszczona auta (obrys) -->
+    <rect x="880" y="500" width="1600" height="4300" fill="none" stroke="#4488cc" stroke-width="6" stroke-dasharray="30,15" rx="80"/>
+
+    <!-- ======================================================== -->
+    <!-- 6. STREFA PARKOWANIA -- SUV (prawa zatoka)               -->
+    <!-- x=4650 do x=6550, y=300 do y=5000, 1900x4700mm          -->
+    <!-- ======================================================== -->
+    <rect x="4650" y="300" width="1900" height="4700" class="zone-parking"/>
+    <text x="5600" y="2500" text-anchor="middle" font-size="160" font-weight="bold" fill="#336699">SUV</text>
+    <text x="5600" y="2700" text-anchor="middle" font-size="120" fill="#336699">1900 x 4700</text>
+    <!-- Ikona uproszczona auta (obrys) -->
+    <rect x="4750" y="500" width="1700" height="4300" fill="none" stroke="#4488cc" stroke-width="6" stroke-dasharray="30,15" rx="80"/>
+
+    <!-- ======================================================== -->
+    <!-- 7. STREFA MOTOCYKLA                                      -->
+    <!-- x=500 do x=2700, y=6100 do y=6960, 2200x860mm           -->
+    <!-- ======================================================== -->
+    <rect x="500" y="6100" width="2200" height="860" class="zone-moto"/>
+    <text x="1600" y="6500" text-anchor="middle" font-size="140" font-weight="bold" fill="#663399">MOTOCYKL</text>
+    <text x="1600" y="6680" text-anchor="middle" font-size="110" fill="#663399">2200 x 850</text>
+
+    <!-- ======================================================== -->
+    <!-- 8. STREFA WARSZTATOWA (zarys przy lewej scianie)          -->
+    <!-- ======================================================== -->
+    <!-- Blat: x=80 do x=780, y=2530 do y=4530, 700x2000mm -->
+    <rect x="80" y="2530" width="700" height="2000" class="zone-workshop"/>
+    <text x="430" y="3530" text-anchor="middle" font-size="120" font-weight="bold" fill="#885500"
+          transform="rotate(-90,430,3530)">BLAT 200cm</text>
+
+    <!-- Tablica narzedziowa (linia na scianie nad blatem) -->
+    <line x1="80" y1="2730" x2="80" y2="3930" stroke="#cc8800" stroke-width="12"/>
+    <text x="30" y="3330" text-anchor="end" font-size="90" fill="#885500"
+          transform="rotate(-90,30,3330)">TABLICA</text>
+
+    <!-- Regal: x=80 do x=580, y=4730 do y=5230 -->
+    <rect x="80" y="4730" width="500" height="500" class="zone-workshop"/>
+    <text x="330" y="5010" text-anchor="middle" font-size="110" font-weight="bold" fill="#885500">REGAL</text>
+
+    <!-- ======================================================== -->
+    <!-- 9. PRZECHOWYWANIE OPON (szary, tylna sciana prawa)       -->
+    <!-- x=4500 do x=6100, y=6300 do y=6960                      -->
+    <!-- ======================================================== -->
+    <rect x="4500" y="6300" width="1600" height="660" fill="rgba(160,160,160,0.25)"
+          stroke="#888" stroke-width="1.5"/>
+    <text x="5300" y="6620" text-anchor="middle" font-size="120" fill="#555">OPONY 4-8 szt.</text>
+
+    <!-- ======================================================== -->
+    <!-- 11. ODBOJNIKI (zolte kolka fi50 -> fi200 w skali SVG)    -->
+    <!-- ======================================================== -->
+    <!-- Odbojnik przy S1 (x=40, y=0) -- od strony wewnetrznej -->
+    <circle cx="140" cy="100" r="100" class="bollard"/>
+    <text x="140" y="115" text-anchor="middle" font-size="80" fill="#885500">B</text>
+
+    <!-- Odbojnik przy SC lewa strona (x=3950, y=0) -->
+    <circle cx="3850" cy="100" r="100" class="bollard"/>
+    <text x="3850" y="115" text-anchor="middle" font-size="80" fill="#885500">B</text>
+
+    <!-- Odbojnik przy SC prawa strona (x=4050, y=0) -->
+    <circle cx="4150" cy="100" r="100" class="bollard"/>
+    <text x="4150" y="115" text-anchor="middle" font-size="80" fill="#885500">B</text>
+
+    <!-- Odbojnik przy S4 (x=7960, y=0) -- od strony wewnetrznej -->
+    <circle cx="7860" cy="100" r="100" class="bollard"/>
+    <text x="7860" y="115" text-anchor="middle" font-size="80" fill="#885500">B</text>
+
+    <!-- Odbojnik opcjonalny przy S5 (x=40, y=2330) -->
+    <circle cx="140" cy="2430" r="80" fill="#ffcc00" fill-opacity="0.5" stroke="#cc9900" stroke-width="1" stroke-dasharray="6,4"/>
+    <text x="140" y="2445" text-anchor="middle" font-size="70" fill="#aa8800">B?</text>
+
+    <!-- ======================================================== -->
+    <!-- 12. PUNKTY ELEKTRYCZNE (referencyjne z Phase 6)          -->
+    <!-- ======================================================== -->
+    <!-- G1: x=1500, y=7000 (gniazdo, sciana tylna) -->
+    <circle cx="1500" cy="6950" r="70" fill="none" stroke="#0066cc" stroke-width="6"/>
+    <text x="1500" y="6970" text-anchor="middle" font-size="90" fill="#0066cc">G1</text>
+
+    <!-- G4: x=40, y=3500 (gniazdo, sciana lewa) -->
+    <circle cx="80" cy="3500" r="70" fill="none" stroke="#0066cc" stroke-width="6"/>
+    <text x="200" y="3520" text-anchor="start" font-size="90" fill="#0066cc">G4</text>
+
+    <!-- CEE1: x=2500, y=7000 (silowe, sciana tylna) -->
+    <rect x="2430" y="6900" width="140" height="140" fill="none" stroke="#cc0066" stroke-width="6"/>
+    <text x="2500" y="6985" text-anchor="middle" font-size="80" fill="#cc0066">CEE1</text>
+
+    <!-- L5: x=4000, y=6500 (oprawa LED, sufit) -->
+    <line x1="3800" y1="6500" x2="4200" y2="6500" stroke="#ff8800" stroke-width="8"/>
+    <circle cx="4000" cy="6500" r="50" fill="none" stroke="#ff8800" stroke-width="5"/>
+    <text x="4000" y="6420" text-anchor="middle" font-size="90" fill="#ff8800">L5</text>
+
+    <!-- ======================================================== -->
+    <!-- 13. LINIE WYMIAROWE                                      -->
+    <!-- ======================================================== -->
+
+    <!-- Szerokosc garazu clear: 7840mm (x=80 do x=7920) -- GORA -->
+    <line x1="80" y1="-350" x2="7920" y2="-350" stroke="#333" stroke-width="4"
+          marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+    <line x1="80" y1="-250" x2="80" y2="-450" stroke="#333" stroke-width="3"/>
+    <line x1="7920" y1="-250" x2="7920" y2="-450" stroke="#333" stroke-width="3"/>
+    <text x="4000" y="-400" text-anchor="middle" font-size="120" fill="#333">7840 mm (clear)</text>
+
+    <!-- Glebokosc garazu clear: 6920mm (y=40 do y=6960) -- PRAWA -->
+    <line x1="8500" y1="40" x2="8500" y2="6960" stroke="#333" stroke-width="4"
+          marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+    <line x1="8400" y1="40" x2="8600" y2="40" stroke="#333" stroke-width="3"/>
+    <line x1="8400" y1="6960" x2="8600" y2="6960" stroke="#333" stroke-width="3"/>
+    <text x="8550" y="3500" text-anchor="middle" font-size="120" fill="#333"
+          transform="rotate(90,8550,3500)">6920 mm (clear)</text>
+
+    <!-- Szerokosc lewej zatoki: 3870mm (x=80 do x=3950) -- DOL wymiar -->
+    <line x1="80" y1="5300" x2="3950" y2="5300" stroke="#336699" stroke-width="3"
+          marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+    <text x="2015" y="5250" text-anchor="middle" font-size="110" fill="#336699">lewa zatoka: 3870 mm</text>
+
+    <!-- Szerokosc prawej zatoki: 3870mm (x=4050 do x=7920) -->
+    <line x1="4050" y1="5300" x2="7920" y2="5300" stroke="#336699" stroke-width="3"
+          marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+    <text x="5985" y="5250" text-anchor="middle" font-size="110" fill="#336699">prawa zatoka: 3870 mm</text>
+
+    <!-- Ciag A1: 700mm (x=80 do x=780) -->
+    <line x1="80" y1="1200" x2="780" y2="1200" stroke="#228822" stroke-width="3"
+          marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+    <text x="430" y="1150" text-anchor="middle" font-size="100" fill="#228822">700</text>
+
+    <!-- Strefa drzwi kierowcy kompakt (prawa): 600mm (x=2580 do x=3180) -->
+    <line x1="2580" y1="1500" x2="3180" y2="1500" stroke="#996633" stroke-width="3"
+          marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+    <text x="2880" y="1450" text-anchor="middle" font-size="100" fill="#996633">600 drzwi</text>
+
+    <!-- Strefa drzwi kierowcy SUV (lewa): 600mm (x=4050 do x=4650) -->
+    <line x1="4050" y1="1500" x2="4650" y2="1500" stroke="#996633" stroke-width="3"
+          marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+    <text x="4350" y="1450" text-anchor="middle" font-size="100" fill="#996633">600 drzwi</text>
+
+    <!-- Odstep SUV od sciany prawej: 1370mm (x=6550 do x=7920) -->
+    <line x1="6550" y1="1800" x2="7920" y2="1800" stroke="#228822" stroke-width="3"
+          marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+    <text x="7235" y="1750" text-anchor="middle" font-size="100" fill="#228822">1370</text>
+
+    <!-- Etykieta rysunku -->
+    <text x="4000" y="-600" text-anchor="middle" font-size="160" font-weight="bold" fill="#000">R08-01: Rzut funkcjonalny garazu</text>
+    <text x="4000" y="-480" text-anchor="middle" font-size="100" fill="#666">Skala orientacyjna ~1:125 | wymiary w mm | uklad Phase 2</text>
+
+  </svg>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- A.1 STREFY PARKOWANIA                                        -->
+  <!-- ============================================================ -->
   <h3 id="sec-a1">A.1 Strefy parkowania</h3>
-  <p><em>Placeholder -- tabela wymiarowa i opis stref parkowania.</em></p>
 
+  <table class="dim-table">
+    <thead>
+      <tr>
+        <th>Element</th>
+        <th>Pozycja X [mm]</th>
+        <th>Pozycja Y [mm]</th>
+        <th>Wymiar [mm]</th>
+        <th>Uwagi</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Kompakt</strong></td>
+        <td class="num">780 -- 2580</td>
+        <td class="num">300 -- 5000</td>
+        <td class="num">1800 x 4700</td>
+        <td>Lewa zatoka (brama lewa), codzienny uzytek</td>
+      </tr>
+      <tr>
+        <td><strong>SUV</strong></td>
+        <td class="num">4650 -- 6550</td>
+        <td class="num">300 -- 5000</td>
+        <td class="num">1900 x 4700</td>
+        <td>Prawa zatoka (brama prawa), rzadszy uzytek</td>
+      </tr>
+      <tr>
+        <td><strong>Motocykl</strong></td>
+        <td class="num">500 -- 2700</td>
+        <td class="num">6100 -- 6960</td>
+        <td class="num">2200 x 850</td>
+        <td>Rownolegle do sciany tylnej, za kompaktem</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p><strong>Przydzial bram:</strong> Kompakt w lewej zatoce (brama lewa) -- wezszy samochod (1800mm) zostawia
+  700mm ciagu komunikacyjnego A1 do warsztatu przy lewej scianie. SUV w prawej zatoce (brama prawa) --
+  szerszy samochod (1900mm) korzysta z wiekszego marginesu przy prawej scianie (1370mm).
+  Motocykl za kompaktem przy scianie tylnej -- dostep po wyjechaniu kompaktu z lewej zatoki.</p>
+
+  <div class="tip-box">
+    <strong>Uwaga:</strong> Pasazerowie wysiadaja PRZED wjazdem do garazu. W garazu wysiada tylko kierowca
+    (min. 600mm na otwarcie drzwi po stronie kierowcy). Nie jest wymagana przestrzen na otwarcie drzwi pasazera.
+  </div>
+
+  <p><strong>Budzet szerokosci -- lewa zatoka (3870mm):</strong></p>
+  <table class="dim-table">
+    <thead>
+      <tr><th>Element</th><th>Szerokosc [mm]</th><th>Zakres X [mm]</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Ciag A1 (warsztat)</td><td class="num">700</td><td class="num">80 -- 780</td></tr>
+      <tr><td>Kompakt (nadwozie)</td><td class="num">1800</td><td class="num">780 -- 2580</td></tr>
+      <tr><td>Drzwi kierowcy</td><td class="num">600</td><td class="num">2580 -- 3180</td></tr>
+      <tr><td>Wolny margines do SC</td><td class="num">770</td><td class="num">3180 -- 3950</td></tr>
+      <tr style="font-weight:bold; background:#e8e8e8;"><td>RAZEM</td><td class="num">3870</td><td></td></tr>
+    </tbody>
+  </table>
+
+  <p><strong>Budzet szerokosci -- prawa zatoka (3870mm):</strong></p>
+  <table class="dim-table">
+    <thead>
+      <tr><th>Element</th><th>Szerokosc [mm]</th><th>Zakres X [mm]</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Drzwi kierowcy</td><td class="num">600</td><td class="num">4050 -- 4650</td></tr>
+      <tr><td>SUV (nadwozie)</td><td class="num">1900</td><td class="num">4650 -- 6550</td></tr>
+      <tr><td>Ciag A3 (prawa sciana)</td><td class="num">1370</td><td class="num">6550 -- 7920</td></tr>
+      <tr style="font-weight:bold; background:#e8e8e8;"><td>RAZEM</td><td class="num">3870</td><td></td></tr>
+    </tbody>
+  </table>
+
+  <!-- ============================================================ -->
+  <!-- A.2 STREFA WARSZTATOWA (zarys)                               -->
+  <!-- ============================================================ -->
   <h3 id="sec-a2">A.2 Strefa warsztatowa</h3>
-  <p><em>Placeholder -- zarys lokalizacji warsztatu z odeslaniem do sekcji B.</em></p>
 
+  <p>Strefa warsztatowa zajmuje lewe (zachodnia) sciane boczna, glownie miedzy slupami S5 (y=2330) a S6 (y=4670).
+  Blat warsztatowy o dlugosci 200cm rozpoczyna sie 200mm ponizej S5 (y=2530) i siega do y=4530.
+  Regal na narzedzia i chemie ustawiony jest ponizej S6 (y=4730 do y=5230). Tablica narzedziowa wisina nad
+  blatem na scianie lewej. Szczegolowy projekt strefy warsztatowej -- patrz <a href="#sec-b">sekcja B</a>.</p>
+
+  <table class="dim-table">
+    <thead>
+      <tr><th>Element</th><th>Polozenie Y [mm]</th><th>Wymiary</th><th>Uwagi</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Blat warsztatowy</strong></td>
+        <td class="num">2530 -- 4530</td>
+        <td>2000 x 650mm, h=870mm</td>
+        <td>Rama RHS 40x40x3, blat OSB 22mm</td>
+      </tr>
+      <tr>
+        <td><strong>Tablica narzedziowa</strong></td>
+        <td class="num">2730 -- 3930</td>
+        <td>1200 x 800mm, h=970--1770mm</td>
+        <td>Nad blatem, na scianie lewej</td>
+      </tr>
+      <tr>
+        <td><strong>Regal</strong></td>
+        <td class="num">4730 -- 5230</td>
+        <td>500 x 400mm, h=1800mm</td>
+        <td>Walizki elektronarzedzi, chemia, czesci</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>Gniazda elektryczne obslugujacie warsztat: <strong>G4</strong> (x=40, y=3500, h=1100mm) na scianie lewej
+  przy blacie, <strong>G1</strong> (x=1500, y=7000, h=1100mm) na scianie tylnej, <strong>CEE1</strong>
+  (x=2500, y=7000, h=1300mm) gniazdo 3-fazowe silowe. Oprawa warsztatowa <strong>L5</strong> (LED liniowa 120cm, 48W)
+  na gurtowicy przy x=4000, y=6500 -- oswietla ogolnie tylna czesc garazu; zalecane uzupelnienie lampa
+  na blacie (lampka biurkowa LED) dla prac precyzyjnych.</p>
+
+  <!-- ============================================================ -->
+  <!-- A.3 CIAGI KOMUNIKACYJNE                                      -->
+  <!-- ============================================================ -->
   <h3 id="sec-a3">A.3 Ciagi komunikacyjne</h3>
-  <p><em>Placeholder -- tabela ciagow komunikacyjnych z szerokosciami.</em></p>
 
+  <table class="dim-table">
+    <thead>
+      <tr>
+        <th>Oznaczenie</th>
+        <th>Lokalizacja</th>
+        <th>Szerokosc obecna [mm]</th>
+        <th>Szerokosc po ociepleniu [mm]</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>A1</strong></td>
+        <td>Lewa sciana -- od frontu do blatu (x=80..780, y=40..2530)</td>
+        <td class="num">700</td>
+        <td class="num">~600</td>
+        <td>Minimum OK (>=60cm)</td>
+      </tr>
+      <tr>
+        <td><strong>A2</strong></td>
+        <td>Miedzy autami (x=2580..4650, y=40..5000)</td>
+        <td class="num">~2070</td>
+        <td class="num">~2070</td>
+        <td>Bez zmian (SC nie ocieplany)</td>
+      </tr>
+      <tr>
+        <td><strong>A3</strong></td>
+        <td>Prawa sciana (x=6550..7920, y=40..6960)</td>
+        <td class="num">1370</td>
+        <td class="num">~1260</td>
+        <td>Komfortowy (>>60cm)</td>
+      </tr>
+      <tr>
+        <td><strong>A4</strong></td>
+        <td>Za autami -- dostep do motocykla, opon, tylu (y=5000..6960)</td>
+        <td class="num">~1960</td>
+        <td class="num">~1850</td>
+        <td>Czesciowo zabudowany</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p><strong>Wszystkie ciagi komunikacyjne spelniaja minimum 60cm szerokosci nawet po ociepleniu.</strong>
+  Ciag A1 (700mm -> ~600mm po ociepleniu) jest najciasniejszy i stanowi parametr krytyczny --
+  600mm pozwala na swobodne przejscie jednej osoby wzdluz sciany do warsztatu.
+  Ciag A2 miedzy autami (~2070mm) jest bardzo przestronny i obejmuje obie strefy drzwi kierowcy (po 600mm).
+  Ciag A3 przy prawej scianie (1370mm) jest komfortowy nawet po ociepleniu (1260mm).</p>
+
+  <!-- ============================================================ -->
+  <!-- A.4 LEGENDA                                                   -->
+  <!-- ============================================================ -->
   <h3 id="sec-a4">A.4 Legenda</h3>
-  <p><em>Placeholder -- legenda kolorow stref na rzucie.</em></p>
+
+  <div class="legend-box">
+    <table>
+      <tr>
+        <td><span class="swatch" style="background: rgba(100,150,220,0.4); border-color: #4488cc;"></span></td>
+        <td><strong>Niebieski</strong> -- strefa parkowania (kompakt / SUV)</td>
+        <td><span class="swatch" style="background: rgba(230,160,50,0.4); border-color: #cc8800;"></span></td>
+        <td><strong>Pomaranczowy</strong> -- strefa warsztatowa (blat, regal)</td>
+      </tr>
+      <tr>
+        <td><span class="swatch" style="background: rgba(80,200,80,0.3); border-color: #228822;"></span></td>
+        <td><strong>Zielony</strong> -- ciag komunikacyjny (A1--A4)</td>
+        <td><span class="swatch" style="background: rgba(160,80,200,0.4); border-color: #8844aa;"></span></td>
+        <td><strong>Fioletowy</strong> -- strefa motocykla</td>
+      </tr>
+      <tr>
+        <td><span class="swatch" style="background: #ffcc00; border-color: #cc9900;"></span></td>
+        <td><strong>Zolty kolko</strong> -- odbojnik ochronny (B)</td>
+        <td><span class="swatch" style="background: #fff; border-color: #cc0000; border-style: dashed;"></span></td>
+        <td><strong>Czerwona przerywana</strong> -- linia ocieplenia (110mm)</td>
+      </tr>
+    </table>
+    <p style="margin-top: 4pt; font-size: 7pt;">
+      Symbole elektryczne (z Phase 6): <strong>G</strong> = gniazdo 230V (kolko niebieskie),
+      <strong>CEE</strong> = gniazdo silowe 400V (kwadrat rozowy), <strong>L</strong> = oprawa LED (linia pomaranczowa).
+      Szare prostokaty = obrys pojazdu (nadwozie bez lusterek).
+    </p>
+  </div>
 
   <!-- ============================================================ -->
   <!-- B. STREFA WARSZTATOWA                                         -->
