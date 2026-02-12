@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Garaz Stalowy 800x700cm -- Wytyczne Ergonomiczne i Strefa Warsztatowa</title>
+  <style>
+    /* === USTAWIENIA STRONY (DRUK) === */
+    @page {
+      size: A4 portrait;
+      margin: 12mm 10mm 12mm 10mm;
+    }
+
+    /* === PODSTAWY === */
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 9pt;
+      line-height: 1.3;
+      color: #000;
+      margin: 0 auto;
+      padding: 10mm;
+      max-width: 210mm;
+    }
+
+    /* === NAGLOWKI === */
+    h1 {
+      font-size: 14pt;
+      margin-bottom: 2pt;
+      text-align: center;
+    }
+    h2 {
+      font-size: 11pt;
+      margin-top: 12pt;
+      margin-bottom: 4pt;
+      border-bottom: 1pt solid #666;
+    }
+    h3 {
+      font-size: 9pt;
+      margin-top: 8pt;
+      margin-bottom: 2pt;
+    }
+
+    /* === META NAGLOWKA === */
+    .header-meta {
+      text-align: center;
+      font-size: 8pt;
+      color: #444;
+      margin-bottom: 8pt;
+    }
+    .header-note {
+      text-align: center;
+      font-size: 7pt;
+      color: #555;
+      margin-bottom: 10pt;
+    }
+
+    /* === SPIS TRESCI === */
+    .toc {
+      font-size: 8pt;
+      margin-bottom: 10pt;
+    }
+    .toc a {
+      text-decoration: none;
+      color: #000;
+    }
+    .toc a:hover {
+      text-decoration: underline;
+    }
+    .toc ul {
+      list-style: none;
+      padding-left: 0;
+      margin: 2pt 0;
+    }
+    .toc li {
+      margin: 1pt 0;
+    }
+    .toc ul ul {
+      padding-left: 12pt;
+    }
+
+    /* === TABELA BOM (z Phase 3) === */
+    .bom-table {
+      width: 100%;
+      font-size: 8pt;
+      border-collapse: collapse;
+    }
+    .bom-table th {
+      font-size: 7pt;
+      background: #f0f0f0;
+      font-weight: bold;
+      text-align: center;
+      padding: 1pt 2pt;
+      white-space: nowrap;
+      border: 0.5pt solid #333;
+    }
+    .bom-table td {
+      padding: 1pt 3pt;
+      vertical-align: top;
+      border: 0.5pt solid #333;
+    }
+    .bom-table .num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* === TABELA WYMIAROWA (dim-table) === */
+    .dim-table {
+      width: 100%;
+      font-size: 8pt;
+      border-collapse: collapse;
+      margin: 6pt 0;
+    }
+    .dim-table th {
+      font-size: 7pt;
+      background: #f0f0f0;
+      font-weight: bold;
+      text-align: center;
+      padding: 2pt 3pt;
+      white-space: nowrap;
+      border: 0.5pt solid #333;
+    }
+    .dim-table td {
+      padding: 2pt 3pt;
+      vertical-align: top;
+      border: 0.5pt solid #333;
+    }
+    .dim-table .num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* === CHECKBOX === */
+    .chk {
+      font-size: 12pt;
+      text-align: center;
+      width: 14pt;
+      padding: 0;
+    }
+
+    /* === SEKCJA BREAK === */
+    .section-break {
+      page-break-before: always;
+      break-before: page;
+    }
+
+    /* === TIP BOX === */
+    .tip-box {
+      background: #e8e8f8;
+      border-left: 3pt solid #0000a0;
+      padding: 6pt;
+      margin: 6pt 0;
+      font-size: 8pt;
+    }
+
+    /* === DRUK === */
+    @media print {
+      body {
+        padding: 0;
+        max-width: none;
+      }
+      thead {
+        display: table-header-group;
+      }
+      tr {
+        page-break-inside: avoid;
+        break-inside: avoid;
+      }
+      .no-print {
+        display: none;
+      }
+    }
+
+    /* ============================================= */
+    /* === STYLE SPECYFICZNE DLA PHASE 8 ========== */
+    /* ============================================= */
+
+    /* --- Strefa parkowania (niebieski polprzezroczysty) --- */
+    .zone-parking {
+      fill: rgba(100, 150, 220, 0.25);
+      stroke: #4488cc;
+      stroke-width: 1.5;
+    }
+
+    /* --- Strefa warsztatowa (pomaranczowy polprzezroczysty) --- */
+    .zone-workshop {
+      fill: rgba(230, 160, 50, 0.30);
+      stroke: #cc8800;
+      stroke-width: 1.5;
+    }
+
+    /* --- Ciag komunikacyjny (zielony polprzezroczysty) --- */
+    .zone-aisle {
+      fill: rgba(80, 200, 80, 0.20);
+      stroke: #228822;
+      stroke-width: 0.8;
+    }
+
+    /* --- Strefa motocykla (fioletowy polprzezroczysty) --- */
+    .zone-moto {
+      fill: rgba(160, 80, 200, 0.25);
+      stroke: #8844aa;
+      stroke-width: 1.5;
+    }
+
+    /* --- Odbojnik (zolte kolko) --- */
+    .bollard {
+      fill: #ffcc00;
+      stroke: #cc9900;
+      stroke-width: 1;
+    }
+
+    /* --- Linia ocieplenia (przerywana czerwona) --- */
+    .insulation-line {
+      fill: none;
+      stroke: #cc0000;
+      stroke-width: 0.8;
+      stroke-dasharray: 6,4;
+    }
+
+    /* --- Legenda --- */
+    .legend-box {
+      border: 1pt solid #999;
+      padding: 6pt;
+      margin: 8pt 0;
+      font-size: 8pt;
+      background: #fafafa;
+    }
+    .legend-box table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+    .legend-box td {
+      padding: 2pt 4pt;
+      vertical-align: middle;
+      border: none;
+    }
+    .legend-box .swatch {
+      width: 20pt;
+      height: 10pt;
+      display: inline-block;
+      border: 0.5pt solid #666;
+      vertical-align: middle;
+    }
+
+    /* --- SVG container --- */
+    .svg-container {
+      text-align: center;
+      margin: 8pt 0;
+    }
+    .svg-container svg {
+      max-width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Rozdzial 8: Wytyczne Ergonomiczne i Strefa Warsztatowa</h1>
+  <div class="header-meta">Garaz Stalowy 800x700cm, Jaroszewice</div>
+  <div class="header-note">Czesc dokumentacji wykonawczej -- uklad funkcjonalny garazu</div>
+
+  <!-- === SPIS TRESCI === -->
+  <div class="toc">
+    <strong>Spis tresci</strong>
+    <ul>
+      <li><a href="#sec-a">A. Rzut funkcjonalny garazu</a>
+        <ul>
+          <li><a href="#sec-a1">A.1 Strefy parkowania</a></li>
+          <li><a href="#sec-a2">A.2 Strefa warsztatowa</a></li>
+          <li><a href="#sec-a3">A.3 Ciagi komunikacyjne</a></li>
+          <li><a href="#sec-a4">A.4 Legenda</a></li>
+        </ul>
+      </li>
+      <li><a href="#sec-b">B. Strefa warsztatowa -- projekt szczegolowy</a>
+        <ul>
+          <li><a href="#sec-b1">B.1 Blat warsztatowy</a></li>
+          <li><a href="#sec-b2">B.2 Tablica narzedziowa</a></li>
+          <li><a href="#sec-b3">B.3 Regal na narzedzia i chemie</a></li>
+          <li><a href="#sec-b4">B.4 Przechowywanie opon</a></li>
+        </ul>
+      </li>
+      <li><a href="#sec-c">C. Wytyczne przyszlosciowe</a>
+        <ul>
+          <li><a href="#sec-c1">C.1 Wplyw ocieplenia na wymiary wewnetrzne</a></li>
+          <li><a href="#sec-c2">C.2 Odbojniki ochronne</a></li>
+        </ul>
+      </li>
+      <li><a href="#sec-d">D. Checklista odbioru</a></li>
+    </ul>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- A. RZUT FUNKCJONALNY GARAZU                                   -->
+  <!-- ============================================================ -->
+  <h2 id="sec-a">A. Rzut funkcjonalny garazu</h2>
+
+  <p><em>Sekcja A zostanie wypelniona w Task 2 -- rzut funkcjonalny SVG inline + opis tekstowy stref.</em></p>
+
+  <h3 id="sec-a1">A.1 Strefy parkowania</h3>
+  <p><em>Placeholder -- tabela wymiarowa i opis stref parkowania.</em></p>
+
+  <h3 id="sec-a2">A.2 Strefa warsztatowa</h3>
+  <p><em>Placeholder -- zarys lokalizacji warsztatu z odeslaniem do sekcji B.</em></p>
+
+  <h3 id="sec-a3">A.3 Ciagi komunikacyjne</h3>
+  <p><em>Placeholder -- tabela ciagow komunikacyjnych z szerokosciami.</em></p>
+
+  <h3 id="sec-a4">A.4 Legenda</h3>
+  <p><em>Placeholder -- legenda kolorow stref na rzucie.</em></p>
+
+  <!-- ============================================================ -->
+  <!-- B. STREFA WARSZTATOWA                                         -->
+  <!-- ============================================================ -->
+  <h2 id="sec-b" class="section-break">B. Strefa warsztatowa -- projekt szczegolowy</h2>
+  <p><em>Sekcja B zostanie wypelniona w planie 08-02.</em></p>
+
+  <h3 id="sec-b1">B.1 Blat warsztatowy</h3>
+  <p><em>Placeholder.</em></p>
+
+  <h3 id="sec-b2">B.2 Tablica narzedziowa</h3>
+  <p><em>Placeholder.</em></p>
+
+  <h3 id="sec-b3">B.3 Regal na narzedzia i chemie</h3>
+  <p><em>Placeholder.</em></p>
+
+  <h3 id="sec-b4">B.4 Przechowywanie opon</h3>
+  <p><em>Placeholder.</em></p>
+
+  <!-- ============================================================ -->
+  <!-- C. WYTYCZNE PRZYSZLOSCIOWE                                    -->
+  <!-- ============================================================ -->
+  <h2 id="sec-c" class="section-break">C. Wytyczne przyszlosciowe</h2>
+  <p><em>Sekcja C zostanie wypelniona w planie 08-02.</em></p>
+
+  <h3 id="sec-c1">C.1 Wplyw ocieplenia na wymiary wewnetrzne</h3>
+  <p><em>Placeholder.</em></p>
+
+  <h3 id="sec-c2">C.2 Odbojniki ochronne</h3>
+  <p><em>Placeholder.</em></p>
+
+  <!-- ============================================================ -->
+  <!-- D. CHECKLISTA ODBIORU                                         -->
+  <!-- ============================================================ -->
+  <h2 id="sec-d" class="section-break">D. Checklista odbioru</h2>
+  <p><em>Sekcja D zostanie wypelniona w planie 08-02.</em></p>
+
+  <!-- ============================================================ -->
+  <!-- FOOTER                                                        -->
+  <!-- ============================================================ -->
+  <hr>
+  <p style="font-size: 7pt; color: #666; text-align: center;">
+    Rozdzial 8: Wytyczne Ergonomiczne i Strefa Warsztatowa -- Garaz Stalowy 800x700cm, Jaroszewice | v1.0, 2026
+  </p>
+
+</body>
+</html>
