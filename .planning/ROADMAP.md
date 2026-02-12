@@ -142,11 +142,11 @@ Plans:
 **Plans**: 5 plans in 5 waves
 
 Plans:
-- [ ] 07-01-PLAN.md -- HTML skeleton + CSS + timeline overview + Etap 1: Roboty ziemne, fundament, posadzka (Wave 1)
-- [ ] 07-02-PLAN.md -- Etap 2: Prefabrykacja ram stalowych (Wave 2)
-- [ ] 07-03-PLAN.md -- Etap 3: Montaz konstrukcji (wznoszenie, kotwienie, stezenia) (Wave 3)
-- [ ] 07-04-PLAN.md -- Etap 4: Poszycie, bramy, odwodnienie (Wave 4)
-- [ ] 07-05-PLAN.md -- Etap 5: Instalacje, wyposazenie warsztatu, odbiory + finalizacja (Wave 5)
+- [x] 07-01-PLAN.md -- HTML skeleton + CSS + timeline overview + Etap 1: Roboty ziemne, fundament, posadzka (Wave 1)
+- [x] 07-02-PLAN.md -- Etap 2: Prefabrykacja ram stalowych (Wave 2)
+- [x] 07-03-PLAN.md -- Etap 3: Montaz konstrukcji (wznoszenie, kotwienie, stezenia) (Wave 3)
+- [x] 07-04-PLAN.md -- Etap 4: Poszycie, bramy, odwodnienie (Wave 4)
+- [x] 07-05-PLAN.md -- Etap 5: Instalacje, wyposazenie warsztatu, odbiory + finalizacja (Wave 5)
 
 ### Phase 8: Wytyczne Ergonomiczne i Strefa Warsztatowa
 **Goal**: Dokumentacja definiuje uklad funkcjonalny garazu -- czytelnik wie gdzie stoja auta, motocykl i warsztat, z zachowaniem ciaglow komunikacyjnych
@@ -158,12 +158,11 @@ Plans:
   3. Ciagi komunikacyjne (przejscia miedzy autami, dostep do warsztatu) maja min. 60cm szerokosci i sa oznaczone na rysunku
   4. Rysunek pokazuje lokalizacje odbojnikow ochronnych na naroznych slupkach (profil fi50, wys. 40-50cm)
   5. Wytyczne uwzgledniaja zapas dystansu na przyszle ocieplenie (10cm PIR/welna) i jego wplyw na wymiary wewnetrzne
-**Plans**: TBD
+**Plans**: 2 plans in 2 waves
 
 Plans:
-- [ ] 08-01: Rzut funkcjonalny -- strefy parkowania, warsztat, ciagi komunikacyjne
-- [ ] 08-02: Projekt strefy warsztatowej -- blat, polki, tablica narzediowa
-- [ ] 08-03: Wytyczne przyszlosciowe -- ocieplenie, odbojniki, przepusty
+- [ ] 08-01-PLAN.md — Szkielet HTML + CSS druku A4 + sekcja A: rzut funkcjonalny SVG (strefy parkowania, warsztat, ciagi, odbojniki, ocieplenie) (Wave 1)
+- [ ] 08-02-PLAN.md — Sekcje B (warsztat szczegolowy), C (ocieplenie/odbojniki), D (checklista) + finalizacja dokumentu (Wave 2)
 
 ## Progress
 
@@ -179,8 +178,8 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8
 | 5. Poszycie i Bramy | 4/4 | Complete | 2026-02-07 |
 | 6. Instalacje Elektryczne | 3/3 | Complete | 2026-02-08 |
 | 7. Instrukcja Step-by-Step | 5/5 | Complete | 2026-02-08 |
-| 8. Ergonomia i Warsztat | 0/3 | Not started | - |
+| 8. Ergonomia i Warsztat | 0/2 | Planning complete | - |
 
 ---
 *Roadmap created: 2026-02-06*
-*Last updated: 2026-02-08 (Phase 7 complete, verified)*
+*Last updated: 2026-02-12 (Phase 8 planned -- 2 plans in 2 waves)*
