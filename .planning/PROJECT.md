@@ -2,7 +2,7 @@
 
 ## What This Is
 
-Kompletna dokumentacja wykonawcza garażu o konstrukcji stalowej 800x700cm z dachem jednospadowym, przeznaczonego na 2 samochody osobowe, motocykl oraz strefę warsztatową. Projekt dla majsterkowicza (DIY) ze spawarką — gotowy do realizacji krok po kroku. Lokalizacja: Jaroszewice k. Bełżyc, pow. lubelski.
+Kompletna dokumentacja wykonawcza garażu o konstrukcji stalowej 800x700cm z dachem jednospadowym, przeznaczonego na 2 samochody osobowe, motocykl oraz strefę warsztatową. Projekt dla majsterkowicza (DIY) ze spawarką — gotowy do realizacji krok po kroku. Lokalizacja: Jaroszewice k. Bełżyc, pow. lubelski. Dokumentacja v1.0 shipped — 8 rozdziałów, 21 777 linii, gotowa do wydruku.
 
 ## Core Value
 
@@ -12,24 +12,27 @@ Dokumentacja musi być na tyle precyzyjna i kompletna, aby osoba z podstawowymi 
 
 ### Validated
 
-(None yet — ship to validate)
+- ✓ Zestawienie materiałowe z dokładną listą zakupów (69 pozycji, ~52t, ~46k PLN) — v1.0
+- ✓ Rysunki techniczne: 9 rysunków SVG (rzuty, przekroje, detale) — v1.0
+- ✓ Instalacja elektryczna: 3 obwody z rozdzielnią, uziemieniem, 6 SVG schematów — v1.0
+- ✓ Instrukcja step-by-step: 5 etapów, 2676 linii, 84 cross-referencje — v1.0
+- ✓ Wytyczne ergonomiczne: układ funkcjonalny z rzutem SVG, ciągi komunikacyjne — v1.0
+- ✓ Obliczenia obciążeń wg PN-EN 1991/1993 z weryfikacją 7 profili — v1.0
+- ✓ Dokumentacja prefabrykacji 6 ram, parametry spawania, lista 117 cięć — v1.0
+- ✓ Poszycie, bramy, odwodnienie, wentylacja — kompletna dokumentacja montażu — v1.0
 
 ### Active
 
-- [ ] Zestawienie materiałowe z dokładną listą zakupów (profile stalowe mb + kg, blacha trapezowa szt., beton m³, zbrojenie, wkręty, obróbki)
-- [ ] Rysunki techniczne: rozmieszczenie słupów, rama pod bramy z nadprożem, detal kotwienia do betonu
-- [ ] Instalacja elektryczna: 3 obwody (LED, gniazda 230V, siłowe 400V) — schemat rozmieszczenia
-- [ ] Instalacja wod-kan: podejście pod zlew, odpływ liniowy z syfonem
-- [ ] Instrukcja step-by-step: 5 etapów (ziemia/posadzka → prefabrykacja → montaż → poszycie → wykończenie)
-- [ ] Wytyczne ergonomiczne: układ funkcjonalny (2 auta + motocykl + warsztat) z ciągami komunikacyjnymi
-- [ ] Obliczenia obciążeń wg norm PN-EN dla strefy I/I (śnieg 0.7 kN/m², wiatr 0.3 kN/m²)
+(Brak — definiowane przy następnym milestone)
 
 ### Out of Scope
 
 - Projekt budowlany do pozwolenia na budowę — wymaga uprawnień projektanta; dokumentacja jest wykonawcza/warsztatowa
 - Instalacja gazowa — nie przewidziana
 - Automatyka bram (napęd) — tylko przygotowanie instalacyjne pod przyszły montaż
-- Ocieplenie — konstrukcja przygotowana z zapasem, ale dokumentacja docieplenia poza zakresem v1
+- Ocieplenie — konstrukcja przygotowana z zapasem, dokumentacja docieplenia poza zakresem v1
+- Instalacja wod-kan — odsunięta do v2 (HYDR-01, HYDR-02, HYDR-03)
+- Posadzka epoksydowa — nie wiąże <12°C w nieocieplonym garażu
 
 ## Context
 
@@ -42,30 +45,37 @@ Dokumentacja musi być na tyle precyzyjna i kompletna, aby osoba z podstawowymi 
 - **Dach:** Jednospadowy, spadek na tył
 - **Bramy:** 2x segmentowa szer. 300 cm, ręczne ze sprężynami, przygotowanie pod napęd
 - **Konstrukcja:** Profile zamknięte stalowe (S235JR), spawane
-- **Wykończenie stali:** Gruntowanie + 2x farba antykorozyjna
-- **Poszycie:** Blacha trapezowa T-18 lub T-35
+- **Wykończenie stali:** Gruntowanie + 2x farba antykorozyjna (120μm DFT łącznie)
+- **Poszycie:** Blacha trapezowa T-35 (dach) i T-18 (ściany), Z275
 - **Posadzka:** Płyta betonowa 15 cm na podbudowie, zbrojona matami fi 8
-- **Ocieplenie:** Konstrukcja z zapasem dystansu na przyszłe docieplenie (PIR/wełna)
+- **Ocieplenie:** Konstrukcja z zapasem dystansu na przyszłe docieplenie (PIR/wełna 10cm)
 - **Odbiorca:** Majsterkowicz z umiejętnością spawania i obsługi podstawowych narzędzi budowlanych
+
+**Shipped v1.0:** 21 777 linii dokumentacji (6 HTML + 9 SVG + 3 MD). Stack: HTML5, CSS print-ready A4, inline SVG. Szacowany koszt materiałów: 46 363,63 PLN z rezerwą 12%.
 
 ## Constraints
 
 - **Strefa obciążeń:** I/I — profile dobrane na śnieg 0.7 kN/m² i wiatr 0.3 kN/m²
-- **Budżet:** Nie określony — projekt ma podać realistyczne zestawienie materiałowe
-- **Narzędzia:** Spawarka MIG/MAG, szlifierka kątowa, wiertarka, poziomnica, betoniarka lub pompa — to co ma typowy majsterkowicz
+- **Budżet materiałów:** ~46k PLN z rezerwą 12% (zestawienie v1.0)
+- **Narzędzia:** Spawarka MIG/MAG, szlifierka kątowa, wiertarka, poziomnica, betoniarka lub pompa
 - **Transport:** Profile stalowe do 6m (standardowa długość handlowa) — dłuższe wymagają dostawy specjalnej
-- **Normy:** PN-EN 1991 (obciążenia), PN-EN 1993 (konstrukcje stalowe) — uproszczone do poziomu DIY
-- **Bramy:** Otwory 300x220cm — nadproże musi przenieść obciążenie dachu bez słupa pośredniego między bramami
+- **Normy:** PN-EN 1991 (obciążenia), PN-EN 1993 (konstrukcje stalowe), PN-HD 60364 (elektryka)
+- **Bramy:** Otwory 300x220cm — nadproże musi przenieść obciążenie dachu bez słupa pośredniego
 
 ## Key Decisions
 
 | Decision | Rationale | Outcome |
 |----------|-----------|---------|
-| Dach jednospadowy 260→240cm | Prostszy w wykonaniu, mniej spawania, wystarczający spadek ~3% dla blachy trapezowej | — Pending |
-| Profile zamknięte (nie IPE/HEA) | Łatwiejsze do spawania w warunkach DIY, dobre na ściskanie i zginanie | — Pending |
-| Grunt + 2x farba (nie cynkowanie) | Kompromis koszt/trwałość — cynkowanie wymaga demontażu i transportu do cynkowni | — Pending |
-| Bramy ręczne + przygotowanie pod napęd | Niższy koszt startowy, zasilanie doprowadzone do nadproża na przyszłość | — Pending |
-| Konstrukcja z zapasem pod ocieplenie | Rygle ustawione tak, aby między nimi zmieścił się PIR/wełna 10cm | — Pending |
+| Dach jednospadowy 260→240cm | Prostszy w wykonaniu, mniej spawania, wystarczający spadek ~3% | ✓ Good — spadek 1.6° wymaga 3 uszczelnień, ale prostota konstrukcji warta |
+| Profile zamknięte (nie IPE/HEA) | Łatwiejsze do spawania w warunkach DIY | ✓ Good — 7 profili zweryfikowanych, wszystkie OK |
+| Płatwie RHS 80x40x3 (upgrade z 60x40x3) | RHS 60x40x3 nie spełniał ugięcia L/200 przy 300cm rozstawu | ✓ Good — zapas 11% ugięcia, 64% nośności |
+| Belki dachowe 3-przęsłowe | Schemat jednoprzęsłowy dawał ugięcie 20mm > L/200; 3-przęsłowy: 0.37mm | ✓ Good — rozwiązanie nośności bez zmiany profilu |
+| Zastrzały obowiązkowe | Bez nich smukłość słupów 180 > 150 dopuszczalnej | ✓ Good — 17 zastrzałów stabilizuje konstrukcję |
+| Grunt + 2x farba (nie cynkowanie) | Kompromis koszt/trwałość — cynkowanie wymaga transportu do cynkowni | ✓ Good — 120μm DFT, procedura 4-krokowa |
+| Bramy ręczne + przygotowanie pod napęd | Niższy koszt startowy, zasilanie doprowadzone do nadproża | ✓ Good — kable pod napęd i fotokomórki gotowe |
+| Konstrukcja z zapasem pod ocieplenie | Rygle 100mm głębokości na PIR/wełnę 10cm | ✓ Good — tabela wpływu na wymiary w Phase 8 |
+| Rozdzielnia 2x12 modułów | 3-fazowy CEE wymaga 7 modułów, 1x12 za mało | ✓ Good — 16/24 zajęte, rezerwa na przyszłość |
+| RCD Type A (nie AC) | PN-HD 60364-4-41 od 2009 wymaga Type A | ✓ Good — zgodność z normą |
 
 ---
-*Last updated: 2026-02-06 after initialization*
+*Last updated: 2026-02-12 after v1.0 milestone*

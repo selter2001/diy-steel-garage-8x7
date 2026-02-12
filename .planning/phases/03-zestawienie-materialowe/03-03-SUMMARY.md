@@ -71,7 +71,7 @@ Each task was committed atomically:
 
 1. **Task 1: Sekcja P -- blacha trapezowa, obrobki, wkrety, zaslepki** - `62c7b3a` (feat)
 
-**Plan metadata:** (pending)
+**Plan metadata:** `c8f00fe` (docs: complete plan)
 
 ## Files Created/Modified
 - `docs/03-zestawienie-materialowe/03-zestawienie-materialowe.html` - dodano sekcje P (pozycje P.1-P.11) z tabela poszycia, obrobek blacharskich i elementow zlacznych
