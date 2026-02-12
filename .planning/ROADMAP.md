@@ -19,7 +19,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 - [x] **Phase 5: Poszycie, Bramy i Odwodnienie** - Dokumentacja montazu blachy, obrobek, bram, rynien, wentylacji ✅
 - [x] **Phase 6: Instalacje Elektryczne** - Schematy 3 obwodow, rozmieszczenie gniazd i opraw, uziemienie ✅
 - [x] **Phase 7: Instrukcja Step-by-Step** - 5-etapowy przewodnik montazu od fundamentu po wykonczenie ✅
-- [ ] **Phase 8: Wytyczne Ergonomiczne i Strefa Warsztatowa** - Uklad funkcjonalny, ciagi komunikacyjne, wyposazenie warsztatu
+- [x] **Phase 8: Wytyczne Ergonomiczne i Strefa Warsztatowa** - Uklad funkcjonalny, ciagi komunikacyjne, wyposazenie warsztatu
 
 ## Phase Details
 
@@ -162,7 +162,7 @@ Plans:
 
 Plans:
 - [x] 08-01-PLAN.md — Szkielet HTML + CSS druku A4 + sekcja A: rzut funkcjonalny SVG (strefy parkowania, warsztat, ciagi, odbojniki, ocieplenie) (Wave 1)
-- [ ] 08-02-PLAN.md — Sekcje B (warsztat szczegolowy), C (ocieplenie/odbojniki), D (checklista) + finalizacja dokumentu (Wave 2)
+- [x] 08-02-PLAN.md — Sekcje B (warsztat szczegolowy), C (ocieplenie/odbojniki), D (checklista) + finalizacja dokumentu (Wave 2)
 
 ## Progress
 
@@ -178,8 +178,8 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6 -> 7 -> 8
 | 5. Poszycie i Bramy | 4/4 | Complete | 2026-02-07 |
 | 6. Instalacje Elektryczne | 3/3 | Complete | 2026-02-08 |
 | 7. Instrukcja Step-by-Step | 5/5 | Complete | 2026-02-08 |
-| 8. Ergonomia i Warsztat | 1/2 | In progress | - |
+| 8. Ergonomia i Warsztat | 2/2 | Complete | 2026-02-12 |
 
 ---
 *Roadmap created: 2026-02-06*
-*Last updated: 2026-02-12 (Phase 8 plan 1/2 complete)*
+*Last updated: 2026-02-12 (PROJECT COMPLETE -- all 8 phases, 30 plans)*
