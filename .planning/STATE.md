@@ -9,19 +9,19 @@ See: .planning/PROJECT.md (updated 2026-02-06)
 
 ## Current Position
 
-Phase: 8 of 8 (Wytyczne Ergonomiczne i Strefa Warsztatowa) -- NOT STARTED
-Plan: 0 of TBD in current phase
-Status: Awaiting planning
-Last activity: 2026-02-08 -- Phase 7 VERIFIED (5/5 must-haves, 8/8 requirements DOKU-04+FUND-01-07)
+Phase: 8 of 8 (Wytyczne Ergonomiczne i Strefa Warsztatowa) -- In progress
+Plan: 1 of 2 in current phase
+Status: In progress
+Last activity: 2026-02-12 -- Completed 08-01-PLAN.md (szkielet HTML + rzut funkcjonalny SVG)
 
-Progress: [████████████████████████████░░░] 90% (28/31)
+Progress: [█████████████████████████████░░] 94% (29/31)
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 28
+- Total plans completed: 29
 - Average duration: 5.4 min
-- Total execution time: 151 min
+- Total execution time: 157 min
 
 **By Phase:**
 
@@ -34,10 +34,11 @@ Progress: [███████████████████████
 | 5. Poszycie/Bramy/Odwodnienie | 4/4 | 21 min | 5.3 min |
 | 6. Instalacje Elektryczne | 3/3 | 16 min | 5.3 min |
 | 7. Instrukcja Step-by-Step | 5/5 | 25 min | 5.0 min |
+| 8. Ergonomia i Warsztat | 1/2 | 6 min | 6.0 min |
 
 **Recent Trend:**
-- Last 5 plans: 07-01 (6 min), 07-02 (4 min), 07-03 (5 min), 07-04 (4 min), 07-05 (6 min)
-- Trend: Stable ~5 min/plan
+- Last 5 plans: 07-03 (5 min), 07-04 (4 min), 07-05 (6 min), 08-01 (6 min)
+- Trend: Stable ~5-6 min/plan
 
 *Updated after each plan completion*
 
@@ -146,6 +147,11 @@ Recent decisions affecting current work:
 - [07-05]: Bednarka timing warning: cross-stage dependency flagged at E.1 start (tip-box)
 - [07-05]: Phase 8 placeholder in E.5 (workshop equipment) -- forward reference
 - [07-05]: Complete Phase 7 document: 2676 lines, 5 stages, 62 cross-references, footer v1.0
+- [08-01]: Kompakt w lewej zatoce (1800mm) + 700mm ciag A1; SUV w prawej zatoce (1900mm) + 1370mm margines
+- [08-01]: Motocykl rownolegle do sciany tylnej za kompaktem (x=500-2700, y=6100-6960)
+- [08-01]: 4 odbojniki obowiazkowe (S1, SC lewa/prawa, S4) + 1 opcjonalny (S5)
+- [08-01]: Ocieplenie 110mm: A1 spada 700->600mm (minimum OK), A3 spada 1370->1260mm
+- [08-01]: L5 daleko od blatu -- zalecenie lampki biurkowej LED na blacie jako uzupelnienie
 
 ### Pending Todos
 
@@ -159,6 +165,6 @@ None.
 
 ## Session Continuity
 
-Last session: 2026-02-08
-Stopped at: Phase 7 VERIFIED and CLOSED -- ready for Phase 8 planning
-Resume file: None
+Last session: 2026-02-12
+Stopped at: Phase 8, Plan 1 of 2 complete -- ready for 08-02-PLAN.md (sekcje B, C, D)
+Resume file: .planning/phases/08-wytyczne-ergonomiczne-i-strefa-warsztatowa/08-02-PLAN.md
