@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+  <title>R02-08 DETALE POLACZEN KONSTRUKCYJNYCH</title>
+
+  <defs>
+    <marker id="dim-arrow" viewBox="0 0 10 6" refX="10" refY="3"
+            markerWidth="3" markerHeight="2" orient="auto-start-reverse">
+      <path d="M0,0 L10,3 L0,6 Z" fill="black"/>
+    </marker>
+    <pattern id="hatch-steel" patternUnits="userSpaceOnUse"
+             width="2" height="2" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="2" stroke="black" stroke-width="0.25"/>
+    </pattern>
+  </defs>
+
+  <!-- BORDER 10mm margin -->
+  <rect x="10" y="10" width="400" height="277" fill="none" stroke="black" stroke-width="0.5"/>
+
+  <!-- ============================================================ -->
+  <!-- DETAL D: POLACZENIE ZASTRZAL-SLUP-BELKA                       -->
+  <!-- Widok izometryczny + rzut, skala 1:5 / 1:10                  -->
+  <!-- ============================================================ -->
+
+  <g id="detal-D" transform="translate(20, 22)">
+    <text x="80" y="0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"
+          font-size="3.5" font-weight="bold" fill="black">DETAL D: POLACZENIE ZASTRZAL-SLUP-BELKA</text>
+    <text x="80" y="5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"
+          font-size="2.5" fill="black">WIDOK IZOMETRYCZNY -- SKALA ORIENTACYJNA</text>
+
+    <g transform="translate(15, 80)">
+      <!-- Izometria 30-stopniowa recznie rysowana -->
+      <!-- Slup SHS 80x80x3 = fragment gornych ~40cm -->
+
+      <!-- Lewa sciana slupa -->
+      <polygon points="0,0 12,8 12,-50 0,-58"
+               fill="#e0e0e0" stroke="black" stroke-width="0.35"/>
+      <!-- Przednia sciana slupa -->
+      <polygon points="12,8 24,0 24,-58 12,-50"
+               fill="#f0f0f0" stroke="black" stroke-width="0.35"/>
+
+      <!-- Belka dachowa RHS 140x80x5 na gorze slupa -->
+      <!-- Belka biegnie w glab (os Y-iso) -->
+      <!-- Gorna plaszyzna belki -->
+      <polygon points="-8,-58 12,-70 72,-36 52,-24"
+               fill="#f0f0f0" stroke="black" stroke-width="0.35"/>
+      <!-- Przednia sciana belki (140mm wysokosc = ~10mm rys) -->
+      <polygon points="52,-24 72,-36 72,-43 52,-31"
+               fill="#e8e8e8" stroke="black" stroke-width="0.35"/>
+      <!-- Lewa sciana belki -->
+      <polygon points="-8,-58 52,-24 52,-31 -8,-65"
+               fill="#d8d8d8" stroke="black" stroke-width="0.35"/>
+
+      <!-- Zastrzal SHS 60x60x3 (ukosny, ~45st, spawany miedzy slupem a belka) -->
+      <!-- Od slupa (ok polowa wys fragmentu) ukosnie do belki -->
+      <!-- Lewa sciana zastrzalu -->
+      <polygon points="12,-10 30,-22 22,-30 4,-18"
+               fill="#e0e0e0" stroke="black" stroke-width="0.35"/>
+      <!-- Gorna sciana zastrzalu -->
+      <polygon points="4,-18 22,-30 30,-25 12,-13"
+               fill="#f0f0f0" stroke="black" stroke-width="0.35"/>
+
+      <!-- Symbole spoin na obu koncach zastrzalu -->
+      <!-- Spaw przy slupie (trojkat + etykieta) -->
+      <polygon points="10,-10 8,-7 12,-7" fill="black" stroke="none"/>
+      <!-- Spaw przy belce -->
+      <polygon points="27,-25 25,-22 29,-22" fill="black" stroke="none"/>
+
+      <!-- Etykiety -->
+      <line x1="24" y1="-4" x2="40" y2="8" stroke="black" stroke-width="0.18"/>
+      <text x="41" y="8" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" fill="black">SLUP SHS 80x80x3</text>
+
+      <line x1="62" y1="-30" x2="78" y2="-22" stroke="black" stroke-width="0.18"/>
+      <text x="79" y="-22" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" fill="black">BELKA DACHOWA RHS 140x80x5</text>
+
+      <line x1="18" y1="-20" x2="42" y2="-15" stroke="black" stroke-width="0.18"/>
+      <text x="43" y="-15" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" fill="black">ZASTRZAL SHS 60x60x3</text>
+
+      <line x1="10" y1="-8" x2="42" y2="-5" stroke="black" stroke-width="0.18"/>
+      <text x="43" y="-5" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" fill="black">SPAW PACHWINOWY a=4mm (DOKOOLA)</text>
+
+      <!-- Notatka obowiazkowa -->
+      <text x="-10" y="18" font-family="Arial, Helvetica, sans-serif"
+            font-size="2.5" font-weight="bold" fill="black">ZASTRZAL OBOWIAZKOWY</text>
+      <text x="-10" y="23" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" fill="black">BEZ NIEGO SMUKLOSC SLUPA = 180 (NIE SPELNIA)</text>
+      <text x="-10" y="27" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" fill="black">Z ZASTRZALEM SMUKLOSC = 63 (OK)</text>
+    </g>
+  </g>
+
+  <!-- ============================================================ -->
+  <!-- DETAL E: STEZENIE X = POLACZENIE DO SLUPA/RYGLA             -->
+  <!-- Skala 1:5                                                     -->
+  <!-- ============================================================ -->
+
+  <g id="detal-E" transform="translate(220, 22)">
+    <text x="80" y="0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"
+          font-size="3.5" font-weight="bold" fill="black">DETAL E: STEZENIE X -- POLACZENIE</text>
+    <text x="80" y="5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"
+          font-size="2.5" fill="black">SKALA 1:5</text>
+
+    <g transform="translate(20, 15)">
+      <!-- Fragment slupa/rygla (prostokat) -->
+      <!-- Slup SHS 80x80x3: 80mm = 16mm rys w 1:5 -->
+      <rect x="0" y="0" width="16" height="60" fill="none" stroke="black" stroke-width="0.35"/>
+
+      <!-- Blaszka wezlowa (gusset plate) 80x100x5mm = 16x20mm rys -->
+      <!-- Spawana do boku slupa -->
+      <rect x="16" y="20" width="20" height="16" fill="url(#hatch-steel)" stroke="black" stroke-width="0.35"/>
+
+      <!-- Plaskownik 40x5 spawany do blaszki (ukosnie) -->
+      <!-- Plaskownik: 40mm szer = 8mm rys, 5mm grub = 1mm rys -->
+      <!-- Biegnie ukosnie od blaszki -->
+      <polygon points="36,26 36,27 80,55 80,47"
+               fill="url(#hatch-steel)" stroke="black" stroke-width="0.25"/>
+
+      <!-- Spaw plaskownik-blaszka -->
+      <polygon points="35,25 33,23 35,23" fill="black" stroke="none"/>
+      <polygon points="35,28 33,30 35,30" fill="black" stroke="none"/>
+
+      <!-- Spaw blaszka-slup -->
+      <polygon points="17,20 15,18 17,18" fill="black" stroke="none"/>
+      <polygon points="17,36 15,38 17,38" fill="black" stroke="none"/>
+
+      <!-- Wymiarowanie blaszki -->
+      <!-- Szerokosc 100mm = 20mm rys -->
+      <line x1="16" y1="40" x2="36" y2="40" stroke="black" stroke-width="0.18"
+            marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+      <line x1="16" y1="36" x2="16" y2="42" stroke="black" stroke-width="0.13"/>
+      <line x1="36" y1="36" x2="36" y2="42" stroke="black" stroke-width="0.13"/>
+      <text x="26" y="39" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" fill="black">100</text>
+
+      <!-- Wysokosc 80mm = 16mm rys -->
+      <line x1="40" y1="20" x2="40" y2="36" stroke="black" stroke-width="0.18"
+            marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+      <line x1="36" y1="20" x2="42" y2="20" stroke="black" stroke-width="0.13"/>
+      <line x1="36" y1="36" x2="42" y2="36" stroke="black" stroke-width="0.13"/>
+      <text x="42" y="30" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" fill="black">80</text>
+
+      <!-- Slup wymiar 80mm -->
+      <line x1="0" y1="-4" x2="16" y2="-4" stroke="black" stroke-width="0.18"
+            marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+      <line x1="0" y1="0" x2="0" y2="-6" stroke="black" stroke-width="0.13"/>
+      <line x1="16" y1="0" x2="16" y2="-6" stroke="black" stroke-width="0.13"/>
+      <text x="8" y="-5.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" fill="black">80</text>
+
+      <!-- Etykiety -->
+      <line x1="-1" y1="50" x2="-5" y2="55" stroke="black" stroke-width="0.13"/>
+      <text x="-48" y="55" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" fill="black">SLUP SHS 80x80x3</text>
+      <text x="-48" y="59" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" fill="black">LUB RYGIEL RHS 100x50x3</text>
+
+      <line x1="26" y1="28" x2="48" y2="45" stroke="black" stroke-width="0.13"/>
+      <text x="49" y="45" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" fill="black">BLASZKA WEZLOWA</text>
+      <text x="49" y="49" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" fill="black">(GUSSET) 80x100x5mm</text>
+
+      <line x1="60" y1="50" x2="75" y2="56" stroke="black" stroke-width="0.13"/>
+      <text x="49" y="56" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" fill="black">PLASKOWNIK 40x5 (STEZENIE)</text>
+
+      <!-- Spaw wymiar -->
+      <text x="49" y="60" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" fill="black">SPAW a=3mm, L=40mm Z KAZDEJ STRONY</text>
+
+      <!-- Grubosc blaszki -->
+      <text x="49" y="64" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" fill="black">BLASZKA GRUB. 5mm</text>
+    </g>
+  </g>
+
+  <!-- ============================================================ -->
+  <!-- DETAL F: LACZENIE BELEK DACHOWYCH                             -->
+  <!-- Skala 1:10                                                    -->
+  <!-- ============================================================ -->
+
+  <g id="detal-F" transform="translate(20, 160)">
+    <text x="80" y="0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"
+          font-size="3.5" font-weight="bold" fill="black">DETAL F: LACZENIE BELEK DACHOWYCH</text>
+    <text x="80" y="5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"
+          font-size="2.5" fill="black">SKALA 1:10</text>
+
+    <g transform="translate(10, 15)">
+      <!-- Dwa odcinki belki RHS 140x80x5 stykajace sie czolowo -->
+      <!-- W skali 1:10: 140mm = 14mm, 80mm = 8mm -->
+      <!-- Belka lewa -->
+      <rect x="0" y="0" width="60" height="14" fill="none" stroke="black" stroke-width="0.35"/>
+      <!-- Scianka 5mm = 0.5mm -->
+      <rect x="0.5" y="0.5" width="59" height="13" fill="none" stroke="black" stroke-width="0.13"/>
+
+      <!-- Belka prawa -->
+      <rect x="60.5" y="0" width="60" height="14" fill="none" stroke="black" stroke-width="0.35"/>
+      <rect x="61" y="0.5" width="59" height="13" fill="none" stroke="black" stroke-width="0.13"/>
+
+      <!-- Linia styku czolowego -->
+      <line x1="60" y1="-2" x2="60" y2="16" stroke="black" stroke-width="0.5"/>
+
+      <!-- OPCJA 1: Spaw czolowy (symbol spoiny V) -->
+      <polygon points="60,-2 58,-5 62,-5" fill="none" stroke="black" stroke-width="0.25"/>
+      <line x1="58" y1="-5" x2="62" y2="-5" stroke="black" stroke-width="0.25"/>
+      <text x="60" y="-7" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" font-weight="bold" fill="black">OPCJA 1: SPAW CZOLOWY</text>
+      <text x="60" y="-11" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"
+            font-size="1.8" fill="black">FULL PENETRATION -- WYMAGA UKOSOWANIA KRAWEDZI</text>
+
+      <!-- OPCJA 2: Nakladki (rysowane pod belka) -->
+      <!-- Nakladka gorna 200x80x6mm = 20x8x0.6mm rys -->
+      <rect x="50" y="18" width="20" height="8" fill="none" stroke="black" stroke-width="0.35"/>
+      <!-- Scianka wewnetrzna nakladki -->
+      <rect x="50.3" y="18.3" width="19.4" height="7.4" fill="none" stroke="black" stroke-width="0.13"/>
+
+      <!-- Nakladka dolna -->
+      <rect x="50" y="30" width="20" height="8" fill="none" stroke="black" stroke-width="0.35"/>
+      <rect x="50.3" y="30.3" width="19.4" height="7.4" fill="none" stroke="black" stroke-width="0.13"/>
+
+      <!-- Belka w opcji 2 (miedzy nakladkami) -->
+      <rect x="47" y="22" width="26" height="4" fill="none" stroke="black" stroke-width="0.25"/>
+      <line x1="60" y1="22" x2="60" y2="26" stroke="black" stroke-width="0.35"/>
+
+      <!-- Symbole spoin na nakladkach -->
+      <polygon points="50,17 48,15 50,15" fill="black" stroke="none"/>
+      <polygon points="70,17 72,15 70,15" fill="black" stroke="none"/>
+      <polygon points="50,39 48,41 50,41" fill="black" stroke="none"/>
+      <polygon points="70,39 72,41 70,41" fill="black" stroke="none"/>
+
+      <text x="60" y="44" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" font-weight="bold" fill="black">OPCJA 2: NAKLADKI 200x80x6mm (2 SZT. GORA+DOL)</text>
+      <text x="60" y="48" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"
+            font-size="1.8" fill="black">SPAW PACHWINOWY a=4mm Z KAZDEJ STRONY</text>
+
+      <!-- Wymiarowanie -->
+      <!-- Nakladka 200mm = 20mm rys -->
+      <line x1="50" y1="42" x2="70" y2="42" stroke="black" stroke-width="0.18"
+            marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+      <rect x="55" y="39" width="10" height="3.5" fill="white" stroke="none"/>
+      <text x="60" y="41" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"
+            font-size="1.8" fill="black">200</text>
+
+      <!-- Etykieta belki -->
+      <text x="30" y="9" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" fill="black">RHS 140x80x5</text>
+      <text x="90" y="9" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" fill="black">RHS 140x80x5</text>
+
+      <!-- Notatki -->
+      <text x="0" y="56" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" fill="black">LACZENIE NA DL. ~6000mm OD FRONTU</text>
+      <text x="0" y="60" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" fill="black">(PROFIL HANDLOWY 6m)</text>
+    </g>
+  </g>
+
+  <!-- ============================================================ -->
+  <!-- DETAL G: POLACZENIE NADPROZA DO SLUPA RAMY BRAM              -->
+  <!-- Skala 1:10                                                    -->
+  <!-- ============================================================ -->
+
+  <g id="detal-G" transform="translate(220, 160)">
+    <text x="80" y="0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"
+          font-size="3.5" font-weight="bold" fill="black">DETAL G: POLACZENIE NADPROZA DO SLUPA</text>
+    <text x="80" y="5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"
+          font-size="2.5" fill="black">SKALA 1:10</text>
+
+    <g transform="translate(20, 15)">
+      <!-- Slup SHS 80x80x3 w skali 1:10: 80mm = 8mm rys -->
+      <rect x="0" y="0" width="8" height="60" fill="none" stroke="black" stroke-width="0.35"/>
+      <!-- Scianka wewnetrzna 0.3mm -->
+      <rect x="0.3" y="0.3" width="7.4" height="59.4" fill="none" stroke="black" stroke-width="0.13"/>
+
+      <!-- Nadproze RHS 120x80x4 spawane do boku slupa -->
+      <!-- 120mm pion = 12mm rys, 80mm = 8mm rys -->
+      <!-- Orientacja: 120mm PIONOWO -->
+      <rect x="8" y="20" width="60" height="12" fill="none" stroke="black" stroke-width="0.35"/>
+      <!-- Scianka wewnetrzna -->
+      <rect x="8.4" y="20.4" width="59.2" height="11.2" fill="none" stroke="black" stroke-width="0.13"/>
+
+      <!-- Spaw pachwinowy na styku nadproze-slup (symbol spoiny) -->
+      <polygon points="8,19 6,17 8,17" fill="black" stroke="none"/>
+      <polygon points="8,33 6,35 8,35" fill="black" stroke="none"/>
+
+      <!-- Naddatek nadproza za os slupa (~50mm = 5mm rys) -->
+      <!-- Linia osi slupa -->
+      <line x1="4" y1="-3" x2="4" y2="65" stroke="black" stroke-width="0.13" stroke-dasharray="3,1,1,1"/>
+
+      <!-- Wymiarowanie -->
+      <!-- Nadproze 120mm (pion) -->
+      <line x1="72" y1="20" x2="72" y2="32" stroke="black" stroke-width="0.18"
+            marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+      <line x1="68" y1="20" x2="74" y2="20" stroke="black" stroke-width="0.13"/>
+      <line x1="68" y1="32" x2="74" y2="32" stroke="black" stroke-width="0.13"/>
+      <text x="75" y="28" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" fill="black">120</text>
+
+      <!-- Slup 80mm -->
+      <line x1="0" y1="-4" x2="8" y2="-4" stroke="black" stroke-width="0.18"
+            marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+      <line x1="0" y1="0" x2="0" y2="-6" stroke="black" stroke-width="0.13"/>
+      <line x1="8" y1="0" x2="8" y2="-6" stroke="black" stroke-width="0.13"/>
+      <text x="4" y="-5.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" fill="black">80</text>
+
+      <!-- Naddatek 50mm = 5mm rys (od strony lewej) -->
+      <!-- nadproze zaczyna sie od lica slupa (x=8) i konczy dalej -->
+      <!-- ale po lewej od slupa jest naddatek -->
+
+      <!-- Etykiety -->
+      <line x1="4" y1="60" x2="15" y2="38" stroke="black" stroke-width="0.13"/>
+      <text x="16" y="38" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" fill="black">SLUP SHS 80x80x3</text>
+
+      <line x1="38" y1="32" x2="38" y2="42" stroke="black" stroke-width="0.13"/>
+      <text x="30" y="42" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" fill="black">NADPROZE RHS 120x80x4, 120mm PIONOWO</text>
+
+      <text x="0" y="48" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" fill="black">SPAW PACHWINOWY a=5mm DOKOOLA OBWODU STYKU</text>
+      <text x="0" y="53" font-family="Arial, Helvetica, sans-serif"
+            font-size="2" fill="black">NADDATEK 50mm Z KAZDEJ STRONY NA POLACZENIE</text>
+    </g>
+  </g>
+
+  <!-- ============================================================ -->
+  <!-- MINI-BOM                                                      -->
+  <!-- ============================================================ -->
+
+  <g transform="translate(220, 105)">
+    <text x="0" y="0" font-family="Arial, Helvetica, sans-serif"
+          font-size="2.5" font-weight="bold" fill="black">MINI-BOM POLACZEN:</text>
+
+    <line x1="0" y1="3" x2="175" y2="3" stroke="black" stroke-width="0.25"/>
+    <text x="2" y="7" font-family="Arial, Helvetica, sans-serif"
+          font-size="2" font-weight="bold" fill="black">ELEMENT</text>
+    <text x="60" y="7" font-family="Arial, Helvetica, sans-serif"
+          font-size="2" font-weight="bold" fill="black">PROFIL / WYMIAR</text>
+    <text x="135" y="7" font-family="Arial, Helvetica, sans-serif"
+          font-size="2" font-weight="bold" fill="black">ILOSC</text>
+    <line x1="0" y1="9" x2="175" y2="9" stroke="black" stroke-width="0.25"/>
+
+    <text x="2" y="13" font-family="Arial, Helvetica, sans-serif"
+          font-size="2" fill="black">ZASTRZALY</text>
+    <text x="60" y="13" font-family="Arial, Helvetica, sans-serif"
+          font-size="2" fill="black">SHS 60x60x3, L~500-700mm</text>
+    <text x="135" y="13" font-family="Arial, Helvetica, sans-serif"
+          font-size="2" fill="black">~12 SZT.</text>
+
+    <text x="2" y="17" font-family="Arial, Helvetica, sans-serif"
+          font-size="2" fill="black">BLASZKI WEZLOWE</text>
+    <text x="60" y="17" font-family="Arial, Helvetica, sans-serif"
+          font-size="2" fill="black">80x100x5mm (GUSSETS)</text>
+    <text x="135" y="17" font-family="Arial, Helvetica, sans-serif"
+          font-size="2" fill="black">~16 SZT.</text>
+
+    <text x="2" y="21" font-family="Arial, Helvetica, sans-serif"
+          font-size="2" fill="black">NAKLADKI LACZENIOWE</text>
+    <text x="60" y="21" font-family="Arial, Helvetica, sans-serif"
+          font-size="2" fill="black">200x80x6mm (JESLI OPCJA 2)</text>
+    <text x="135" y="21" font-family="Arial, Helvetica, sans-serif"
+          font-size="2" fill="black">6 SZT.</text>
+
+    <line x1="0" y1="23" x2="175" y2="23" stroke="black" stroke-width="0.25"/>
+  </g>
+
+  <!-- ============================================================ -->
+  <!-- NOTATKI SPAWALNICZE                                           -->
+  <!-- ============================================================ -->
+
+  <g transform="translate(220, 135)">
+    <text x="0" y="0" font-family="Arial, Helvetica, sans-serif"
+          font-size="2.5" font-weight="bold" fill="black">NOTATKI SPAWALNICZE:</text>
+    <text x="0" y="5" font-family="Arial, Helvetica, sans-serif"
+          font-size="2" fill="black">METODA: MIG/MAG (135/136)</text>
+    <text x="0" y="9" font-family="Arial, Helvetica, sans-serif"
+          font-size="2" fill="black">DRUT: SG2 fi 0.8-1.0mm</text>
+    <text x="0" y="13" font-family="Arial, Helvetica, sans-serif"
+          font-size="2" fill="black">GAZ: CO2 LUB MIESZANKA Ar/CO2 (82/18)</text>
+    <text x="0" y="17" font-family="Arial, Helvetica, sans-serif"
+          font-size="2" fill="black">NATEZENIE: 120-180A (ZALEZNE OD GRUBOSCI)</text>
+  </g>
+
+  <!-- ==================== TITLE BLOCK ==================== -->
+  <g transform="translate(230, 237)">
+    <rect width="180" height="50" fill="none" stroke="black" stroke-width="0.5"/>
+    <line x1="0" y1="14" x2="180" y2="14" stroke="black" stroke-width="0.35"/>
+    <line x1="0" y1="26" x2="180" y2="26" stroke="black" stroke-width="0.35"/>
+    <line x1="0" y1="38" x2="180" y2="38" stroke="black" stroke-width="0.35"/>
+    <line x1="110" y1="14" x2="110" y2="50" stroke="black" stroke-width="0.35"/>
+    <text x="90" y="10" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"
+          font-size="4" font-weight="bold" fill="black">GARAZ STALOWY 800x700 -- JAROSZEWICE</text>
+    <text x="5" y="22" font-family="Arial, Helvetica, sans-serif"
+          font-size="3" fill="black">TYTUL:</text>
+    <text x="25" y="22" font-family="Arial, Helvetica, sans-serif"
+          font-size="3.5" font-weight="bold" fill="black">DETALE POLACZEN KONSTRUKCYJNYCH</text>
+    <text x="5" y="34" font-family="Arial, Helvetica, sans-serif"
+          font-size="3" fill="black">NR: R02-08</text>
+    <text x="115" y="34" font-family="Arial, Helvetica, sans-serif"
+          font-size="3" fill="black">SKALA: 1:5 / 1:10</text>
+    <text x="5" y="46" font-family="Arial, Helvetica, sans-serif"
+          font-size="2.5" fill="black">DATA: 2026-02</text>
+    <text x="115" y="46" font-family="Arial, Helvetica, sans-serif"
+          font-size="2.5" fill="black">REWIZJA: A</text>
+  </g>
+
+</svg>

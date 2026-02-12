@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+  <title>R02-06 RAMA BRAM -- ELEWACJA FRONTOWA</title>
+
+  <defs>
+    <marker id="dim-arrow" viewBox="0 0 10 6" refX="10" refY="3"
+            markerWidth="3" markerHeight="2" orient="auto-start-reverse">
+      <path d="M0,0 L10,3 L0,6 Z" fill="black"/>
+    </marker>
+    <pattern id="hatch-concrete" patternUnits="userSpaceOnUse"
+             width="4" height="4" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="4" stroke="black" stroke-width="0.13"/>
+    </pattern>
+    <pattern id="hatch-steel" patternUnits="userSpaceOnUse"
+             width="2" height="2" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="2" stroke="black" stroke-width="0.25"/>
+    </pattern>
+    <pattern id="hatch-panel" patternUnits="userSpaceOnUse"
+             width="3" height="6" patternTransform="rotate(0)">
+      <line x1="0" y1="0" x2="3" y2="0" stroke="black" stroke-width="0.13"/>
+    </pattern>
+  </defs>
+
+  <!-- BORDER 10mm margin -->
+  <rect x="10" y="10" width="400" height="277" fill="none" stroke="black" stroke-width="0.5"/>
+
+  <!-- ============================================================ -->
+  <!-- GATE FRAME ELEVATION = Front wall viewed from outside       -->
+  <!-- Scale 1:25 => 1mm drawing = 25mm real                        -->
+  <!-- Width 8000mm = 320mm, Height 2600mm = 104mm                 -->
+  <!-- All columns at y=0 (front wall), h=2600mm                    -->
+  <!-- ============================================================ -->
+
+  <!-- Column positions in real mm and drawing mm (1:25): -->
+  <!-- S1: x=40 -> 1.6mm   SHS 80x80x3 (width 80=3.2mm) -->
+  <!-- S2: x=910 -> 36.4mm  SHS 80x80x3 -->
+  <!-- SC: x=4000 -> 160mm  RHS 100x100x4 (width 100=4mm) -->
+  <!-- S3: x=7090 -> 283.6mm SHS 80x80x3 -->
+  <!-- S4: x=7960 -> 318.4mm SHS 80x80x3 -->
+
+  <!-- Drawing origin: left external face at (50, 200) -->
+  <g id="gate-frame" transform="translate(50, 200)">
+
+    <!-- ==================== FOUNDATION LINE ==================== -->
+    <line x1="-5" y1="0" x2="325" y2="0" stroke="black" stroke-width="0.35"/>
+    <text x="330" y="2" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">POSADZKA +0.00</text>
+
+    <!-- ==================== COLUMN S1 (CORNER LEFT) ==================== -->
+    <!-- SHS 80x80x3, axis at x=40mm -> 1.6mm, left face at 0, right face at 3.2mm -->
+    <rect x="0" y="-104" width="3.2" height="104" fill="black" stroke="black" stroke-width="0.35"/>
+    <text x="1.6" y="-106" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">S1</text>
+
+    <!-- ==================== COLUMN S2 (GATE LEFT) ==================== -->
+    <!-- SHS 80x80x3, axis at x=910mm -> 36.4mm, faces: 34.8 to 38.0 -->
+    <rect x="34.8" y="-104" width="3.2" height="104" fill="black" stroke="black" stroke-width="0.35"/>
+    <text x="36.4" y="-106" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">S2</text>
+
+    <!-- ==================== CENTRAL POST SC ==================== -->
+    <!-- RHS 100x100x4, axis at x=4000mm -> 160mm, faces: 158 to 162 -->
+    <rect x="158" y="-104" width="4" height="104" fill="black" stroke="black" stroke-width="0.35"/>
+    <text x="160" y="-106" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">SC</text>
+    <text x="160" y="-109" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="1.8" fill="black">RHS 100x100x4</text>
+    <!-- Cover plate note -->
+    <line x1="162" y1="-104" x2="175" y2="-115" stroke="black" stroke-width="0.18"/>
+    <text x="176" y="-115" font-family="Arial, Helvetica, sans-serif" font-size="1.8" fill="black">PLYTA NAKRYWAJACA NA GORZE</text>
+    <text x="176" y="-112" font-family="Arial, Helvetica, sans-serif" font-size="1.8" fill="black">(PATRZ DETAL R02-07)</text>
+
+    <!-- ==================== COLUMN S3 (GATE RIGHT) ==================== -->
+    <!-- SHS 80x80x3, axis at x=7090mm -> 283.6mm, faces: 282.0 to 285.2 -->
+    <rect x="282" y="-104" width="3.2" height="104" fill="black" stroke="black" stroke-width="0.35"/>
+    <text x="283.6" y="-106" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">S3</text>
+
+    <!-- ==================== COLUMN S4 (CORNER RIGHT) ==================== -->
+    <!-- SHS 80x80x3, axis at x=7960mm -> 318.4mm, faces: 316.8 to 320.0 -->
+    <rect x="316.8" y="-104" width="3.2" height="104" fill="black" stroke="black" stroke-width="0.35"/>
+    <text x="318.4" y="-106" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">S4</text>
+
+    <!-- ==================== LINTEL N1 (LEFT GATE) ==================== -->
+    <!-- RHS 120x80x4, 120mm vertical = 4.8mm drawing -->
+    <!-- From inner face S2 (x=950 -> 38.0mm) to left face SC (x=3950 -> 158.0mm) -->
+    <!-- At top of gate opening: 2200mm = 88mm from floor -->
+    <rect x="38" y="-92.8" width="120" height="4.8" fill="black" stroke="black" stroke-width="0.35"/>
+    <!-- Label -->
+    <text x="98" y="-95" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2.5" font-weight="bold" fill="black">N1 -- RHS 120x80x4</text>
+    <!-- Weld note on left -->
+    <line x1="38" y1="-90" x2="28" y2="-83" stroke="black" stroke-width="0.18"/>
+    <rect x="3" y="-84" width="38" height="4" fill="white" stroke="none"/>
+    <text x="5" y="-82" font-family="Arial, Helvetica, sans-serif" font-size="1.8" fill="black">SPAW PACHWINOWY a=5mm</text>
+    <!-- Weld note on right -->
+    <line x1="158" y1="-90" x2="148" y2="-83" stroke="black" stroke-width="0.18"/>
+
+    <!-- ==================== LINTEL N2 (RIGHT GATE) ==================== -->
+    <!-- From right face SC (x=4050 -> 162.0mm) to inner face S3 (x=7050 -> 282.0mm) -->
+    <rect x="162" y="-92.8" width="120" height="4.8" fill="black" stroke="black" stroke-width="0.35"/>
+    <!-- Label -->
+    <text x="222" y="-95" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2.5" font-weight="bold" fill="black">N2 -- RHS 120x80x4</text>
+    <!-- Weld notes -->
+    <line x1="162" y1="-90" x2="172" y2="-83" stroke="black" stroke-width="0.18"/>
+    <line x1="282" y1="-90" x2="292" y2="-83" stroke="black" stroke-width="0.18"/>
+    <rect x="291" y="-84" width="38" height="4" fill="white" stroke="none"/>
+    <text x="293" y="-82" font-family="Arial, Helvetica, sans-serif" font-size="1.8" fill="black">SPAW PACHWINOWY a=5mm</text>
+
+    <!-- ==================== GATE OPENINGS ==================== -->
+    <!-- Left gate: from x=38.0 to x=158.0, from y=0 to y=-88 (2200mm) -->
+    <rect x="38" y="-88" width="120" height="88" fill="none" stroke="black" stroke-width="0.18" stroke-dasharray="4,2"/>
+    <text x="98" y="-44" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="3.5" fill="black">OTWOR BRAMY</text>
+    <text x="98" y="-38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2.5" fill="black">3000 x 2200mm</text>
+    <text x="98" y="-33" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">SWIATLO</text>
+
+    <!-- Right gate: from x=162.0 to x=282.0, from y=0 to y=-88 -->
+    <rect x="162" y="-88" width="120" height="88" fill="none" stroke="black" stroke-width="0.18" stroke-dasharray="4,2"/>
+    <text x="222" y="-44" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="3.5" fill="black">OTWOR BRAMY</text>
+    <text x="222" y="-38" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2.5" fill="black">3000 x 2200mm</text>
+    <text x="222" y="-33" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">SWIATLO</text>
+
+    <!-- ==================== LINTEL ORIENTATION NOTE ==================== -->
+    <text x="160" y="-100" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2" font-weight="bold" fill="black">NADPROZA ORIENTACJA: 120mm PIONOWO (NA SZTORC)</text>
+
+    <!-- ==================== TOP PURLIN P1 ==================== -->
+    <!-- RHS 80x40x3 running along x-direction at top of frame -->
+    <rect x="0" y="-107.2" width="320" height="3.2" fill="none" stroke="black" stroke-width="0.25"/>
+    <text x="160" y="-114" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">P1 -- RHS 80x40x3</text>
+
+    <!-- ==================== SIDE PANELS WITH SHEETING ==================== -->
+    <!-- Left panel: S1 to S2, between faces 3.2 to 34.8, full height to top -->
+    <rect x="3.2" y="-104" width="31.6" height="104" fill="url(#hatch-panel)" stroke="none"/>
+    <text x="19" y="-50" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="1.8" fill="black" transform="rotate(-90, 19, -50)">PANEL BLACHA T-18 (790mm)</text>
+
+    <!-- Right panel: S3 to S4, between faces 285.2 to 316.8, full height -->
+    <rect x="285.2" y="-104" width="31.6" height="104" fill="url(#hatch-panel)" stroke="none"/>
+    <text x="301" y="-50" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="1.8" fill="black" transform="rotate(90, 301, -50)">PANEL BLACHA T-18 (790mm)</text>
+
+    <!-- ==================== WALL GIRTS ON SIDE PANELS ==================== -->
+    <!-- Left panel: 3 girts at 800, 1600, 2400mm = 32, 64, 96mm -->
+    <line x1="3.2" y1="-32" x2="34.8" y2="-32" stroke="black" stroke-width="0.25"/>
+    <line x1="3.2" y1="-64" x2="34.8" y2="-64" stroke="black" stroke-width="0.25"/>
+    <line x1="3.2" y1="-96" x2="34.8" y2="-96" stroke="black" stroke-width="0.25"/>
+
+    <!-- Right panel: 3 girts -->
+    <line x1="285.2" y1="-32" x2="316.8" y2="-32" stroke="black" stroke-width="0.25"/>
+    <line x1="285.2" y1="-64" x2="316.8" y2="-64" stroke="black" stroke-width="0.25"/>
+    <line x1="285.2" y1="-96" x2="316.8" y2="-96" stroke="black" stroke-width="0.25"/>
+
+    <text x="19" y="-29" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="1.5" fill="black">RY -- RHS 100x50x3</text>
+
+    <!-- ==================== KNEE BRACES (ZASTRZALY) ==================== -->
+    <!-- S1: brace inward and down from top -->
+    <line x1="3.2" y1="-104" x2="20" y2="-84" stroke="black" stroke-width="0.35"/>
+    <line x1="3.2" y1="-101" x2="17.6" y2="-84" stroke="black" stroke-width="0.35"/>
+
+    <!-- S4: brace inward and down from top -->
+    <line x1="316.8" y1="-104" x2="300" y2="-84" stroke="black" stroke-width="0.35"/>
+    <line x1="316.8" y1="-101" x2="302.4" y2="-84" stroke="black" stroke-width="0.35"/>
+
+    <!-- S2: brace right from top -->
+    <line x1="38" y1="-104" x2="54.8" y2="-84" stroke="black" stroke-width="0.35"/>
+    <line x1="38" y1="-101" x2="52.4" y2="-84" stroke="black" stroke-width="0.35"/>
+
+    <!-- S3: brace left from top -->
+    <line x1="282" y1="-104" x2="265.2" y2="-84" stroke="black" stroke-width="0.35"/>
+    <line x1="282" y1="-101" x2="267.6" y2="-84" stroke="black" stroke-width="0.35"/>
+
+    <!-- SC: braces both sides from top -->
+    <line x1="158" y1="-104" x2="141.2" y2="-84" stroke="black" stroke-width="0.35"/>
+    <line x1="158" y1="-101" x2="143.6" y2="-84" stroke="black" stroke-width="0.35"/>
+    <line x1="162" y1="-104" x2="178.8" y2="-84" stroke="black" stroke-width="0.35"/>
+    <line x1="162" y1="-101" x2="176.4" y2="-84" stroke="black" stroke-width="0.35"/>
+
+    <!-- Knee brace label -->
+    <text x="13" y="-86" font-family="Arial, Helvetica, sans-serif" font-size="1.8" fill="black">Z</text>
+    <rect x="95" y="-78" width="130" height="5" fill="white" stroke="none"/>
+    <text x="160" y="-76" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2" font-weight="bold" fill="black">ZASTRZALY OBOWIAZKOWE -- Z -- SHS 60x60x3</text>
+
+    <!-- ==================== DIMENSIONING ==================== -->
+
+    <!-- Total width: 8000mm -->
+    <line x1="0" y1="16" x2="320" y2="16" stroke="black" stroke-width="0.25"
+          marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+    <line x1="0" y1="0" x2="0" y2="18" stroke="black" stroke-width="0.13"/>
+    <line x1="320" y1="0" x2="320" y2="18" stroke="black" stroke-width="0.13"/>
+    <text x="160" y="14.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="3" font-weight="bold" fill="black">8000</text>
+
+    <!-- Column axis positions (dimension chain below total) -->
+    <!-- S1 to S2: axis 40 to 910 = 870mm = 34.8mm drawing -->
+    <line x1="1.6" y1="24" x2="36.4" y2="24" stroke="black" stroke-width="0.18"
+          marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+    <line x1="1.6" y1="18" x2="1.6" y2="26" stroke="black" stroke-width="0.13"/>
+    <line x1="36.4" y1="18" x2="36.4" y2="26" stroke="black" stroke-width="0.13"/>
+    <text x="19" y="22.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">870</text>
+
+    <!-- S2 to SC: axis 910 to 4000 = 3090mm = 123.6mm -->
+    <line x1="36.4" y1="24" x2="160" y2="24" stroke="black" stroke-width="0.18"
+          marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+    <line x1="160" y1="18" x2="160" y2="26" stroke="black" stroke-width="0.13"/>
+    <text x="98.2" y="22.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">3090</text>
+
+    <!-- SC to S3: axis 4000 to 7090 = 3090mm = 123.6mm -->
+    <line x1="160" y1="24" x2="283.6" y2="24" stroke="black" stroke-width="0.18"
+          marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+    <line x1="283.6" y1="18" x2="283.6" y2="26" stroke="black" stroke-width="0.13"/>
+    <text x="221.8" y="22.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">3090</text>
+
+    <!-- S3 to S4: axis 7090 to 7960 = 870mm = 34.8mm -->
+    <line x1="283.6" y1="24" x2="318.4" y2="24" stroke="black" stroke-width="0.18"
+          marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+    <line x1="318.4" y1="18" x2="318.4" y2="26" stroke="black" stroke-width="0.13"/>
+    <text x="301" y="22.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">870</text>
+
+    <!-- Gate opening widths (clear spans) -->
+    <!-- Left gate: 3000mm = 120mm -->
+    <line x1="38" y1="32" x2="158" y2="32" stroke="black" stroke-width="0.25"
+          marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+    <line x1="38" y1="26" x2="38" y2="34" stroke="black" stroke-width="0.13"/>
+    <line x1="158" y1="26" x2="158" y2="34" stroke="black" stroke-width="0.13"/>
+    <text x="98" y="30.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2.5" font-weight="bold" fill="black">3000 SWIATLO</text>
+
+    <!-- Right gate: 3000mm = 120mm -->
+    <line x1="162" y1="32" x2="282" y2="32" stroke="black" stroke-width="0.25"
+          marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+    <line x1="162" y1="26" x2="162" y2="34" stroke="black" stroke-width="0.13"/>
+    <line x1="282" y1="26" x2="282" y2="34" stroke="black" stroke-width="0.13"/>
+    <text x="222" y="30.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2.5" font-weight="bold" fill="black">3000 SWIATLO</text>
+
+    <!-- Side panel widths (clear) -->
+    <!-- Left: 790mm = 31.6mm -->
+    <line x1="3.2" y1="32" x2="34.8" y2="32" stroke="black" stroke-width="0.18"
+          marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+    <line x1="3.2" y1="26" x2="3.2" y2="34" stroke="black" stroke-width="0.13"/>
+    <line x1="34.8" y1="26" x2="34.8" y2="34" stroke="black" stroke-width="0.13"/>
+    <text x="19" y="30.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="1.8" fill="black">790</text>
+
+    <!-- Right: 790mm = 31.6mm -->
+    <line x1="285.2" y1="32" x2="316.8" y2="32" stroke="black" stroke-width="0.18"
+          marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+    <line x1="285.2" y1="26" x2="285.2" y2="34" stroke="black" stroke-width="0.13"/>
+    <line x1="316.8" y1="26" x2="316.8" y2="34" stroke="black" stroke-width="0.13"/>
+    <text x="301" y="30.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="1.8" fill="black">790</text>
+
+    <!-- SC width: 100mm = 4mm -->
+    <line x1="158" y1="38" x2="162" y2="38" stroke="black" stroke-width="0.18"
+          marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+    <text x="160" y="42" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="1.8" fill="black">100</text>
+
+    <!-- Wall height: 2600mm (left side) -->
+    <line x1="-12" y1="0" x2="-12" y2="-104" stroke="black" stroke-width="0.25"
+          marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+    <line x1="0" y1="0" x2="-14" y2="0" stroke="black" stroke-width="0.13"/>
+    <line x1="0" y1="-104" x2="-14" y2="-104" stroke="black" stroke-width="0.13"/>
+    <text x="-14" y="-50" font-family="Arial, Helvetica, sans-serif" font-size="2.5" fill="black" transform="rotate(-90, -14, -50)">2600</text>
+
+    <!-- Gate opening height: 2200mm (left side of left gate) -->
+    <line x1="-6" y1="0" x2="-6" y2="-88" stroke="black" stroke-width="0.25"
+          marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+    <line x1="0" y1="-88" x2="-8" y2="-88" stroke="black" stroke-width="0.13"/>
+    <text x="-8" y="-42" font-family="Arial, Helvetica, sans-serif" font-size="2.5" fill="black" transform="rotate(-90, -8, -42)">2200 SWIATLO</text>
+
+    <!-- Column axis positions above frame -->
+    <text x="1.6" y="-113" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="1.8" fill="black">x=40</text>
+    <text x="36.4" y="-113" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="1.8" fill="black">x=910</text>
+    <text x="160" y="-119" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="1.8" fill="black">x=4000</text>
+    <text x="283.6" y="-113" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="1.8" fill="black">x=7090</text>
+    <text x="318.4" y="-113" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="1.8" fill="black">x=7960</text>
+
+    <!-- Axis lines (thin dashed) from columns up -->
+    <line x1="1.6" y1="-104" x2="1.6" y2="-112" stroke="black" stroke-width="0.13" stroke-dasharray="1,1"/>
+    <line x1="36.4" y1="-104" x2="36.4" y2="-112" stroke="black" stroke-width="0.13" stroke-dasharray="1,1"/>
+    <line x1="160" y1="-104" x2="160" y2="-118" stroke="black" stroke-width="0.13" stroke-dasharray="1,1"/>
+    <line x1="283.6" y1="-104" x2="283.6" y2="-112" stroke="black" stroke-width="0.13" stroke-dasharray="1,1"/>
+    <line x1="318.4" y1="-104" x2="318.4" y2="-112" stroke="black" stroke-width="0.13" stroke-dasharray="1,1"/>
+
+  </g>
+
+  <!-- ==================== CONSTRUCTION NOTES ==================== -->
+  <g transform="translate(15, 50)">
+    <text x="0" y="0" font-family="Arial, Helvetica, sans-serif" font-size="3" font-weight="bold" fill="black">NOTATKI MONTAZOWE:</text>
+    <text x="0" y="5" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">1. NADPROZA ORIENTACJA: 120mm PIONOWO (NA SZTORC)</text>
+    <text x="0" y="9" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">2. OTWORY BRAM 3000x2200mm SWIATLO -- TOLERANCJA +/-3mm PRZEKATNYCH</text>
+    <text x="0" y="13" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">3. SLUPEK CENTRALNY Z PLYTA NAKRYWAJACA -- PATRZ DETAL R02-07</text>
+    <text x="0" y="17" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">4. PRZYGOTOWANIE POD NAPEDY BRAM: ZASILANIE 230V DO NADPROZA</text>
+  </g>
+
+  <!-- ==================== MINI-BOM ==================== -->
+  <g transform="translate(280, 50)">
+    <text x="0" y="0" font-family="Arial, Helvetica, sans-serif" font-size="2.5" font-weight="bold" fill="black">MINI-BOM RAMY BRAM:</text>
+
+    <!-- Table header -->
+    <line x1="0" y1="3" x2="120" y2="3" stroke="black" stroke-width="0.25"/>
+    <text x="2" y="7" font-family="Arial, Helvetica, sans-serif" font-size="2" font-weight="bold" fill="black">ELEMENT</text>
+    <text x="35" y="7" font-family="Arial, Helvetica, sans-serif" font-size="2" font-weight="bold" fill="black">PROFIL</text>
+    <text x="70" y="7" font-family="Arial, Helvetica, sans-serif" font-size="2" font-weight="bold" fill="black">WYMIAR</text>
+    <text x="105" y="7" font-family="Arial, Helvetica, sans-serif" font-size="2" font-weight="bold" fill="black">ILOSC</text>
+    <line x1="0" y1="9" x2="120" y2="9" stroke="black" stroke-width="0.25"/>
+
+    <!-- Row 1 -->
+    <text x="2" y="13" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">SLUPY S1-S4</text>
+    <text x="35" y="13" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">SHS 80x80x3</text>
+    <text x="70" y="13" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">h=2600mm</text>
+    <text x="105" y="13" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">4 SZT.</text>
+
+    <!-- Row 2 -->
+    <text x="2" y="17" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">SLUPEK SC</text>
+    <text x="35" y="17" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">RHS 100x100x4</text>
+    <text x="70" y="17" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">h=2600mm</text>
+    <text x="105" y="17" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">1 SZT.</text>
+
+    <!-- Row 3 -->
+    <text x="2" y="21" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">NADPROZA N1, N2</text>
+    <text x="35" y="21" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">RHS 120x80x4</text>
+    <text x="70" y="21" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">L~3100mm</text>
+    <text x="105" y="21" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">2 SZT.</text>
+
+    <line x1="0" y1="23" x2="120" y2="23" stroke="black" stroke-width="0.25"/>
+  </g>
+
+  <!-- ==================== DRAWING TITLE ==================== -->
+  <text x="210" y="25" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="5" font-weight="bold" fill="black">RAMA BRAM -- ELEWACJA FRONTOWA</text>
+  <text x="210" y="31" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="3" fill="black">WIDOK OD ZEWNATRZ -- SKALA 1:25</text>
+
+  <!-- ==================== TITLE BLOCK ==================== -->
+  <g transform="translate(230, 237)">
+    <rect width="180" height="50" fill="none" stroke="black" stroke-width="0.5"/>
+    <line x1="0" y1="14" x2="180" y2="14" stroke="black" stroke-width="0.35"/>
+    <line x1="0" y1="26" x2="180" y2="26" stroke="black" stroke-width="0.35"/>
+    <line x1="0" y1="38" x2="180" y2="38" stroke="black" stroke-width="0.35"/>
+    <line x1="110" y1="14" x2="110" y2="50" stroke="black" stroke-width="0.35"/>
+    <text x="90" y="10" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="4" font-weight="bold" fill="black">GARAZ STALOWY 800x700 -- JAROSZEWICE</text>
+    <text x="5" y="22" font-family="Arial, Helvetica, sans-serif" font-size="3" fill="black">TYTUL:</text>
+    <text x="25" y="22" font-family="Arial, Helvetica, sans-serif" font-size="3.5" font-weight="bold" fill="black">RAMA BRAM -- ELEWACJA FRONTOWA</text>
+    <text x="5" y="34" font-family="Arial, Helvetica, sans-serif" font-size="3" fill="black">NR: R02-06</text>
+    <text x="115" y="34" font-family="Arial, Helvetica, sans-serif" font-size="3" fill="black">SKALA: 1:25</text>
+    <text x="5" y="46" font-family="Arial, Helvetica, sans-serif" font-size="2.5" fill="black">DATA: 2026-02</text>
+    <text x="115" y="46" font-family="Arial, Helvetica, sans-serif" font-size="2.5" fill="black">REWIZJA: A</text>
+  </g>
+
+</svg>

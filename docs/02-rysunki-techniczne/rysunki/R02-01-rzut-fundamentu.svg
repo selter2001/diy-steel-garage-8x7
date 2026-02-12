@@ -1,0 +1,450 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="420mm" height="297mm"
+     viewBox="0 0 420 297">
+
+  <defs>
+    <marker id="dim-arrow" viewBox="0 0 10 6" refX="10" refY="3"
+            markerWidth="3" markerHeight="2" orient="auto-start-reverse">
+      <path d="M0,0 L10,3 L0,6 Z" fill="black"/>
+    </marker>
+    <marker id="section-arrow" viewBox="0 0 12 8" refX="12" refY="4"
+            markerWidth="4" markerHeight="3" orient="auto">
+      <path d="M0,0 L12,4 L0,8 Z" fill="black"/>
+    </marker>
+  </defs>
+
+  <!-- SHEET BORDER (10mm margin) -->
+  <rect x="10" y="10" width="400" height="277"
+        fill="none" stroke="black" stroke-width="0.7"/>
+
+  <!-- ============================================================ -->
+  <!-- DRAWING CONTENT - RZUT FUNDAMENTU                            -->
+  <!-- Garage origin (external corner 0,0) placed at SVG (65, 40)   -->
+  <!-- Scale 1:50: 1mm real = 0.02mm drawing, but viewBox in mm     -->
+  <!-- so real_mm / 50 = drawing_mm                                 -->
+  <!-- Garage: 8000x7000mm real = 160x140mm drawing                 -->
+  <!-- ============================================================ -->
+
+  <!-- Drawing title above the plan -->
+  <text x="145" y="22" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-size="5" font-weight="bold"
+        fill="black">RZUT FUNDAMENTU -- PLYTA 800x700 CM</text>
+
+  <!-- Group for the foundation plan, translated to drawing origin -->
+  <g id="foundation-plan" transform="translate(65, 40)">
+
+    <!-- ======================================== -->
+    <!-- 1. OBRYS PLYTY FUNDAMENTOWEJ 800x700cm   -->
+    <!-- 160x140mm at 1:50                         -->
+    <!-- ======================================== -->
+    <rect x="0" y="0" width="160" height="140"
+          fill="none" stroke="black" stroke-width="0.35"/>
+
+    <!-- ======================================== -->
+    <!-- 2. LAWA OBWODOWA 30x30cm = 6x6mm at 1:50 -->
+    <!-- Dashed line inside perimeter              -->
+    <!-- ======================================== -->
+    <rect x="6" y="6" width="148" height="128"
+          fill="none" stroke="black" stroke-width="0.35"
+          stroke-dasharray="4,2"/>
+    <!-- Lawa dimension callout -->
+    <line x1="-2" y1="0" x2="-2" y2="6" stroke="black" stroke-width="0.18"/>
+    <line x1="-4" y1="0" x2="0" y2="0" stroke="black" stroke-width="0.18"/>
+    <line x1="-4" y1="6" x2="0" y2="6" stroke="black" stroke-width="0.18"/>
+    <line x1="-4" y1="0" x2="-4" y2="6" stroke="black" stroke-width="0.18"
+          marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+    <text x="-8" y="4" text-anchor="middle"
+          font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black"
+          transform="rotate(-90, -8, 4)">300</text>
+
+    <!-- ======================================== -->
+    <!-- 3. ZBROJENIE NOTATKA                      -->
+    <!-- ======================================== -->
+    <rect x="30" y="65" width="100" height="14" fill="white" stroke="none"/>
+    <text x="80" y="70" text-anchor="middle"
+          font-family="Arial, Helvetica, sans-serif" font-size="2.5" fill="black">MATA ZGRZEWANA FI 8 OCZKO 150x150 MM</text>
+    <text x="80" y="74" text-anchor="middle"
+          font-family="Arial, Helvetica, sans-serif" font-size="2.5" fill="black">BETON C20/25, PLYTA GR. 150 MM</text>
+
+    <!-- Hatch pattern suggestion (light diagonal lines indicating concrete) -->
+    <line x1="10" y1="10" x2="150" y2="10" stroke="black" stroke-width="0.13" stroke-dasharray="1,3"/>
+    <line x1="10" y1="25" x2="150" y2="25" stroke="black" stroke-width="0.13" stroke-dasharray="1,3"/>
+    <line x1="10" y1="40" x2="150" y2="40" stroke="black" stroke-width="0.13" stroke-dasharray="1,3"/>
+    <line x1="10" y1="55" x2="150" y2="55" stroke="black" stroke-width="0.13" stroke-dasharray="1,3"/>
+    <line x1="10" y1="85" x2="150" y2="85" stroke="black" stroke-width="0.13" stroke-dasharray="1,3"/>
+    <line x1="10" y1="100" x2="150" y2="100" stroke="black" stroke-width="0.13" stroke-dasharray="1,3"/>
+    <line x1="10" y1="115" x2="150" y2="115" stroke="black" stroke-width="0.13" stroke-dasharray="1,3"/>
+    <line x1="10" y1="130" x2="150" y2="130" stroke="black" stroke-width="0.13" stroke-dasharray="1,3"/>
+
+    <!-- ======================================== -->
+    <!-- 4. ROZMIESZCZENIE KOTEW M16               -->
+    <!-- Base plate 200x200mm = 4x4mm at 1:50     -->
+    <!-- 4 anchors fi18 in 140x140mm pattern       -->
+    <!-- = 2.8x2.8mm at 1:50                      -->
+    <!-- Anchor hole fi18 = 0.36mm radius at 1:50 -->
+    <!-- ======================================== -->
+
+    <!-- S1: x=40/50=0.8, y=0/50=0 (front-left corner) -->
+    <g id="anchor-S1" transform="translate(0.8, 0)">
+      <rect x="-2" y="-2" width="4" height="4" fill="none" stroke="black" stroke-width="0.25"/>
+      <circle cx="-1.4" cy="-1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="1.4" cy="-1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="-1.4" cy="1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="1.4" cy="1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <text x="0" y="5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">S1</text>
+    </g>
+
+    <!-- S2: x=910/50=18.2, y=0 -->
+    <g id="anchor-S2" transform="translate(18.2, 0)">
+      <rect x="-2" y="-2" width="4" height="4" fill="none" stroke="black" stroke-width="0.25"/>
+      <circle cx="-1.4" cy="-1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="1.4" cy="-1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="-1.4" cy="1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="1.4" cy="1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <text x="0" y="5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">S2</text>
+    </g>
+
+    <!-- SC: x=4000/50=80, y=0 -->
+    <g id="anchor-SC" transform="translate(80, 0)">
+      <rect x="-2" y="-2" width="4" height="4" fill="none" stroke="black" stroke-width="0.25"/>
+      <circle cx="-1.4" cy="-1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="1.4" cy="-1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="-1.4" cy="1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="1.4" cy="1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <text x="0" y="5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black" font-weight="bold">SC</text>
+    </g>
+
+    <!-- S3: x=7090/50=141.8, y=0 -->
+    <g id="anchor-S3" transform="translate(141.8, 0)">
+      <rect x="-2" y="-2" width="4" height="4" fill="none" stroke="black" stroke-width="0.25"/>
+      <circle cx="-1.4" cy="-1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="1.4" cy="-1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="-1.4" cy="1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="1.4" cy="1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <text x="0" y="5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">S3</text>
+    </g>
+
+    <!-- S4: x=7960/50=159.2, y=0 -->
+    <g id="anchor-S4" transform="translate(159.2, 0)">
+      <rect x="-2" y="-2" width="4" height="4" fill="none" stroke="black" stroke-width="0.25"/>
+      <circle cx="-1.4" cy="-1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="1.4" cy="-1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="-1.4" cy="1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="1.4" cy="1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <text x="0" y="5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">S4</text>
+    </g>
+
+    <!-- S5: x=40/50=0.8, y=2330/50=46.6 -->
+    <g id="anchor-S5" transform="translate(0.8, 46.6)">
+      <rect x="-2" y="-2" width="4" height="4" fill="none" stroke="black" stroke-width="0.25"/>
+      <circle cx="-1.4" cy="-1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="1.4" cy="-1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="-1.4" cy="1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="1.4" cy="1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <text x="5" y="1" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">S5</text>
+    </g>
+
+    <!-- S6: x=40/50=0.8, y=4670/50=93.4 -->
+    <g id="anchor-S6" transform="translate(0.8, 93.4)">
+      <rect x="-2" y="-2" width="4" height="4" fill="none" stroke="black" stroke-width="0.25"/>
+      <circle cx="-1.4" cy="-1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="1.4" cy="-1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="-1.4" cy="1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="1.4" cy="1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <text x="5" y="1" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">S6</text>
+    </g>
+
+    <!-- S7: x=7960/50=159.2, y=2330/50=46.6 -->
+    <g id="anchor-S7" transform="translate(159.2, 46.6)">
+      <rect x="-2" y="-2" width="4" height="4" fill="none" stroke="black" stroke-width="0.25"/>
+      <circle cx="-1.4" cy="-1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="1.4" cy="-1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="-1.4" cy="1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="1.4" cy="1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <text x="-7" y="1" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">S7</text>
+    </g>
+
+    <!-- S8: x=7960/50=159.2, y=4670/50=93.4 -->
+    <g id="anchor-S8" transform="translate(159.2, 93.4)">
+      <rect x="-2" y="-2" width="4" height="4" fill="none" stroke="black" stroke-width="0.25"/>
+      <circle cx="-1.4" cy="-1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="1.4" cy="-1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="-1.4" cy="1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="1.4" cy="1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <text x="-7" y="1" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">S8</text>
+    </g>
+
+    <!-- S9: x=40/50=0.8, y=7000/50=140 -->
+    <g id="anchor-S9" transform="translate(0.8, 140)">
+      <rect x="-2" y="-2" width="4" height="4" fill="none" stroke="black" stroke-width="0.25"/>
+      <circle cx="-1.4" cy="-1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="1.4" cy="-1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="-1.4" cy="1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="1.4" cy="1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <text x="0" y="-4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">S9</text>
+    </g>
+
+    <!-- S10: x=4000/50=80, y=7000/50=140 -->
+    <g id="anchor-S10" transform="translate(80, 140)">
+      <rect x="-2" y="-2" width="4" height="4" fill="none" stroke="black" stroke-width="0.25"/>
+      <circle cx="-1.4" cy="-1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="1.4" cy="-1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="-1.4" cy="1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="1.4" cy="1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <text x="0" y="-4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">S10</text>
+    </g>
+
+    <!-- S11: x=7960/50=159.2, y=7000/50=140 -->
+    <g id="anchor-S11" transform="translate(159.2, 140)">
+      <rect x="-2" y="-2" width="4" height="4" fill="none" stroke="black" stroke-width="0.25"/>
+      <circle cx="-1.4" cy="-1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="1.4" cy="-1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="-1.4" cy="1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <circle cx="1.4" cy="1.4" r="0.36" fill="none" stroke="black" stroke-width="0.18"/>
+      <text x="0" y="-4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">S11</text>
+    </g>
+
+    <!-- ======================================== -->
+    <!-- ANCHOR CALLOUT                            -->
+    <!-- ======================================== -->
+    <line x1="80" y1="3" x2="105" y2="-8" stroke="black" stroke-width="0.18"/>
+    <line x1="105" y1="-8" x2="140" y2="-8" stroke="black" stroke-width="0.18"/>
+    <text x="106" y="-9.5" font-family="Arial, Helvetica, sans-serif" font-size="2.5" fill="black">4x M16 (KOTWY CHEMICZNE)</text>
+    <text x="106" y="-6.5" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">BLACHA PODSTAWY 200x200x10 MM</text>
+
+    <!-- ======================================== -->
+    <!-- 5. WYMIAROWANIE                           -->
+    <!-- ======================================== -->
+
+    <!-- === EXTERNAL DIMENSIONS === -->
+
+    <!-- Top: overall 8000mm -->
+    <g class="dimension">
+      <line x1="0" y1="-12" x2="0" y2="-18" stroke="black" stroke-width="0.18"/>
+      <line x1="160" y1="-12" x2="160" y2="-18" stroke="black" stroke-width="0.18"/>
+      <line x1="0" y1="-16" x2="160" y2="-16" stroke="black" stroke-width="0.18"
+            marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+      <rect x="72" y="-18.5" width="16" height="4" fill="white" stroke="none"/>
+      <text x="80" y="-15.5" text-anchor="middle"
+            font-family="Arial, Helvetica, sans-serif" font-size="2.5" fill="black">8000</text>
+    </g>
+
+    <!-- Right side: overall 7000mm -->
+    <g class="dimension">
+      <line x1="168" y1="0" x2="174" y2="0" stroke="black" stroke-width="0.18"/>
+      <line x1="168" y1="140" x2="174" y2="140" stroke="black" stroke-width="0.18"/>
+      <line x1="172" y1="0" x2="172" y2="140" stroke="black" stroke-width="0.18"
+            marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+      <rect x="169" y="63" width="6" height="14" fill="white" stroke="none"/>
+      <text x="172" y="71.5" text-anchor="middle"
+            font-family="Arial, Helvetica, sans-serif" font-size="2.5" fill="black"
+            transform="rotate(-90, 172, 71.5)">7000</text>
+    </g>
+
+    <!-- === COLUMN AXIS DIMENSIONS ALONG X (front wall, below) === -->
+    <!-- Dimension line at y = 155 (15mm below the slab bottom edge at y=140) -->
+
+    <!-- S1 to S2: 870mm (910-40=870) -->
+    <g class="dimension">
+      <line x1="0.8" y1="143" x2="0.8" y2="155" stroke="black" stroke-width="0.13" stroke-dasharray="1,1"/>
+      <line x1="18.2" y1="143" x2="18.2" y2="155" stroke="black" stroke-width="0.13" stroke-dasharray="1,1"/>
+      <line x1="0.8" y1="153" x2="18.2" y2="153" stroke="black" stroke-width="0.18"
+            marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+      <text x="9.5" y="152" text-anchor="middle"
+            font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">870</text>
+    </g>
+
+    <!-- S2 to SC: 3090mm -->
+    <g class="dimension">
+      <line x1="80" y1="143" x2="80" y2="155" stroke="black" stroke-width="0.13" stroke-dasharray="1,1"/>
+      <line x1="18.2" y1="153" x2="80" y2="153" stroke="black" stroke-width="0.18"
+            marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+      <rect x="42" y="149" width="14" height="4" fill="white" stroke="none"/>
+      <text x="49.1" y="152" text-anchor="middle"
+            font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">3090</text>
+    </g>
+
+    <!-- SC to S3: 3090mm -->
+    <g class="dimension">
+      <line x1="141.8" y1="143" x2="141.8" y2="155" stroke="black" stroke-width="0.13" stroke-dasharray="1,1"/>
+      <line x1="80" y1="153" x2="141.8" y2="153" stroke="black" stroke-width="0.18"
+            marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+      <rect x="103.5" y="149" width="14" height="4" fill="white" stroke="none"/>
+      <text x="110.9" y="152" text-anchor="middle"
+            font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">3090</text>
+    </g>
+
+    <!-- S3 to S4: 870mm -->
+    <g class="dimension">
+      <line x1="159.2" y1="143" x2="159.2" y2="155" stroke="black" stroke-width="0.13" stroke-dasharray="1,1"/>
+      <line x1="141.8" y1="153" x2="159.2" y2="153" stroke="black" stroke-width="0.18"
+            marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+      <text x="150.5" y="152" text-anchor="middle"
+            font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">870</text>
+    </g>
+
+    <!-- Axis position labels below dimension line -->
+    <text x="0.8" y="158" text-anchor="middle"
+          font-family="Arial, Helvetica, sans-serif" font-size="1.8" fill="black">40</text>
+    <text x="18.2" y="158" text-anchor="middle"
+          font-family="Arial, Helvetica, sans-serif" font-size="1.8" fill="black">910</text>
+    <text x="80" y="158" text-anchor="middle"
+          font-family="Arial, Helvetica, sans-serif" font-size="1.8" fill="black">4000</text>
+    <text x="141.8" y="158" text-anchor="middle"
+          font-family="Arial, Helvetica, sans-serif" font-size="1.8" fill="black">7090</text>
+    <text x="159.2" y="158" text-anchor="middle"
+          font-family="Arial, Helvetica, sans-serif" font-size="1.8" fill="black">7960</text>
+
+    <!-- === COLUMN AXIS DIMENSIONS ALONG Y (left side wall) === -->
+    <!-- Dimension line at x = -15 -->
+
+    <!-- y=0 to y=2330: 2330mm = 46.6mm drawing -->
+    <g class="dimension">
+      <line x1="-3" y1="0" x2="-15" y2="0" stroke="black" stroke-width="0.13" stroke-dasharray="1,1"/>
+      <line x1="-3" y1="46.6" x2="-15" y2="46.6" stroke="black" stroke-width="0.13" stroke-dasharray="1,1"/>
+      <line x1="-13" y1="0" x2="-13" y2="46.6" stroke="black" stroke-width="0.18"
+            marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+      <rect x="-17" y="18" width="8" height="10" fill="white" stroke="none"/>
+      <text x="-13" y="24.5" text-anchor="middle"
+            font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black"
+            transform="rotate(-90, -13, 24.5)">2330</text>
+    </g>
+
+    <!-- y=2330 to y=4670: 2340mm = 46.8mm drawing -->
+    <g class="dimension">
+      <line x1="-3" y1="93.4" x2="-15" y2="93.4" stroke="black" stroke-width="0.13" stroke-dasharray="1,1"/>
+      <line x1="-13" y1="46.6" x2="-13" y2="93.4" stroke="black" stroke-width="0.18"
+            marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+      <rect x="-17" y="64.5" width="8" height="10" fill="white" stroke="none"/>
+      <text x="-13" y="71.2" text-anchor="middle"
+            font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black"
+            transform="rotate(-90, -13, 71.2)">2340</text>
+    </g>
+
+    <!-- y=4670 to y=7000: 2330mm = 46.6mm drawing -->
+    <g class="dimension">
+      <line x1="-3" y1="140" x2="-15" y2="140" stroke="black" stroke-width="0.13" stroke-dasharray="1,1"/>
+      <line x1="-13" y1="93.4" x2="-13" y2="140" stroke="black" stroke-width="0.18"
+            marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
+      <rect x="-17" y="111" width="8" height="10" fill="white" stroke="none"/>
+      <text x="-13" y="117.9" text-anchor="middle"
+            font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black"
+            transform="rotate(-90, -13, 117.9)">2330</text>
+    </g>
+
+    <!-- Axis position labels left of dimension line -->
+    <text x="-18" y="1" text-anchor="end"
+          font-family="Arial, Helvetica, sans-serif" font-size="1.8" fill="black">0</text>
+    <text x="-18" y="47.5" text-anchor="end"
+          font-family="Arial, Helvetica, sans-serif" font-size="1.8" fill="black">2330</text>
+    <text x="-18" y="94.5" text-anchor="end"
+          font-family="Arial, Helvetica, sans-serif" font-size="1.8" fill="black">4670</text>
+    <text x="-18" y="141" text-anchor="end"
+          font-family="Arial, Helvetica, sans-serif" font-size="1.8" fill="black">7000</text>
+
+  </g>
+  <!-- end of foundation-plan group -->
+
+  <!-- ======================================== -->
+  <!-- 6. NOTATKI MONTAZOWE                      -->
+  <!-- ======================================== -->
+  <g id="notes" transform="translate(235, 35)">
+    <text x="0" y="0" font-family="Arial, Helvetica, sans-serif" font-size="3" font-weight="bold" fill="black">NOTATKI MONTAZOWE:</text>
+    <text x="0" y="5.5" font-family="Arial, Helvetica, sans-serif" font-size="2.5" fill="black">1. PODBUDOWA: 150-200 MM KRUSZYWA 0-31.5, ZAGESZCZONA</text>
+    <text x="0" y="10.5" font-family="Arial, Helvetica, sans-serif" font-size="2.5" fill="black">2. BETON: C20/25, PIELEGNACJA MIN. 28 DNI PRZED KOTWIENIEM</text>
+    <text x="0" y="15.5" font-family="Arial, Helvetica, sans-serif" font-size="2.5" fill="black">3. KOTWY CHEMICZNE M16 OSADZAC PO DOJRZENIU BETONU</text>
+    <text x="0" y="20" font-family="Arial, Helvetica, sans-serif" font-size="2.5" fill="black">   (MIN. 28 DNI)</text>
+    <text x="0" y="25" font-family="Arial, Helvetica, sans-serif" font-size="2.5" fill="black">4. SPADEK POSADZKI 1-1.5% DO BRAM</text>
+    <text x="0" y="30" font-family="Arial, Helvetica, sans-serif" font-size="2.5" fill="black">5. GRUBOSC PLYTY: 150 MM</text>
+    <text x="0" y="35" font-family="Arial, Helvetica, sans-serif" font-size="2.5" fill="black">6. LAWA OBWODOWA: 300x300 MM, ZBROJENIE 4x FI 12</text>
+  </g>
+
+  <!-- ======================================== -->
+  <!-- 7. MINI-BOM                               -->
+  <!-- ======================================== -->
+  <g id="mini-bom" transform="translate(235, 82)">
+    <!-- BOM header -->
+    <rect width="170" height="7" fill="black"/>
+    <text x="5" y="5" font-family="Arial, Helvetica, sans-serif" font-size="2.5" fill="white" font-weight="bold">MINI-BOM (ZESTAWIENIE FUNDAMENTU)</text>
+
+    <!-- Table header row -->
+    <rect x="0" y="7" width="170" height="6" fill="none" stroke="black" stroke-width="0.25"/>
+    <text x="3" y="11.5" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black" font-weight="bold">LP.</text>
+    <text x="14" y="11.5" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black" font-weight="bold">ELEMENT</text>
+    <text x="72" y="11.5" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black" font-weight="bold">SPECYFIKACJA</text>
+    <text x="140" y="11.5" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black" font-weight="bold">ILOSC</text>
+    <line x1="12" y1="7" x2="12" y2="43" stroke="black" stroke-width="0.18"/>
+    <line x1="70" y1="7" x2="70" y2="43" stroke="black" stroke-width="0.18"/>
+    <line x1="137" y1="7" x2="137" y2="43" stroke="black" stroke-width="0.18"/>
+
+    <!-- Row 1 -->
+    <rect x="0" y="13" width="170" height="6" fill="none" stroke="black" stroke-width="0.18"/>
+    <text x="3" y="17.5" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">1</text>
+    <text x="14" y="17.5" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">PLYTA BETONOWA C20/25</text>
+    <text x="72" y="17.5" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">800x700x15 CM</text>
+    <text x="140" y="17.5" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">1 SZT.</text>
+
+    <!-- Row 2 -->
+    <rect x="0" y="19" width="170" height="6" fill="none" stroke="black" stroke-width="0.18"/>
+    <text x="3" y="23.5" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">2</text>
+    <text x="14" y="23.5" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">LAWA OBWODOWA</text>
+    <text x="72" y="23.5" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">30x30 CM, 4x FI 12</text>
+    <text x="140" y="23.5" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">~30 MB</text>
+
+    <!-- Row 3 -->
+    <rect x="0" y="25" width="170" height="6" fill="none" stroke="black" stroke-width="0.18"/>
+    <text x="3" y="29.5" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">3</text>
+    <text x="14" y="29.5" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">MATA ZBROJENIOWA</text>
+    <text x="72" y="29.5" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">FI 8 OCZKO 150x150</text>
+    <text x="140" y="29.5" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">~56 M2</text>
+
+    <!-- Row 4 -->
+    <rect x="0" y="31" width="170" height="6" fill="none" stroke="black" stroke-width="0.18"/>
+    <text x="3" y="35.5" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">4</text>
+    <text x="14" y="35.5" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">KOTWY CHEMICZNE M16</text>
+    <text x="72" y="35.5" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">HIT-HY 200-A</text>
+    <text x="140" y="35.5" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">48 SZT.</text>
+
+    <!-- Row 5 -->
+    <rect x="0" y="37" width="170" height="6" fill="none" stroke="black" stroke-width="0.18"/>
+    <text x="3" y="41.5" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">5</text>
+    <text x="14" y="41.5" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">BLACHY PODSTAW</text>
+    <text x="72" y="41.5" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">200x200x10 MM</text>
+    <text x="140" y="41.5" font-family="Arial, Helvetica, sans-serif" font-size="2" fill="black">12 SZT.</text>
+  </g>
+
+  <!-- ======================================== -->
+  <!-- WALL LABELS ON THE PLAN                   -->
+  <!-- ======================================== -->
+  <text x="145" y="38" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-size="2.5" fill="black">SCIANA FRONTOWA (BRAMY)</text>
+  <text x="145" y="186" text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif" font-size="2.5" fill="black">SCIANA TYLNA</text>
+
+  <!-- ======================================== -->
+  <!-- 8. TABELKA RYSUNKOWA (bottom-right)       -->
+  <!-- 180x50mm at position (230, 237)           -->
+  <!-- ======================================== -->
+  <g transform="translate(230, 237)">
+    <rect width="180" height="50" fill="none" stroke="black" stroke-width="0.5"/>
+    <line x1="0" y1="14" x2="180" y2="14" stroke="black" stroke-width="0.35"/>
+    <line x1="0" y1="26" x2="180" y2="26" stroke="black" stroke-width="0.35"/>
+    <line x1="0" y1="38" x2="180" y2="38" stroke="black" stroke-width="0.35"/>
+    <line x1="110" y1="14" x2="110" y2="50" stroke="black" stroke-width="0.35"/>
+
+    <text x="90" y="10" text-anchor="middle"
+          font-family="Arial, Helvetica, sans-serif" font-size="4" font-weight="bold"
+          fill="black">GARAZ STALOWY 800x700 -- JAROSZEWICE</text>
+
+    <text x="5" y="22" font-family="Arial, Helvetica, sans-serif" font-size="3" fill="black">TYTUL:</text>
+    <text x="25" y="22" font-family="Arial, Helvetica, sans-serif" font-size="3.5" font-weight="bold" fill="black">RZUT FUNDAMENTU</text>
+
+    <text x="5" y="34" font-family="Arial, Helvetica, sans-serif" font-size="3" fill="black">NR: R02-01</text>
+    <text x="115" y="34" font-family="Arial, Helvetica, sans-serif" font-size="3" fill="black">SKALA: 1:50</text>
+
+    <text x="5" y="46" font-family="Arial, Helvetica, sans-serif" font-size="2.5" fill="black">DATA: 2026-02</text>
+    <text x="115" y="46" font-family="Arial, Helvetica, sans-serif" font-size="2.5" fill="black">REWIZJA: A</text>
+  </g>
+
+</svg>
